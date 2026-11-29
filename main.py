@@ -1,7 +1,9 @@
+import concurrent.futures
 import datetime as dt
 import functools
 import inspect
 import multiprocessing
+import os
 import random
 import time
 from pathlib import Path
@@ -25,8 +27,9 @@ from common.results import (
     validate_and_normalize_coloring,
 )
 
-TIMEOUT_SECONDS = 600.0
+TIMEOUT_SECONDS = 200.0
 BASE_SEED = 42
+MAX_WORKERS = max(1, (os.cpu_count() or 2) - 2)
 RESULTS_CSV = Path("results/benchmark_runs.csv")
 SOLUTIONS_DIR = Path("solutions")
 
@@ -46,6 +49,11 @@ def _accepts_kwarg(func, kwarg_name: str) -> bool:
 def _worker_target(solver_func, graph, timeout_seconds, seed, shared_best, queue):
     """Ejecuta el solver en un proceso separado midiendo su tiempo exacto."""
     try:
+        try:
+            os.nice(10)
+        except OSError:
+            pass
+
         if seed is not None:
             random.seed(seed)
 
@@ -68,11 +76,13 @@ def _worker_target(solver_func, graph, timeout_seconds, seed, shared_best, queue
         queue.put((None, 0.0, e))
 
 
-def _run_with_timeout(solver_func, graph, timeout_seconds, seed=None):
+def _run_with_timeout(solver_func, graph, timeout_seconds, seed=None, manager=None):
     """Ejecuta un solver con timeout y recupera la mejor solución parcial si se agota el tiempo."""
-    with multiprocessing.Manager() as manager:
-        shared_best = manager.dict()
-        queue = multiprocessing.Queue()
+    own_manager = manager is None
+    mgr = multiprocessing.Manager() if own_manager else manager
+    queue = multiprocessing.Queue()
+    try:
+        shared_best = mgr.dict()
         p = multiprocessing.Process(
             target=_worker_target,
             args=(solver_func, graph, timeout_seconds, seed, shared_best, queue),
@@ -96,6 +106,11 @@ def _run_with_timeout(solver_func, graph, timeout_seconds, seed=None):
             raise error
 
         return result, elapsed_ms, False
+    finally:
+        queue.close()
+        queue.join_thread()
+        if own_manager:
+            mgr.shutdown()
 
 
 def build_solver_configs():
@@ -154,9 +169,10 @@ def run_dimacs_benchmark(
     solvers=None,
     csv_path: Path = RESULTS_CSV,
     solutions_dir: Path = SOLUTIONS_DIR,
+    max_workers: int = MAX_WORKERS,
 ) -> list[dict]:
-    """Ejecuta todas las configuraciones sobre una instancia DIMACS, guarda resultados y reporta estadísticas."""
-    print(f"\n--- Analizando: {file_path} (BKS K={known_optimal_k}) ---")
+    """Ejecuta todas las configuraciones sobre una instancia DIMACS en paralelo limitado, guarda resultados y reporta estadísticas."""
+    print(f"\n--- Analizando: {file_path} (BKS K={known_optimal_k}) [workers={max_workers}] ---")
     graph = load_dimacs_col(file_path)
     edge_count = sum(len(nbrs) for nbrs in graph.adj_list.values()) // 2
     print(f"Vértices: {graph.num_vertices} | Aristas: {edge_count}")
@@ -164,61 +180,79 @@ def run_dimacs_benchmark(
     if solvers is None:
         solvers = build_solver_configs()
 
-    instance_summaries = []
-
+    tasks = []
+    records_by_cfg: dict[tuple[str, str], list[dict]] = {}
     for alg_name, cfg_name, solver_func, is_deterministic in solvers:
+        records_by_cfg[(alg_name, cfg_name)] = []
         n_runs = 1 if is_deterministic else n_executions
-        run_records = []
-
         for run_idx in range(n_runs):
             seed = None if is_deterministic else BASE_SEED + run_idx
-            color_mapping, elapsed_ms, timed_out = _run_with_timeout(
-                solver_func, graph, timeout_seconds, seed=seed
-            )
+            tasks.append((alg_name, cfg_name, solver_func, run_idx, seed))
 
-            is_valid, k, conflicts, _ = validate_and_normalize_coloring(graph, color_mapping)
-            gap_pct = compute_gap_pct(k, known_optimal_k) if is_valid else None
-
-            if is_valid:
-                saved, beat_bks, sol_path = save_best_solution_if_better(
-                    solutions_dir=solutions_dir,
-                    instance_path=file_path,
-                    graph=graph,
-                    coloring=color_mapping,
-                    bks=known_optimal_k,
-                    algorithm=alg_name,
-                    config=cfg_name,
-                    seed=seed,
-                    elapsed_ms=elapsed_ms,
-                )
-                if saved:
-                    tag = "🏆 NUEVO RÉCORD (< BKS)!" if beat_bks else "★ Nueva mejor solución guardada"
-                    print(f"    [{tag}] {sol_path} -> K={k} (BKS={known_optimal_k}) por {alg_name} [{cfg_name}]")
-
-            record = {
-                "timestamp": dt.datetime.now().isoformat(timespec="seconds"),
-                "instance": Path(file_path).name,
-                "num_vertices": graph.num_vertices,
-                "bks": known_optimal_k,
-                "algorithm": alg_name,
-                "config": cfg_name,
-                "run_id": run_idx,
-                "seed": seed if seed is not None else "",
-                "k": k if is_valid else "",
-                "gap_pct": round(gap_pct, 4) if gap_pct is not None else "",
-                "time_ms": round(elapsed_ms, 3),
-                "timed_out": timed_out,
-                "is_valid": is_valid,
-                "conflicts": conflicts,
+    with multiprocessing.Manager() as manager:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, max_workers)) as executor:
+            future_to_meta = {
+                executor.submit(
+                    _run_with_timeout,
+                    solver_func,
+                    graph,
+                    timeout_seconds,
+                    seed,
+                    manager,
+                ): (alg_name, cfg_name, run_idx, seed)
+                for alg_name, cfg_name, solver_func, run_idx, seed in tasks
             }
-            append_run_record(csv_path, record)
-            run_records.append(
-                {
-                    **record,
-                    "k": k if is_valid else None,
-                }
-            )
 
+            for future in concurrent.futures.as_completed(future_to_meta):
+                alg_name, cfg_name, run_idx, seed = future_to_meta[future]
+                color_mapping, elapsed_ms, timed_out = future.result()
+
+                is_valid, k, conflicts, _ = validate_and_normalize_coloring(graph, color_mapping)
+                gap_pct = compute_gap_pct(k, known_optimal_k) if is_valid else None
+
+                if is_valid:
+                    saved, beat_bks, sol_path = save_best_solution_if_better(
+                        solutions_dir=solutions_dir,
+                        instance_path=file_path,
+                        graph=graph,
+                        coloring=color_mapping,
+                        bks=known_optimal_k,
+                        algorithm=alg_name,
+                        config=cfg_name,
+                        seed=seed,
+                        elapsed_ms=elapsed_ms,
+                    )
+                    if saved:
+                        tag = "🏆 NUEVO RÉCORD (< BKS)!" if beat_bks else "★ Nueva mejor solución guardada"
+                        print(f"    [{tag}] {sol_path} -> K={k} (BKS={known_optimal_k}) por {alg_name} [{cfg_name}]")
+
+                record = {
+                    "timestamp": dt.datetime.now().isoformat(timespec="seconds"),
+                    "instance": Path(file_path).name,
+                    "num_vertices": graph.num_vertices,
+                    "bks": known_optimal_k,
+                    "algorithm": alg_name,
+                    "config": cfg_name,
+                    "run_id": run_idx,
+                    "seed": seed if seed is not None else "",
+                    "k": k if is_valid else "",
+                    "gap_pct": round(gap_pct, 4) if gap_pct is not None else "",
+                    "time_ms": round(elapsed_ms, 3),
+                    "timed_out": timed_out,
+                    "is_valid": is_valid,
+                    "conflicts": conflicts,
+                }
+                append_run_record(csv_path, record)
+                records_by_cfg[(alg_name, cfg_name)].append(
+                    {
+                        **record,
+                        "k": k if is_valid else None,
+                    }
+                )
+
+    instance_summaries = []
+    for alg_name, cfg_name, _, _ in solvers:
+        run_records = records_by_cfg[(alg_name, cfg_name)]
         stats = compute_group_stats(run_records, known_optimal_k)
         stats.update({"instance": Path(file_path).name, "bks": known_optimal_k, "algorithm": alg_name, "config": cfg_name})
         instance_summaries.append(stats)
