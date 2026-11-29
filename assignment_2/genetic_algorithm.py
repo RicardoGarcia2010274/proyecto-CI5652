@@ -1,6 +1,8 @@
 __all__ = ["Graph"]
 
 import random
+import time
+from collections.abc import Callable
 
 from common.representation import Graph
 
@@ -139,8 +141,10 @@ def genetic_algorithm_gcp(
     pop_size: int = 100, 
     max_generations: int = 500, 
     mutation_rate: float = 0.05,
-    seed_coloring: dict[int, int] | None = None
-) -> tuple[Individual, int]:
+    seed_coloring: dict[int, int] | None = None,
+    deadline: float | None = None,
+    early_stop_gens: int | None = 50,
+) -> tuple[Individual | None, int]:
     """
     Bucle principal del algoritmo genético para coloración de grafos.
     """
@@ -150,8 +154,13 @@ def genetic_algorithm_gcp(
     
     best_overall_solution = None
     min_conflicts = float('inf')
+    gens_without_improvement = 0
     
     for generation in range(max_generations):
+        if deadline is not None and time.perf_counter() >= deadline:
+            break
+
+        improved = False
         scored_pop = []
         for ind in population:
             conflicts = count_conflicts(graph, ind)
@@ -161,9 +170,17 @@ def genetic_algorithm_gcp(
             if conflicts < min_conflicts:
                 min_conflicts = conflicts
                 best_overall_solution = ind.copy()
+                improved = True
         
         if min_conflicts == 0:
             break
+
+        if improved:
+            gens_without_improvement = 0
+        else:
+            gens_without_improvement += 1
+            if early_stop_gens is not None and gens_without_improvement >= early_stop_gens:
+                break
             
         scored_pop.sort(key=lambda x: x[0], reverse=True)
         new_population = [scored_pop[0][2]]  # Elitismo
@@ -177,42 +194,88 @@ def genetic_algorithm_gcp(
             
         population = new_population
         
-    return best_overall_solution, min_conflicts
+    return best_overall_solution, int(min_conflicts) if min_conflicts != float('inf') else -1
 
 def gen_gcp_binary_search(
     graph: Graph, 
     pop_size: int = 100, 
     max_gen: int = 500, 
-    mutation_rate: float = 0.005
+    mutation_rate: float = 0.005,
+    deadline: float | None = None,
+    on_best: Callable[[dict[int, int], int], None] | None = None,
+    search_strategy: str = "descend",
+    early_stop_gens: int | None = 50,
+    verbose: bool = False,
 ) -> dict[int, int] | None:
     """
-    Encuentra el número cromático usando búsqueda binaria potenciada con DSatur.
+    Encuentra el número cromático usando búsqueda descendente o binaria potenciada con DSatur.
     """
     max_degree = max(len(neighbors) for neighbors in graph.adj_list.values()) if graph.adj_list else 0
     
     # Ejecutamos DSatur una vez para obtener la cota superior y la semilla inicial
     dsatur_colors = dSatur(graph)
-    dsatur_k = max(dsatur_colors.values()) + 1 if dsatur_colors else len(graph.adj_list)
+    dsatur_k = len(set(dsatur_colors.values())) if dsatur_colors else len(graph.adj_list)
     
     low = 1
     high = min(dsatur_k, max_degree + 1)
 
     best_k = high
     best_coloring = dsatur_colors  # Respaldo inicial garantizado por DSatur
+    if on_best is not None and best_coloring is not None:
+        on_best(best_coloring, best_k)
+
+    if search_strategy == "descend":
+        current_k = best_k - 1
+        while current_k >= 1:
+            if deadline is not None and time.perf_counter() >= deadline:
+                break
+            if verbose:
+                print(f"[AG descend] Probando k = {current_k} (mejor actual = {best_k})")
+
+            solution, conflicts = genetic_algorithm_gcp(
+                graph,
+                current_k,
+                pop_size=pop_size,
+                max_generations=max_gen,
+                mutation_rate=mutation_rate,
+                seed_coloring=best_coloring,
+                deadline=deadline,
+                early_stop_gens=early_stop_gens,
+            )
+
+            if conflicts == 0 and solution is not None:
+                best_k = current_k
+                best_coloring = solution
+                if on_best is not None:
+                    on_best(best_coloring, best_k)
+                current_k -= 1
+            else:
+                break
+        return best_coloring
     
     while low <= high:
+        if deadline is not None and time.perf_counter() >= deadline:
+            break
         mid = (low + high) // 2
-        print(f"\n[Búsqueda binaria con semilla DSatur] Probando k = {mid} (Rango: [{low}, {high}])")
+        if verbose:
+            print(f"[AG binary] Probando k = {mid} (Rango: [{low}, {high}])")
         
-        # Le pasamos dsatur_colors como semilla inicial al AG
         solution, conflicts = genetic_algorithm_gcp(
-            graph, mid, pop_size=pop_size, max_generations=max_gen, 
-            mutation_rate=mutation_rate, seed_coloring=dsatur_colors
+            graph,
+            mid,
+            pop_size=pop_size,
+            max_generations=max_gen,
+            mutation_rate=mutation_rate,
+            seed_coloring=best_coloring,
+            deadline=deadline,
+            early_stop_gens=early_stop_gens,
         )
         
-        if conflicts == 0:
+        if conflicts == 0 and solution is not None:
             best_k = mid
             best_coloring = solution
+            if on_best is not None:
+                on_best(best_coloring, best_k)
             high = mid - 1  # Intentamos con un k más estricto (menor)
         else:
             low = mid + 1   # Con 'mid' no bastó, necesitamos subir
