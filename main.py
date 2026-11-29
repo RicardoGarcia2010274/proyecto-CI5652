@@ -15,6 +15,7 @@ from assignment_2.local_search_specialized_ia import tabu_search_ia, simulated_a
 from assignment_2.local_search_specialized import tabu_search, simulated_annealing
 from assignment_2.grasp import grasp
 from assignment_2.genetic_algorithm import gen_gcp_binary_search
+from assignment_3.aco_algorithm import aco_algorithm
 
 TIMEOUT = 600
 
@@ -82,6 +83,7 @@ def run_dimacs_benchmark(
         # ("recocido simulado con ia", simulated_annealing_ia),
         # ("recocido simulado", simulated_annealing), 
         # ("grasp", grasp),
+        ("Colonia de Hormigas", aco_algorithm)
     ]
 
     for name, solver_func in solvers:
