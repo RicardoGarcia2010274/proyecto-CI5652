@@ -11,11 +11,11 @@ def funcion_evaluacion(solucion: dict[int, int]) -> int:
 def aco_algorithm(
     grafo: Graph,
     tiempo_limite: float = 30.0,
-    num_hormigas: int = 10,
+    num_hormigas: int = 6,
     alpha: float = 1.0,
-    beta: float = 5.0,
-    rho: float = 0.4,
-    q: float = 10.0,
+    beta: float = 4.5,
+    rho: float = 0.40,
+    q: float = 20.0,
     usar_mejora_local: bool = True,
     deadline: float | None = None,
     on_best: Callable[[dict[int, int], int], None] | None = None,
@@ -235,7 +235,7 @@ def _depositar_rapido(
         m = len(vertices)
         for i in range(m):
             u = vertices[i]
-            fila_u = tau[u]
+            fila_u = tau[u] 
             for j in range(i + 1, m):
                 v = vertices[j]
                 nuevo = fila_u[v] + delta
