@@ -1,0 +1,932 @@
+timestamp,instance,num_vertices,bks,algorithm,config,run_id,seed,k,gap_pct,time_ms,timed_out,is_valid,conflicts
+2026-11-29T19:39:47,dsjc250.5.col,250,28,Búsqueda Local,default,0,42,37,32.1429,1119.826,False,True,0
+2026-11-29T19:39:48,dsjc250.5.col,250,28,DSatur,default,0,,37,32.1429,1461.695,False,True,0
+2026-11-29T19:39:48,dsjc250.5.col,250,28,Búsqueda Local,default,1,43,37,32.1429,937.404,False,True,0
+2026-11-29T19:39:49,dsjc250.5.col,250,28,Búsqueda Local,default,2,44,37,32.1429,989.458,False,True,0
+2026-11-29T19:39:49,dsjc250.5.col,250,28,Búsqueda Local,default,3,45,37,32.1429,801.344,False,True,0
+2026-11-29T19:39:49,dsjc250.5.col,250,28,Búsqueda Local,default,4,46,37,32.1429,726.031,False,True,0
+2026-11-29T19:39:50,dsjc250.5.col,250,28,Búsqueda Local,default,5,47,37,32.1429,630.027,False,True,0
+2026-11-29T19:39:50,dsjc250.5.col,250,28,Búsqueda Local,default,6,48,37,32.1429,592.835,False,True,0
+2026-11-29T19:39:51,dsjc250.5.col,250,28,Búsqueda Local,default,7,49,37,32.1429,598.434,False,True,0
+2026-11-29T19:39:51,dsjc250.5.col,250,28,Búsqueda Local,default,8,50,37,32.1429,628.941,False,True,0
+2026-11-29T19:39:51,dsjc250.5.col,250,28,Búsqueda Local,default,9,51,37,32.1429,651.044,False,True,0
+2026-11-29T19:39:51,dsjc250.5.col,250,28,ILS,default,0,42,37,32.1429,647.272,False,True,0
+2026-11-29T19:39:52,dsjc250.5.col,250,28,ILS,default,1,43,37,32.1429,676.358,False,True,0
+2026-11-29T19:39:52,dsjc250.5.col,250,28,ILS,default,2,44,37,32.1429,648.453,False,True,0
+2026-11-29T19:39:53,dsjc250.5.col,250,28,ILS,default,3,45,37,32.1429,701.629,False,True,0
+2026-11-29T19:39:53,dsjc250.5.col,250,28,ILS,default,4,46,37,32.1429,679.65,False,True,0
+2026-11-29T19:39:54,dsjc250.5.col,250,28,ILS,default,5,47,37,32.1429,726.493,False,True,0
+2026-11-29T19:39:54,dsjc250.5.col,250,28,ILS,default,6,48,37,32.1429,769.607,False,True,0
+2026-11-29T19:39:54,dsjc250.5.col,250,28,ILS,default,7,49,37,32.1429,704.625,False,True,0
+2026-11-29T19:39:54,dsjc250.5.col,250,28,ILS,default,8,50,37,32.1429,665.735,False,True,0
+2026-11-29T19:39:55,dsjc250.5.col,250,28,ILS,default,9,51,37,32.1429,662.961,False,True,0
+2026-11-29T19:40:00,dsjc250.5.col,250,28,ILS IA,default,0,42,33,17.8571,5342.816,False,True,0
+2026-11-29T19:40:03,dsjc250.5.col,250,28,ILS IA,default,2,44,34,21.4286,3054.86,False,True,0
+2026-11-29T19:40:03,dsjc250.5.col,250,28,ILS IA,default,1,43,32,14.2857,8347.97,False,True,0
+2026-11-29T19:40:07,dsjc250.5.col,250,28,ILS IA,default,3,45,34,21.4286,3677.333,False,True,0
+2026-11-29T19:40:07,dsjc250.5.col,250,28,ILS IA,default,4,46,33,17.8571,3691.72,False,True,0
+2026-11-29T19:40:10,dsjc250.5.col,250,28,ILS IA,default,5,47,34,21.4286,2782.96,False,True,0
+2026-11-29T19:40:13,dsjc250.5.col,250,28,ILS IA,default,7,49,33,17.8571,2973.509,False,True,0
+2026-11-29T19:40:14,dsjc250.5.col,250,28,ILS IA,default,6,48,32,14.2857,6851.864,False,True,0
+2026-11-29T19:40:17,dsjc250.5.col,250,28,ILS IA,default,9,51,33,17.8571,2549.071,False,True,0
+2026-11-29T19:40:23,dsjc250.5.col,250,28,ILS IA,default,8,50,33,17.8571,10011.152,False,True,0
+2026-11-29T19:40:48,dsjc250.5.col,250,28,Tabú,default,0,42,31,10.7143,31356.989,False,True,0
+2026-11-29T19:40:54,dsjc250.5.col,250,28,Tabú,default,1,43,31,10.7143,31053.054,False,True,0
+2026-11-29T19:41:16,dsjc250.5.col,250,28,Tabú,default,2,44,32,14.2857,27601.754,False,True,0
+2026-11-29T19:41:25,dsjc250.5.col,250,28,Tabú,default,3,45,31,10.7143,30949.401,False,True,0
+2026-11-29T19:41:48,dsjc250.5.col,250,28,Tabú,default,4,46,31,10.7143,32609.954,False,True,0
+2026-11-29T19:42:00,dsjc250.5.col,250,28,Tabú,default,5,47,31,10.7143,34750.942,False,True,0
+2026-11-29T19:42:15,dsjc250.5.col,250,28,Tabú,default,6,48,32,14.2857,26631.902,False,True,0
+2026-11-29T19:42:38,dsjc250.5.col,250,28,Tabú,default,7,49,30,7.1429,38443.156,False,True,0
+2026-11-29T19:42:45,dsjc250.5.col,250,28,Tabú,default,8,50,31,10.7143,30202.395,False,True,0
+2026-11-29T19:42:47,dsjc250.5.col,250,28,Tabú IA,default,0,42,31,10.7143,2036.709,False,True,0
+2026-11-29T19:42:51,dsjc250.5.col,250,28,Tabú IA,default,1,43,30,7.1429,2992.342,False,True,0
+2026-11-29T19:42:54,dsjc250.5.col,250,28,Tabú IA,default,2,44,30,7.1429,3264.013,False,True,0
+2026-11-29T19:42:56,dsjc250.5.col,250,28,Tabú IA,default,3,45,31,10.7143,2236.558,False,True,0
+2026-11-29T19:42:58,dsjc250.5.col,250,28,Tabú IA,default,4,46,31,10.7143,2077.65,False,True,0
+2026-11-29T19:43:01,dsjc250.5.col,250,28,Tabú IA,default,5,47,31,10.7143,2991.962,False,True,0
+2026-11-29T19:43:06,dsjc250.5.col,250,28,Tabú IA,default,6,48,30,7.1429,4386.943,False,True,0
+2026-11-29T19:43:10,dsjc250.5.col,250,28,Tabú IA,default,7,49,30,7.1429,4438.326,False,True,0
+2026-11-29T19:43:13,dsjc250.5.col,250,28,Tabú IA,default,8,50,31,10.7143,2669.23,False,True,0
+2026-11-29T19:43:16,dsjc250.5.col,250,28,Tabú IA,default,9,51,31,10.7143,2277.969,False,True,0
+2026-11-29T19:43:16,dsjc250.5.col,250,28,Recocido Simulado,default,0,42,37,32.1429,770.948,False,True,0
+2026-11-29T19:43:17,dsjc250.5.col,250,28,Recocido Simulado,default,1,43,37,32.1429,800.734,False,True,0
+2026-11-29T19:43:17,dsjc250.5.col,250,28,Tabú,default,9,51,31,10.7143,39147.595,False,True,0
+2026-11-29T19:43:18,dsjc250.5.col,250,28,Recocido Simulado,default,3,45,37,32.1429,833.659,False,True,0
+2026-11-29T19:43:19,dsjc250.5.col,250,28,Recocido Simulado,default,2,44,37,32.1429,1324.369,False,True,0
+2026-11-29T19:43:19,dsjc250.5.col,250,28,Recocido Simulado,default,4,46,37,32.1429,830.529,False,True,0
+2026-11-29T19:43:20,dsjc250.5.col,250,28,Recocido Simulado,default,5,47,37,32.1429,1211.541,False,True,0
+2026-11-29T19:43:20,dsjc250.5.col,250,28,Recocido Simulado,default,6,48,37,32.1429,1037.516,False,True,0
+2026-11-29T19:43:21,dsjc250.5.col,250,28,Recocido Simulado,default,8,50,37,32.1429,816.973,False,True,0
+2026-11-29T19:43:21,dsjc250.5.col,250,28,Recocido Simulado,default,7,49,37,32.1429,1209.678,False,True,0
+2026-11-29T19:43:22,dsjc250.5.col,250,28,Recocido Simulado,default,9,51,37,32.1429,821.449,False,True,0
+2026-11-29T19:43:24,dsjc250.5.col,250,28,Recocido Simulado IA,default,0,42,35,25.0,2501.791,False,True,0
+2026-11-29T19:43:24,dsjc250.5.col,250,28,Recocido Simulado IA,default,1,43,36,28.5714,1974.557,False,True,0
+2026-11-29T19:43:25,dsjc250.5.col,250,28,Recocido Simulado IA,default,2,44,36,28.5714,1714.803,False,True,0
+2026-11-29T19:43:26,dsjc250.5.col,250,28,Recocido Simulado IA,default,3,45,36,28.5714,1680.553,False,True,0
+2026-11-29T19:43:28,dsjc250.5.col,250,28,Recocido Simulado IA,default,5,47,35,25.0,2151.915,False,True,0
+2026-11-29T19:43:28,dsjc250.5.col,250,28,Recocido Simulado IA,default,4,46,35,25.0,2511.34,False,True,0
+2026-11-29T19:43:30,dsjc250.5.col,250,28,Recocido Simulado IA,default,7,49,35,25.0,2269.73,False,True,0
+2026-11-29T19:43:31,dsjc250.5.col,250,28,Recocido Simulado IA,default,6,48,35,25.0,2568.662,False,True,0
+2026-11-29T19:43:33,dsjc250.5.col,250,28,Recocido Simulado IA,default,9,51,35,25.0,2326.651,False,True,0
+2026-11-29T19:43:34,dsjc250.5.col,250,28,Recocido Simulado IA,default,8,50,34,21.4286,3340.622,False,True,0
+2026-11-29T19:43:52,dsjc250.5.col,250,28,GRASP,default,0,42,36,28.5714,18701.874,False,True,0
+2026-11-29T19:43:53,dsjc250.5.col,250,28,GRASP,default,1,43,36,28.5714,19025.362,False,True,0
+2026-11-29T19:44:15,dsjc250.5.col,250,28,GRASP,default,2,44,36,28.5714,23066.981,False,True,0
+2026-11-29T19:44:16,dsjc250.5.col,250,28,GRASP,default,3,45,36,28.5714,23339.024,False,True,0
+2026-11-29T19:44:34,dsjc250.5.col,250,28,GRASP,default,4,46,36,28.5714,19680.623,False,True,0
+2026-11-29T19:44:36,dsjc250.5.col,250,28,GRASP,default,5,47,36,28.5714,19234.664,False,True,0
+2026-11-29T19:44:52,dsjc250.5.col,250,28,GRASP,default,6,48,36,28.5714,17481.968,False,True,0
+2026-11-29T19:44:53,dsjc250.5.col,250,28,GRASP,default,7,49,36,28.5714,17588.74,False,True,0
+2026-11-29T19:45:10,dsjc250.5.col,250,28,GRASP,default,8,50,36,28.5714,17707.754,False,True,0
+2026-11-29T19:45:11,dsjc250.5.col,250,28,GRASP,default,9,51,36,28.5714,17692.284,False,True,0
+2026-11-29T19:45:17,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",0,42,40,42.8571,6956.236,False,True,0
+2026-11-29T19:45:18,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",1,43,40,42.8571,6991.863,False,True,0
+2026-11-29T19:45:24,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",2,44,40,42.8571,6643.133,False,True,0
+2026-11-29T19:45:25,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",3,45,40,42.8571,6793.018,False,True,0
+2026-11-29T19:45:31,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",4,46,40,42.8571,6984.572,False,True,0
+2026-11-29T19:45:32,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",5,47,40,42.8571,7284.71,False,True,0
+2026-11-29T19:45:39,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",6,48,40,42.8571,8468.816,False,True,0
+2026-11-29T19:45:42,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",7,49,40,42.8571,9628.095,False,True,0
+2026-11-29T19:45:47,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",8,50,40,42.8571,8365.157,False,True,0
+2026-11-29T19:45:49,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",9,51,40,42.8571,7210.025,False,True,0
+2026-11-29T19:46:04,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",0,42,40,42.8571,16483.146,False,True,0
+2026-11-29T19:46:05,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",1,43,40,42.8571,16226.019,False,True,0
+2026-11-29T19:46:26,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",2,44,40,42.8571,21608.109,False,True,0
+2026-11-29T19:46:26,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",3,45,40,42.8571,20801.474,False,True,0
+2026-11-29T19:46:42,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",4,46,40,42.8571,15842.384,False,True,0
+2026-11-29T19:46:43,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",5,47,40,42.8571,16272.198,False,True,0
+2026-11-29T19:47:01,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",6,48,40,42.8571,19463.437,False,True,0
+2026-11-29T19:47:02,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",7,49,40,42.8571,18961.774,False,True,0
+2026-11-29T19:47:18,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",9,51,40,42.8571,16516.034,False,True,0
+2026-11-29T19:47:28,dsjc250.5.col,250,28,DSatur,default,0,,37,32.1429,982.017,False,True,0
+2026-11-29T19:47:28,dsjc250.5.col,250,28,Búsqueda Local,default,0,42,37,32.1429,996.431,False,True,0
+2026-11-29T19:47:29,dsjc250.5.col,250,28,Búsqueda Local,default,1,43,37,32.1429,798.816,False,True,0
+2026-11-29T19:47:29,dsjc250.5.col,250,28,Búsqueda Local,default,2,44,37,32.1429,834.907,False,True,0
+2026-11-29T19:47:29,dsjc250.5.col,250,28,Búsqueda Local,default,4,46,37,32.1429,589.99,False,True,0
+2026-11-29T19:47:29,dsjc250.5.col,250,28,Búsqueda Local,default,3,45,37,32.1429,716.944,False,True,0
+2026-11-29T19:47:30,dsjc250.5.col,250,28,Búsqueda Local,default,5,47,37,32.1429,969.756,False,True,0
+2026-11-29T19:47:30,dsjc250.5.col,250,28,Búsqueda Local,default,6,48,37,32.1429,955.163,False,True,0
+2026-11-29T19:47:31,dsjc250.5.col,250,28,Búsqueda Local,default,7,49,37,32.1429,609.115,False,True,0
+2026-11-29T19:47:31,dsjc250.5.col,250,28,Búsqueda Local,default,8,50,37,32.1429,580.845,False,True,0
+2026-11-29T19:47:32,dsjc250.5.col,250,28,Búsqueda Local,default,9,51,37,32.1429,604.83,False,True,0
+2026-11-29T19:47:32,dsjc250.5.col,250,28,ILS,default,0,42,37,32.1429,625.902,False,True,0
+2026-11-29T19:47:32,dsjc250.5.col,250,28,ILS,default,1,43,37,32.1429,615.953,False,True,0
+2026-11-29T19:47:32,dsjc250.5.col,250,28,ILS,default,2,44,37,32.1429,594.737,False,True,0
+2026-11-29T19:47:33,dsjc250.5.col,250,28,ILS,default,3,45,37,32.1429,628.579,False,True,0
+2026-11-29T19:47:33,dsjc250.5.col,250,28,ILS,default,4,46,37,32.1429,601.48,False,True,0
+2026-11-29T19:47:34,dsjc250.5.col,250,28,ILS,default,5,47,37,32.1429,626.046,False,True,0
+2026-11-29T19:47:34,dsjc250.5.col,250,28,ILS,default,6,48,37,32.1429,612.787,False,True,0
+2026-11-29T19:47:34,dsjc250.5.col,250,28,ILS,default,8,50,37,32.1429,584.267,False,True,0
+2026-11-29T19:47:34,dsjc250.5.col,250,28,ILS,default,7,49,37,32.1429,616.374,False,True,0
+2026-11-29T19:47:35,dsjc250.5.col,250,28,ILS,default,9,51,37,32.1429,644.414,False,True,0
+2026-11-29T19:47:39,dsjc250.5.col,250,28,ILS IA,default,0,42,33,17.8571,4598.697,False,True,0
+2026-11-29T19:47:41,dsjc250.5.col,250,28,ILS IA,default,2,44,34,21.4286,2482.523,False,True,0
+2026-11-29T19:47:42,dsjc250.5.col,250,28,ILS IA,default,1,43,32,14.2857,6832.216,False,True,0
+2026-11-29T19:47:44,dsjc250.5.col,250,28,ILS IA,default,3,45,34,21.4286,2983.645,False,True,0
+2026-11-29T19:47:45,dsjc250.5.col,250,28,ILS IA,default,4,46,33,17.8571,3227.161,False,True,0
+2026-11-29T19:47:47,dsjc250.5.col,250,28,ILS IA,default,5,47,34,21.4286,2592.411,False,True,0
+2026-11-29T19:47:50,dsjc250.5.col,250,28,ILS IA,default,7,49,33,17.8571,2989.769,False,True,0
+2026-11-29T19:47:52,dsjc250.5.col,250,28,ILS IA,default,6,48,32,14.2857,6414.788,False,True,0
+2026-11-29T19:47:54,dsjc250.5.col,250,28,ILS IA,default,9,51,33,17.8571,2469.659,False,True,0
+2026-11-29T19:47:59,dsjc250.5.col,250,28,ILS IA,default,8,50,33,17.8571,8335.496,False,True,0
+2026-11-29T19:48:22,dsjc250.5.col,250,28,Tabú,default,0,42,31,10.7143,27375.424,False,True,0
+2026-11-29T19:48:26,dsjc250.5.col,250,28,Tabú,default,1,43,31,10.7143,27667.541,False,True,0
+2026-11-29T19:48:47,dsjc250.5.col,250,28,Tabú,default,2,44,32,14.2857,25852.08,False,True,0
+2026-11-29T19:48:55,dsjc250.5.col,250,28,Tabú,default,3,45,31,10.7143,28318.446,False,True,0
+2026-11-29T19:49:14,dsjc250.5.col,250,28,Tabú,default,4,46,31,10.7143,26575.784,False,True,0
+2026-11-29T19:49:23,dsjc250.5.col,250,28,Tabú,default,5,47,31,10.7143,28732.0,False,True,0
+2026-11-29T19:49:39,dsjc250.5.col,250,28,Tabú,default,6,48,32,14.2857,25174.01,False,True,0
+2026-11-29T19:50:01,dsjc250.5.col,250,28,Tabú,default,7,49,30,7.1429,37083.597,False,True,0
+2026-11-29T19:50:09,dsjc250.5.col,250,28,Tabú,default,8,50,31,10.7143,29605.554,False,True,0
+2026-11-29T19:50:11,dsjc250.5.col,250,28,Tabú IA,default,0,42,31,10.7143,2086.487,False,True,0
+2026-11-29T19:50:14,dsjc250.5.col,250,28,Tabú IA,default,1,43,30,7.1429,3157.368,False,True,0
+2026-11-29T19:50:17,dsjc250.5.col,250,28,Tabú IA,default,2,44,30,7.1429,2825.589,False,True,0
+2026-11-29T19:50:19,dsjc250.5.col,250,28,Tabú IA,default,3,45,31,10.7143,2084.54,False,True,0
+2026-11-29T19:50:21,dsjc250.5.col,250,28,Tabú IA,default,4,46,31,10.7143,2176.569,False,True,0
+2026-11-29T19:50:24,dsjc250.5.col,250,28,Tabú IA,default,5,47,31,10.7143,2360.746,False,True,0
+2026-11-29T19:50:27,dsjc250.5.col,250,28,Tabú IA,default,6,48,30,7.1429,3222.35,False,True,0
+2026-11-29T19:50:30,dsjc250.5.col,250,28,Tabú IA,default,7,49,30,7.1429,3292.84,False,True,0
+2026-11-29T19:50:33,dsjc250.5.col,250,28,Tabú IA,default,8,50,31,10.7143,2037.599,False,True,0
+2026-11-29T19:50:35,dsjc250.5.col,250,28,Tabú IA,default,9,51,31,10.7143,2274.753,False,True,0
+2026-11-29T19:50:35,dsjc250.5.col,250,28,Tabú,default,9,51,31,10.7143,34734.586,False,True,0
+2026-11-29T19:50:36,dsjc250.5.col,250,28,Recocido Simulado,default,0,42,37,32.1429,855.945,False,True,0
+2026-11-29T19:50:36,dsjc250.5.col,250,28,Recocido Simulado,default,1,43,37,32.1429,854.008,False,True,0
+2026-11-29T19:50:37,dsjc250.5.col,250,28,Recocido Simulado,default,2,44,37,32.1429,837.726,False,True,0
+2026-11-29T19:50:37,dsjc250.5.col,250,28,Recocido Simulado,default,3,45,37,32.1429,817.074,False,True,0
+2026-11-29T19:50:38,dsjc250.5.col,250,28,Recocido Simulado,default,4,46,37,32.1429,837.435,False,True,0
+2026-11-29T19:50:38,dsjc250.5.col,250,28,Recocido Simulado,default,5,47,37,32.1429,797.003,False,True,0
+2026-11-29T19:50:38,dsjc250.5.col,250,28,Recocido Simulado,default,6,48,37,32.1429,804.135,False,True,0
+2026-11-29T19:50:39,dsjc250.5.col,250,28,Recocido Simulado,default,7,49,37,32.1429,827.298,False,True,0
+2026-11-29T19:50:39,dsjc250.5.col,250,28,Recocido Simulado,default,8,50,37,32.1429,805.825,False,True,0
+2026-11-29T19:50:40,dsjc250.5.col,250,28,Recocido Simulado,default,9,51,37,32.1429,790.006,False,True,0
+2026-11-29T19:50:41,dsjc250.5.col,250,28,Recocido Simulado IA,default,0,42,35,25.0,1990.803,False,True,0
+2026-11-29T19:50:41,dsjc250.5.col,250,28,Recocido Simulado IA,default,1,43,36,28.5714,1679.519,False,True,0
+2026-11-29T19:50:43,dsjc250.5.col,250,28,Recocido Simulado IA,default,2,44,36,28.5714,1592.918,False,True,0
+2026-11-29T19:50:43,dsjc250.5.col,250,28,Recocido Simulado IA,default,3,45,36,28.5714,1702.669,False,True,0
+2026-11-29T19:50:45,dsjc250.5.col,250,28,Recocido Simulado IA,default,5,47,35,25.0,1929.897,False,True,0
+2026-11-29T19:50:45,dsjc250.5.col,250,28,Recocido Simulado IA,default,4,46,35,25.0,2335.019,False,True,0
+2026-11-29T19:50:47,dsjc250.5.col,250,28,Recocido Simulado IA,default,6,48,35,25.0,2078.396,False,True,0
+2026-11-29T19:50:47,dsjc250.5.col,250,28,Recocido Simulado IA,default,7,49,35,25.0,2055.51,False,True,0
+2026-11-29T19:50:50,dsjc250.5.col,250,28,Recocido Simulado IA,default,9,51,35,25.0,2016.221,False,True,0
+2026-11-29T19:50:50,dsjc250.5.col,250,28,Recocido Simulado IA,default,8,50,34,21.4286,3009.766,False,True,0
+2026-11-29T19:51:07,dsjc250.5.col,250,28,GRASP,default,0,42,36,28.5714,17253.899,False,True,0
+2026-11-29T19:51:07,dsjc250.5.col,250,28,GRASP,default,1,43,36,28.5714,17123.798,False,True,0
+2026-11-29T19:51:24,dsjc250.5.col,250,28,GRASP,default,2,44,36,28.5714,17216.559,False,True,0
+2026-11-29T19:51:24,dsjc250.5.col,250,28,GRASP,default,3,45,36,28.5714,16933.644,False,True,0
+2026-11-29T19:51:42,dsjc250.5.col,250,28,GRASP,default,5,47,36,28.5714,17039.516,False,True,0
+2026-11-29T19:51:42,dsjc250.5.col,250,28,GRASP,default,4,46,37,32.1429,17437.841,False,True,0
+2026-11-29T19:51:58,dsjc250.5.col,250,28,GRASP,default,7,49,36,28.5714,16880.224,False,True,0
+2026-11-29T19:51:59,dsjc250.5.col,250,28,GRASP,default,6,48,37,32.1429,17285.107,False,True,0
+2026-11-29T19:52:16,dsjc250.5.col,250,28,GRASP,default,8,50,36,28.5714,17334.571,False,True,0
+2026-11-29T19:52:17,dsjc250.5.col,250,28,GRASP,default,9,51,37,32.1429,17756.246,False,True,0
+2026-11-29T19:52:23,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",0,42,40,42.8571,6574.19,False,True,0
+2026-11-29T19:52:23,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",1,43,40,42.8571,6497.196,False,True,0
+2026-11-29T19:52:30,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",2,44,40,42.8571,7559.66,False,True,0
+2026-11-29T19:52:31,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",3,45,40,42.8571,7901.584,False,True,0
+2026-11-29T19:52:37,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",4,46,40,42.8571,6485.352,False,True,0
+2026-11-29T19:52:38,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",5,47,40,42.8571,6701.543,False,True,0
+2026-11-29T19:52:43,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",6,48,40,42.8571,6690.929,False,True,0
+2026-11-29T19:52:45,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",7,49,40,42.8571,6565.859,False,True,0
+2026-11-29T19:52:50,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",8,50,40,42.8571,6355.097,False,True,0
+2026-11-29T19:52:51,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",9,51,40,42.8571,6377.666,False,True,0
+2026-11-29T19:53:03,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",0,42,40,42.8571,12966.627,False,True,0
+2026-11-29T19:53:04,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",1,43,40,42.8571,13192.684,False,True,0
+2026-11-29T19:53:16,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",2,44,40,42.8571,12994.921,False,True,0
+2026-11-29T19:53:17,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",3,45,40,42.8571,12991.367,False,True,0
+2026-11-29T19:53:29,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",4,46,40,42.8571,12926.769,False,True,0
+2026-11-29T19:53:30,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",5,47,40,42.8571,13049.627,False,True,0
+2026-11-29T19:53:42,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",6,48,40,42.8571,12874.727,False,True,0
+2026-11-29T19:53:43,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",7,49,40,42.8571,12836.804,False,True,0
+2026-11-29T19:53:56,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",9,51,40,42.8571,12682.314,False,True,0
+2026-11-29T19:54:03,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",8,50,40,42.8571,21021.189,False,True,0
+2026-11-29T19:54:26,dsjc250.5.col,250,28,ACO,default,0,42,35,25.0,30002.642,False,True,0
+2026-11-29T19:54:33,dsjc250.5.col,250,28,ACO,default,1,43,35,25.0,30004.868,False,True,0
+2026-11-29T19:54:56,dsjc250.5.col,250,28,ACO,default,2,44,35,25.0,30008.282,False,True,0
+2026-11-29T19:55:03,dsjc250.5.col,250,28,ACO,default,3,45,35,25.0,30009.229,False,True,0
+2026-11-29T19:55:26,dsjc250.5.col,250,28,ACO,default,4,46,35,25.0,30002.617,False,True,0
+2026-11-29T19:55:33,dsjc250.5.col,250,28,ACO,default,5,47,35,25.0,30003.562,False,True,0
+2026-11-29T19:55:56,dsjc250.5.col,250,28,ACO,default,6,48,36,28.5714,30007.393,False,True,0
+2026-11-29T19:56:03,dsjc250.5.col,250,28,ACO,default,7,49,35,25.0,30003.461,False,True,0
+2026-11-29T19:56:26,dsjc250.5.col,250,28,ACO,default,8,50,35,25.0,30022.127,False,True,0
+2026-11-29T19:56:33,dsjc250.5.col,250,28,ACO,default,9,51,36,28.5714,30006.915,False,True,0
+2026-11-29T19:56:34,dsjc500.1.col,500,12,DSatur,default,0,,16,33.3333,1182.805,False,True,0
+2026-11-29T19:56:34,dsjc500.1.col,500,12,Búsqueda Local,default,0,42,16,33.3333,1209.15,False,True,0
+2026-11-29T19:56:36,dsjc500.1.col,500,12,Búsqueda Local,default,2,44,16,33.3333,1130.362,False,True,0
+2026-11-29T19:56:36,dsjc500.1.col,500,12,Búsqueda Local,default,1,43,16,33.3333,1189.326,False,True,0
+2026-11-29T19:56:37,dsjc500.1.col,500,12,Búsqueda Local,default,3,45,16,33.3333,1127.461,False,True,0
+2026-11-29T19:56:37,dsjc500.1.col,500,12,Búsqueda Local,default,4,46,16,33.3333,1119.772,False,True,0
+2026-11-29T19:56:38,dsjc500.1.col,500,12,Búsqueda Local,default,5,47,16,33.3333,1063.743,False,True,0
+2026-11-29T19:56:38,dsjc500.1.col,500,12,Búsqueda Local,default,6,48,16,33.3333,1143.718,False,True,0
+2026-11-29T19:56:39,dsjc500.1.col,500,12,Búsqueda Local,default,7,49,16,33.3333,1108.421,False,True,0
+2026-11-29T19:56:39,dsjc500.1.col,500,12,Búsqueda Local,default,8,50,16,33.3333,1132.545,False,True,0
+2026-11-29T19:56:40,dsjc500.1.col,500,12,Búsqueda Local,default,9,51,16,33.3333,1142.898,False,True,0
+2026-11-29T19:56:40,dsjc500.1.col,500,12,ILS,default,0,42,16,33.3333,1168.971,False,True,0
+2026-11-29T19:56:42,dsjc500.1.col,500,12,ILS,default,1,43,16,33.3333,1168.199,False,True,0
+2026-11-29T19:56:42,dsjc500.1.col,500,12,ILS,default,2,44,16,33.3333,1126.428,False,True,0
+2026-11-29T19:56:43,dsjc500.1.col,500,12,ILS,default,3,45,16,33.3333,1155.383,False,True,0
+2026-11-29T19:56:43,dsjc500.1.col,500,12,ILS,default,4,46,16,33.3333,1114.9,False,True,0
+2026-11-29T19:56:44,dsjc500.1.col,500,12,ILS,default,5,47,16,33.3333,1140.546,False,True,0
+2026-11-29T19:56:44,dsjc500.1.col,500,12,ILS,default,6,48,16,33.3333,1205.38,False,True,0
+2026-11-29T19:56:45,dsjc500.1.col,500,12,ILS,default,7,49,16,33.3333,1212.076,False,True,0
+2026-11-29T19:56:45,dsjc500.1.col,500,12,ILS,default,8,50,16,33.3333,1165.513,False,True,0
+2026-11-29T19:56:46,dsjc500.1.col,500,12,ILS,default,9,51,16,33.3333,1128.332,False,True,0
+2026-11-29T19:56:48,dsjc500.1.col,500,12,ILS IA,default,0,42,15,25.0,2729.643,False,True,0
+2026-11-29T19:56:50,dsjc500.1.col,500,12,ILS IA,default,2,44,15,25.0,2408.116,False,True,0
+2026-11-29T19:56:53,dsjc500.1.col,500,12,ILS IA,default,1,43,15,25.0,6123.892,False,True,0
+2026-11-29T19:56:53,dsjc500.1.col,500,12,ILS IA,default,3,45,15,25.0,2202.501,False,True,0
+2026-11-29T19:56:56,dsjc500.1.col,500,12,ILS IA,default,4,46,15,25.0,3337.55,False,True,0
+2026-11-29T19:56:57,dsjc500.1.col,500,12,ILS IA,default,5,47,15,25.0,3773.193,False,True,0
+2026-11-29T19:56:58,dsjc500.1.col,500,12,ILS IA,default,6,48,15,25.0,2417.449,False,True,0
+2026-11-29T19:56:59,dsjc500.1.col,500,12,ILS IA,default,7,49,15,25.0,2363.971,False,True,0
+2026-11-29T19:57:01,dsjc500.1.col,500,12,ILS IA,default,8,50,15,25.0,2420.642,False,True,0
+2026-11-29T19:57:02,dsjc500.1.col,500,12,ILS IA,default,9,51,15,25.0,3291.553,False,True,0
+2026-11-29T19:57:24,dsjc500.1.col,500,12,Tabú,default,1,43,14,16.6667,21474.763,False,True,0
+2026-11-29T19:57:26,dsjc500.1.col,500,12,Tabú,default,0,42,14,16.6667,24607.718,False,True,0
+2026-11-29T19:57:49,dsjc500.1.col,500,12,Tabú,default,3,45,14,16.6667,23886.087,False,True,0
+2026-11-29T19:57:51,dsjc500.1.col,500,12,Tabú,default,2,44,13,8.3333,27304.531,False,True,0
+2026-11-29T19:58:16,dsjc500.1.col,500,12,Tabú,default,4,46,14,16.6667,26957.717,False,True,0
+2026-11-29T19:58:18,dsjc500.1.col,500,12,Tabú,default,5,47,14,16.6667,27063.517,False,True,0
+2026-11-29T19:58:41,dsjc500.1.col,500,12,Tabú,default,6,48,14,16.6667,24779.844,False,True,0
+2026-11-29T19:58:54,dsjc500.1.col,500,12,Tabú,default,7,49,13,8.3333,35893.823,False,True,0
+2026-11-29T19:59:05,dsjc500.1.col,500,12,Tabú,default,8,50,14,16.6667,23610.194,False,True,0
+2026-11-29T19:59:07,dsjc500.1.col,500,12,Tabú IA,default,0,42,14,16.6667,1969.128,False,True,0
+2026-11-29T19:59:09,dsjc500.1.col,500,12,Tabú IA,default,1,43,14,16.6667,2005.142,False,True,0
+2026-11-29T19:59:11,dsjc500.1.col,500,12,Tabú IA,default,2,44,14,16.6667,1792.175,False,True,0
+2026-11-29T19:59:13,dsjc500.1.col,500,12,Tabú IA,default,3,45,14,16.6667,1817.949,False,True,0
+2026-11-29T19:59:15,dsjc500.1.col,500,12,Tabú IA,default,4,46,14,16.6667,1891.738,False,True,0
+2026-11-29T19:59:17,dsjc500.1.col,500,12,Tabú IA,default,5,47,14,16.6667,1945.577,False,True,0
+2026-11-29T19:59:19,dsjc500.1.col,500,12,Tabú IA,default,6,48,14,16.6667,1880.406,False,True,0
+2026-11-29T19:59:19,dsjc500.1.col,500,12,Tabú,default,9,51,14,16.6667,24971.371,False,True,0
+2026-11-29T19:59:20,dsjc500.1.col,500,12,Tabú IA,default,7,49,14,16.6667,1859.488,False,True,0
+2026-11-29T19:59:21,dsjc500.1.col,500,12,Tabú IA,default,8,50,14,16.6667,1806.603,False,True,0
+2026-11-29T19:59:22,dsjc500.1.col,500,12,Recocido Simulado,default,0,42,16,33.3333,1279.551,False,True,0
+2026-11-29T19:59:22,dsjc500.1.col,500,12,Tabú IA,default,9,51,14,16.6667,1958.737,False,True,0
+2026-11-29T19:59:24,dsjc500.1.col,500,12,Recocido Simulado,default,1,43,16,33.3333,1268.193,False,True,0
+2026-11-29T19:59:24,dsjc500.1.col,500,12,Recocido Simulado,default,2,44,16,33.3333,1259.273,False,True,0
+2026-11-29T19:59:25,dsjc500.1.col,500,12,Recocido Simulado,default,3,45,16,33.3333,1255.202,False,True,0
+2026-11-29T19:59:25,dsjc500.1.col,500,12,Recocido Simulado,default,4,46,16,33.3333,1249.33,False,True,0
+2026-11-29T19:59:26,dsjc500.1.col,500,12,Recocido Simulado,default,5,47,16,33.3333,1254.939,False,True,0
+2026-11-29T19:59:26,dsjc500.1.col,500,12,Recocido Simulado,default,6,48,16,33.3333,1276.885,False,True,0
+2026-11-29T19:59:28,dsjc500.1.col,500,12,Recocido Simulado,default,8,50,16,33.3333,1301.805,False,True,0
+2026-11-29T19:59:28,dsjc500.1.col,500,12,Recocido Simulado,default,7,49,16,33.3333,1498.132,False,True,0
+2026-11-29T19:59:29,dsjc500.1.col,500,12,Recocido Simulado,default,9,51,16,33.3333,1258.521,False,True,0
+2026-11-29T19:59:31,dsjc500.1.col,500,12,Recocido Simulado IA,default,0,42,15,25.0,2809.32,False,True,0
+2026-11-29T19:59:33,dsjc500.1.col,500,12,Recocido Simulado IA,default,1,43,15,25.0,3430.008,False,True,0
+2026-11-29T19:59:34,dsjc500.1.col,500,12,Recocido Simulado IA,default,2,44,15,25.0,2785.553,False,True,0
+2026-11-29T19:59:35,dsjc500.1.col,500,12,Recocido Simulado IA,default,3,45,15,25.0,2745.819,False,True,0
+2026-11-29T19:59:36,dsjc500.1.col,500,12,Recocido Simulado IA,default,4,46,15,25.0,2712.144,False,True,0
+2026-11-29T19:59:38,dsjc500.1.col,500,12,Recocido Simulado IA,default,5,47,15,25.0,2720.967,False,True,0
+2026-11-29T19:59:39,dsjc500.1.col,500,12,Recocido Simulado IA,default,6,48,16,33.3333,2260.962,False,True,0
+2026-11-29T19:59:41,dsjc500.1.col,500,12,Recocido Simulado IA,default,7,49,15,25.0,2748.758,False,True,0
+2026-11-29T19:59:42,dsjc500.1.col,500,12,Recocido Simulado IA,default,8,50,15,25.0,2860.763,False,True,0
+2026-11-29T19:59:44,dsjc500.1.col,500,12,Recocido Simulado IA,default,9,51,15,25.0,2832.392,False,True,0
+2026-11-29T20:00:13,dsjc500.1.col,500,12,GRASP,default,0,42,16,33.3333,31737.418,False,True,0
+2026-11-29T20:00:16,dsjc500.1.col,500,12,GRASP,default,1,43,15,25.0,31788.268,False,True,0
+2026-11-29T20:00:45,dsjc500.1.col,500,12,GRASP,default,2,44,16,33.3333,31549.735,False,True,0
+2026-11-29T20:00:48,dsjc500.1.col,500,12,GRASP,default,3,45,16,33.3333,31981.106,False,True,0
+2026-11-29T20:01:17,dsjc500.1.col,500,12,GRASP,default,4,46,15,25.0,31977.057,False,True,0
+2026-11-29T20:01:20,dsjc500.1.col,500,12,GRASP,default,5,47,16,33.3333,32217.403,False,True,0
+2026-11-29T20:01:49,dsjc500.1.col,500,12,GRASP,default,6,48,16,33.3333,31916.168,False,True,0
+2026-11-29T20:01:52,dsjc500.1.col,500,12,GRASP,default,7,49,15,25.0,32204.208,False,True,0
+2026-11-29T20:02:20,dsjc500.1.col,500,12,GRASP,default,8,50,16,33.3333,31411.009,False,True,0
+2026-11-29T20:02:24,dsjc500.1.col,500,12,GRASP,default,9,51,16,33.3333,31679.938,False,True,0
+2026-11-29T20:07:24,dsjc500.1.col,500,12,Algoritmo Genético,"pop=50, mut=0.01, descend",0,42,18,50.0,8974.545,False,True,0
+2026-11-29T20:07:29,dsjc500.1.col,500,12,Algoritmo Genético,"pop=50, mut=0.01, descend",1,43,18,50.0,10327.616,False,True,0
+2026-11-29T20:07:33,dsjc500.1.col,500,12,Algoritmo Genético,"pop=50, mut=0.01, descend",2,44,18,50.0,8411.972,False,True,0
+2026-11-29T20:07:36,dsjc500.1.col,500,12,Algoritmo Genético,"pop=50, mut=0.01, descend",3,45,18,50.0,7091.435,False,True,0
+2026-11-29T20:07:40,dsjc500.1.col,500,12,Algoritmo Genético,"pop=50, mut=0.01, descend",4,46,18,50.0,7069.579,False,True,0
+2026-11-29T20:07:44,dsjc500.1.col,500,12,Algoritmo Genético,"pop=50, mut=0.01, descend",5,47,18,50.0,7238.391,False,True,0
+2026-11-29T20:07:47,dsjc500.1.col,500,12,Algoritmo Genético,"pop=50, mut=0.01, descend",6,48,18,50.0,7098.817,False,True,0
+2026-11-29T20:07:52,dsjc500.1.col,500,12,Algoritmo Genético,"pop=50, mut=0.01, descend",7,49,18,50.0,7693.424,False,True,0
+2026-11-29T20:07:55,dsjc500.1.col,500,12,Algoritmo Genético,"pop=50, mut=0.01, descend",8,50,18,50.0,7520.109,False,True,0
+2026-11-29T20:07:59,dsjc500.1.col,500,12,Algoritmo Genético,"pop=50, mut=0.01, descend",9,51,18,50.0,7387.454,False,True,0
+2026-11-29T20:08:09,dsjc500.1.col,500,12,Algoritmo Genético,"pop=100, mut=0.005, descend",0,42,18,50.0,14172.939,False,True,0
+2026-11-29T20:08:13,dsjc500.1.col,500,12,Algoritmo Genético,"pop=100, mut=0.005, descend",1,43,18,50.0,13873.75,False,True,0
+2026-11-29T20:08:23,dsjc500.1.col,500,12,Algoritmo Genético,"pop=100, mut=0.005, descend",2,44,18,50.0,13495.454,False,True,0
+2026-11-29T20:08:26,dsjc500.1.col,500,12,Algoritmo Genético,"pop=100, mut=0.005, descend",3,45,18,50.0,13381.587,False,True,0
+2026-11-29T20:08:43,dsjc500.1.col,500,12,Algoritmo Genético,"pop=100, mut=0.005, descend",5,47,18,50.0,16891.788,False,True,0
+2026-11-29T20:08:51,dsjc500.1.col,500,12,Algoritmo Genético,"pop=100, mut=0.005, descend",4,46,18,50.0,28273.456,False,True,0
+2026-11-29T20:09:01,dsjc500.1.col,500,12,Algoritmo Genético,"pop=100, mut=0.005, descend",6,48,18,50.0,17325.685,False,True,0
+2026-11-29T20:09:09,dsjc500.1.col,500,12,Algoritmo Genético,"pop=100, mut=0.005, descend",7,49,18,50.0,18030.036,False,True,0
+2026-11-29T20:09:17,dsjc500.1.col,500,12,Algoritmo Genético,"pop=100, mut=0.005, descend",8,50,18,50.0,15773.44,False,True,0
+2026-11-29T20:09:23,dsjc500.1.col,500,12,Algoritmo Genético,"pop=100, mut=0.005, descend",9,51,18,50.0,13682.786,False,True,0
+2026-11-29T20:09:47,dsjc500.1.col,500,12,ACO,default,0,42,15,25.0,30039.538,False,True,0
+2026-11-29T20:09:53,dsjc500.1.col,500,12,ACO,default,1,43,15,25.0,30019.389,False,True,0
+2026-11-29T20:10:17,dsjc500.1.col,500,12,ACO,default,2,44,15,25.0,30049.397,False,True,0
+2026-11-29T20:10:23,dsjc500.1.col,500,12,ACO,default,3,45,15,25.0,30067.069,False,True,0
+2026-11-29T20:10:47,dsjc500.1.col,500,12,ACO,default,4,46,15,25.0,30036.808,False,True,0
+2026-11-29T20:10:53,dsjc500.1.col,500,12,ACO,default,5,47,15,25.0,30034.288,False,True,0
+2026-11-29T20:11:19,dsjc250.5.col,250,28,Búsqueda Local,default,0,42,37,32.1429,1743.504,False,True,0
+2026-11-29T20:11:20,dsjc250.5.col,250,28,DSatur,default,0,,37,32.1429,2579.92,False,True,0
+2026-11-29T20:11:21,dsjc250.5.col,250,28,Búsqueda Local,default,1,43,37,32.1429,1702.537,False,True,0
+2026-11-29T20:11:21,dsjc250.5.col,250,28,Búsqueda Local,default,2,44,37,32.1429,1018.453,False,True,0
+2026-11-29T20:11:22,dsjc250.5.col,250,28,Búsqueda Local,default,3,45,37,32.1429,1026.04,False,True,0
+2026-11-29T20:11:23,dsjc250.5.col,250,28,Búsqueda Local,default,4,46,37,32.1429,1193.724,False,True,0
+2026-11-29T20:11:24,dsjc250.5.col,250,28,Búsqueda Local,default,5,47,37,32.1429,1248.321,False,True,0
+2026-11-29T20:11:24,dsjc250.5.col,250,28,Búsqueda Local,default,6,48,37,32.1429,1002.851,False,True,0
+2026-11-29T20:11:24,dsjc250.5.col,250,28,Búsqueda Local,default,7,49,37,32.1429,718.461,False,True,0
+2026-11-29T20:11:24,dsjc250.5.col,250,28,Búsqueda Local,default,8,50,37,32.1429,700.695,False,True,0
+2026-11-29T20:11:25,dsjc250.5.col,250,28,Búsqueda Local,default,9,51,37,32.1429,652.791,False,True,0
+2026-11-29T20:11:25,dsjc250.5.col,250,28,ILS,default,0,42,37,32.1429,757.89,False,True,0
+2026-11-29T20:11:26,dsjc250.5.col,250,28,ILS,default,1,43,37,32.1429,904.385,False,True,0
+2026-11-29T20:11:26,dsjc250.5.col,250,28,ILS,default,2,44,37,32.1429,855.015,False,True,0
+2026-11-29T20:11:27,dsjc250.5.col,250,28,ILS,default,3,45,37,32.1429,688.726,False,True,0
+2026-11-29T20:11:27,dsjc250.5.col,250,28,ILS,default,4,46,37,32.1429,684.132,False,True,0
+2026-11-29T20:11:28,dsjc250.5.col,250,28,ILS,default,5,47,37,32.1429,826.489,False,True,0
+2026-11-29T20:11:28,dsjc250.5.col,250,28,ILS,default,6,48,37,32.1429,835.176,False,True,0
+2026-11-29T20:11:29,dsjc250.5.col,250,28,ILS,default,7,49,37,32.1429,845.108,False,True,0
+2026-11-29T20:11:29,dsjc250.5.col,250,28,ILS,default,8,50,37,32.1429,807.031,False,True,0
+2026-11-29T20:11:30,dsjc250.5.col,250,28,ILS,default,9,51,37,32.1429,883.994,False,True,0
+2026-11-29T20:11:36,dsjc250.5.col,250,28,ILS IA,default,0,42,33,17.8571,7012.465,False,True,0
+2026-11-29T20:11:39,dsjc250.5.col,250,28,ILS IA,default,2,44,34,21.4286,3622.242,False,True,0
+2026-11-29T20:11:40,dsjc250.5.col,250,28,ILS IA,default,1,43,32,14.2857,10269.412,False,True,0
+2026-11-29T20:11:45,dsjc250.5.col,250,28,ILS IA,default,3,45,34,21.4286,5179.237,False,True,0
+2026-11-29T20:11:45,dsjc250.5.col,250,28,ILS IA,default,4,46,33,17.8571,5118.443,False,True,0
+2026-11-29T20:11:48,dsjc250.5.col,250,28,ILS IA,default,5,47,34,21.4286,3670.745,False,True,0
+2026-11-29T20:11:53,dsjc250.5.col,250,28,ILS IA,default,7,49,33,17.8571,4694.921,False,True,0
+2026-11-29T20:11:55,dsjc250.5.col,250,28,ILS IA,default,6,48,32,14.2857,9657.825,False,True,0
+2026-11-29T20:11:58,dsjc250.5.col,250,28,ILS IA,default,9,51,33,17.8571,3520.974,False,True,0
+2026-11-29T20:12:05,dsjc250.5.col,250,28,ILS IA,default,8,50,33,17.8571,11945.508,False,True,0
+2026-11-29T20:12:39,dsjc250.5.col,250,28,Tabú,default,0,42,31,10.7143,40374.219,False,True,0
+2026-11-29T20:12:47,dsjc250.5.col,250,28,Tabú,default,1,43,31,10.7143,41881.616,False,True,0
+2026-11-29T20:13:10,dsjc250.5.col,250,28,Tabú,default,2,44,32,14.2857,31057.312,False,True,0
+2026-11-29T20:13:19,dsjc250.5.col,250,28,Tabú,default,3,45,31,10.7143,31321.24,False,True,0
+2026-11-29T20:13:33,dsjc250.5.col,250,28,Búsqueda Local,default,0,42,37,32.1429,826.711,False,True,0
+2026-11-29T20:13:33,dsjc250.5.col,250,28,DSatur,default,0,,37,32.1429,907.674,False,True,0
+2026-11-29T20:13:34,dsjc250.5.col,250,28,Búsqueda Local,default,1,43,37,32.1429,600.612,False,True,0
+2026-11-29T20:13:34,dsjc250.5.col,250,28,Búsqueda Local,default,2,44,37,32.1429,618.234,False,True,0
+2026-11-29T20:13:34,dsjc250.5.col,250,28,Búsqueda Local,default,3,45,37,32.1429,655.82,False,True,0
+2026-11-29T20:13:34,dsjc250.5.col,250,28,Búsqueda Local,default,4,46,37,32.1429,618.366,False,True,0
+2026-11-29T20:13:35,dsjc250.5.col,250,28,Búsqueda Local,default,5,47,37,32.1429,661.931,False,True,0
+2026-11-29T20:13:35,dsjc250.5.col,250,28,Búsqueda Local,default,6,48,37,32.1429,639.817,False,True,0
+2026-11-29T20:13:36,dsjc250.5.col,250,28,Búsqueda Local,default,7,49,37,32.1429,564.715,False,True,0
+2026-11-29T20:13:36,dsjc250.5.col,250,28,Búsqueda Local,default,8,50,37,32.1429,566.676,False,True,0
+2026-11-29T20:13:36,dsjc250.5.col,250,28,Búsqueda Local,default,9,51,37,32.1429,550.332,False,True,0
+2026-11-29T20:13:36,dsjc250.5.col,250,28,ILS,default,0,42,37,32.1429,588.081,False,True,0
+2026-11-29T20:13:37,dsjc250.5.col,250,28,ILS,default,1,43,37,32.1429,578.915,False,True,0
+2026-11-29T20:13:37,dsjc250.5.col,250,28,ILS,default,2,44,37,32.1429,581.921,False,True,0
+2026-11-29T20:13:38,dsjc250.5.col,250,28,ILS,default,3,45,37,32.1429,588.254,False,True,0
+2026-11-29T20:13:38,dsjc250.5.col,250,28,ILS,default,4,46,37,32.1429,582.697,False,True,0
+2026-11-29T20:13:38,dsjc250.5.col,250,28,ILS,default,5,47,37,32.1429,591.918,False,True,0
+2026-11-29T20:13:38,dsjc250.5.col,250,28,ILS,default,6,48,37,32.1429,592.135,False,True,0
+2026-11-29T20:13:39,dsjc250.5.col,250,28,ILS,default,7,49,37,32.1429,584.387,False,True,0
+2026-11-29T20:13:39,dsjc250.5.col,250,28,ILS,default,8,50,37,32.1429,596.766,False,True,0
+2026-11-29T20:13:39,dsjc250.5.col,250,28,ILS,default,9,51,37,32.1429,606.215,False,True,0
+2026-11-29T20:13:43,dsjc250.5.col,250,28,ILS IA,default,0,42,33,17.8571,4382.22,False,True,0
+2026-11-29T20:13:46,dsjc250.5.col,250,28,ILS IA,default,2,44,34,21.4286,2289.372,False,True,0
+2026-11-29T20:13:46,dsjc250.5.col,250,28,ILS IA,default,1,43,32,14.2857,6412.327,False,True,0
+2026-11-29T20:13:49,dsjc250.5.col,250,28,ILS IA,default,3,45,34,21.4286,2831.809,False,True,0
+2026-11-29T20:13:49,dsjc250.5.col,250,28,ILS IA,default,4,46,33,17.8571,3005.303,False,True,0
+2026-11-29T20:13:51,dsjc250.5.col,250,28,ILS IA,default,5,47,34,21.4286,2379.221,False,True,0
+2026-11-29T20:13:54,dsjc250.5.col,250,28,ILS IA,default,7,49,33,17.8571,2747.272,False,True,0
+2026-11-29T20:13:55,dsjc250.5.col,250,28,ILS IA,default,6,48,32,14.2857,5993.843,False,True,0
+2026-11-29T20:13:57,dsjc250.5.col,250,28,ILS IA,default,9,51,33,17.8571,2387.718,False,True,0
+2026-11-29T20:14:02,dsjc250.5.col,250,28,ILS IA,default,8,50,33,17.8571,8004.563,False,True,0
+2026-11-29T20:14:24,dsjc250.5.col,250,28,Tabú,default,0,42,31,10.7143,26124.323,False,True,0
+2026-11-29T20:14:28,dsjc250.5.col,250,28,Tabú,default,1,43,31,10.7143,26153.298,False,True,0
+2026-11-29T20:14:49,dsjc250.5.col,250,28,Tabú,default,2,44,32,14.2857,25711.304,False,True,0
+2026-11-29T20:14:57,dsjc250.5.col,250,28,Tabú,default,3,45,31,10.7143,28615.467,False,True,0
+2026-11-29T20:15:22,dsjc250.5.col,250,28,Búsqueda Local,default,0,42,37,32.1429,893.469,False,True,0
+2026-11-29T20:15:22,dsjc250.5.col,250,28,DSatur,default,0,,37,32.1429,981.851,False,True,0
+2026-11-29T20:15:23,dsjc250.5.col,250,28,Búsqueda Local,default,1,43,37,32.1429,667.969,False,True,0
+2026-11-29T20:15:23,dsjc250.5.col,250,28,Búsqueda Local,default,2,44,37,32.1429,646.366,False,True,0
+2026-11-29T20:15:24,dsjc250.5.col,250,28,Búsqueda Local,default,4,46,37,32.1429,559.2,False,True,0
+2026-11-29T20:15:24,dsjc250.5.col,250,28,Búsqueda Local,default,3,45,37,32.1429,641.529,False,True,0
+2026-11-29T20:15:24,dsjc250.5.col,250,28,Búsqueda Local,default,5,47,37,32.1429,623.34,False,True,0
+2026-11-29T20:15:24,dsjc250.5.col,250,28,Búsqueda Local,default,6,48,37,32.1429,638.737,False,True,0
+2026-11-29T20:15:25,dsjc250.5.col,250,28,Búsqueda Local,default,7,49,37,32.1429,666.503,False,True,0
+2026-11-29T20:15:25,dsjc250.5.col,250,28,Búsqueda Local,default,8,50,37,32.1429,625.649,False,True,0
+2026-11-29T20:15:26,dsjc250.5.col,250,28,Búsqueda Local,default,9,51,37,32.1429,1011.079,False,True,0
+2026-11-29T20:15:26,dsjc250.5.col,250,28,ILS,default,0,42,37,32.1429,1208.052,False,True,0
+2026-11-29T20:15:27,dsjc250.5.col,250,28,ILS,default,1,43,37,32.1429,1023.948,False,True,0
+2026-11-29T20:15:27,dsjc250.5.col,250,28,ILS,default,2,44,37,32.1429,1045.457,False,True,0
+2026-11-29T20:15:29,dsjc250.5.col,250,28,ILS,default,4,46,37,32.1429,1220.797,False,True,0
+2026-11-29T20:15:29,dsjc250.5.col,250,28,ILS,default,3,45,37,32.1429,1706.46,False,True,0
+2026-11-29T20:15:30,dsjc250.5.col,250,28,ILS,default,5,47,37,32.1429,854.792,False,True,0
+2026-11-29T20:15:30,dsjc250.5.col,250,28,ILS,default,6,48,37,32.1429,897.062,False,True,0
+2026-11-29T20:15:31,dsjc250.5.col,250,28,ILS,default,7,49,37,32.1429,747.183,False,True,0
+2026-11-29T20:15:31,dsjc250.5.col,250,28,ILS,default,8,50,37,32.1429,696.881,False,True,0
+2026-11-29T20:15:31,dsjc250.5.col,250,28,ILS,default,9,51,37,32.1429,702.062,False,True,0
+2026-11-29T20:15:36,dsjc250.5.col,250,28,ILS IA,default,0,42,33,17.8571,4822.933,False,True,0
+2026-11-29T20:15:38,dsjc250.5.col,250,28,ILS IA,default,2,44,34,21.4286,2461.347,False,True,0
+2026-11-29T20:15:38,dsjc250.5.col,250,28,ILS IA,default,1,43,32,14.2857,6956.047,False,True,0
+2026-11-29T20:15:41,dsjc250.5.col,250,28,ILS IA,default,3,45,34,21.4286,3112.161,False,True,0
+2026-11-29T20:15:42,dsjc250.5.col,250,28,ILS IA,default,4,46,33,17.8571,3336.6,False,True,0
+2026-11-29T20:15:44,dsjc250.5.col,250,28,ILS IA,default,5,47,34,21.4286,2572.119,False,True,0
+2026-11-29T20:15:47,dsjc250.5.col,250,28,ILS IA,default,7,49,33,17.8571,2817.365,False,True,0
+2026-11-29T20:15:48,dsjc250.5.col,250,28,ILS IA,default,6,48,32,14.2857,6064.402,False,True,0
+2026-11-29T20:15:50,dsjc250.5.col,250,28,ILS IA,default,9,51,33,17.8571,2387.589,False,True,0
+2026-11-29T20:15:55,dsjc250.5.col,250,28,ILS IA,default,8,50,33,17.8571,7770.491,False,True,0
+2026-11-29T20:16:17,dsjc250.5.col,250,28,Tabú,default,0,42,31,10.7143,26226.239,False,True,0
+2026-11-29T20:16:21,dsjc250.5.col,250,28,Tabú,default,1,43,31,10.7143,26449.131,False,True,0
+2026-11-29T20:16:41,dsjc250.5.col,250,28,Tabú,default,2,44,32,14.2857,24413.632,False,True,0
+2026-11-29T20:16:48,dsjc250.5.col,250,28,Tabú,default,3,45,31,10.7143,26920.583,False,True,0
+2026-11-29T20:17:05,dsjc250.5.col,250,28,Tabú,default,4,46,31,10.7143,24399.826,False,True,0
+2026-11-29T20:17:15,dsjc250.5.col,250,28,Tabú,default,5,47,31,10.7143,26653.932,False,True,0
+2026-11-29T20:17:29,dsjc250.5.col,250,28,Tabú,default,6,48,32,14.2857,23915.635,False,True,0
+2026-11-29T20:17:52,dsjc250.5.col,250,28,Tabú,default,7,49,30,7.1429,37061.607,False,True,0
+2026-11-29T20:18:00,dsjc250.5.col,250,28,Tabú,default,8,50,31,10.7143,30896.605,False,True,0
+2026-11-29T20:18:03,dsjc250.5.col,250,28,Tabú IA,default,0,42,31,10.7143,2153.82,False,True,0
+2026-11-29T20:18:07,dsjc250.5.col,250,28,Tabú IA,default,1,43,30,7.1429,4407.633,False,True,0
+2026-11-29T20:18:10,dsjc250.5.col,250,28,Tabú IA,default,2,44,30,7.1429,3017.107,False,True,0
+2026-11-29T20:18:12,dsjc250.5.col,250,28,Tabú IA,default,3,45,31,10.7143,2179.88,False,True,0
+2026-11-29T20:18:15,dsjc250.5.col,250,28,Tabú IA,default,4,46,31,10.7143,2188.729,False,True,0
+2026-11-29T20:18:30,dsjc250.5.col,250,28,Búsqueda Local,default,0,42,37,32.1429,771.629,False,True,0
+2026-11-29T20:18:30,dsjc250.5.col,250,28,DSatur,default,0,,37,32.1429,811.217,False,True,0
+2026-11-29T20:18:31,dsjc250.5.col,250,28,Búsqueda Local,default,1,43,37,32.1429,734.592,False,True,0
+2026-11-29T20:18:31,dsjc250.5.col,250,28,Búsqueda Local,default,2,44,37,32.1429,862.345,False,True,0
+2026-11-29T20:18:32,dsjc250.5.col,250,28,Búsqueda Local,default,3,45,37,32.1429,605.906,False,True,0
+2026-11-29T20:18:32,dsjc250.5.col,250,28,Búsqueda Local,default,4,46,37,32.1429,658.441,False,True,0
+2026-11-29T20:18:32,dsjc250.5.col,250,28,Búsqueda Local,default,5,47,37,32.1429,620.803,False,True,0
+2026-11-29T20:18:33,dsjc250.5.col,250,28,Búsqueda Local,default,6,48,37,32.1429,597.845,False,True,0
+2026-11-29T20:18:33,dsjc250.5.col,250,28,Búsqueda Local,default,7,49,37,32.1429,682.831,False,True,0
+2026-11-29T20:18:33,dsjc250.5.col,250,28,Búsqueda Local,default,8,50,37,32.1429,677.786,False,True,0
+2026-11-29T20:18:34,dsjc250.5.col,250,28,Búsqueda Local,default,9,51,37,32.1429,564.902,False,True,0
+2026-11-29T20:18:34,dsjc250.5.col,250,28,ILS,default,0,42,37,32.1429,580.024,False,True,0
+2026-11-29T20:18:35,dsjc250.5.col,250,28,ILS,default,1,43,37,32.1429,609.278,False,True,0
+2026-11-29T20:18:35,dsjc250.5.col,250,28,ILS,default,2,44,37,32.1429,591.793,False,True,0
+2026-11-29T20:18:35,dsjc250.5.col,250,28,ILS,default,3,45,37,32.1429,580.996,False,True,0
+2026-11-29T20:18:35,dsjc250.5.col,250,28,ILS,default,4,46,37,32.1429,579.486,False,True,0
+2026-11-29T20:18:36,dsjc250.5.col,250,28,ILS,default,5,47,37,32.1429,580.03,False,True,0
+2026-11-29T20:18:36,dsjc250.5.col,250,28,ILS,default,6,48,37,32.1429,585.604,False,True,0
+2026-11-29T20:18:36,dsjc250.5.col,250,28,ILS,default,7,49,37,32.1429,582.244,False,True,0
+2026-11-29T20:18:37,dsjc250.5.col,250,28,ILS,default,8,50,37,32.1429,581.25,False,True,0
+2026-11-29T20:18:37,dsjc250.5.col,250,28,ILS,default,9,51,37,32.1429,585.983,False,True,0
+2026-11-29T20:18:41,dsjc250.5.col,250,28,ILS IA,default,0,42,33,17.8571,4546.043,False,True,0
+2026-11-29T20:18:44,dsjc250.5.col,250,28,ILS IA,default,2,44,34,21.4286,2472.092,False,True,0
+2026-11-29T20:18:44,dsjc250.5.col,250,28,ILS IA,default,1,43,32,14.2857,6800.36,False,True,0
+2026-11-29T20:18:47,dsjc250.5.col,250,28,ILS IA,default,3,45,34,21.4286,3014.037,False,True,0
+2026-11-29T20:18:47,dsjc250.5.col,250,28,ILS IA,default,4,46,33,17.8571,3107.018,False,True,0
+2026-11-29T20:18:49,dsjc250.5.col,250,28,ILS IA,default,5,47,34,21.4286,2429.979,False,True,0
+2026-11-29T20:18:52,dsjc250.5.col,250,28,ILS IA,default,7,49,33,17.8571,2729.014,False,True,0
+2026-11-29T20:18:53,dsjc250.5.col,250,28,ILS IA,default,6,48,32,14.2857,6077.238,False,True,0
+2026-11-29T20:18:56,dsjc250.5.col,250,28,ILS IA,default,9,51,33,17.8571,2487.43,False,True,0
+2026-11-29T20:19:00,dsjc250.5.col,250,28,ILS IA,default,8,50,33,17.8571,7992.916,False,True,0
+2026-11-29T20:19:21,dsjc250.5.col,250,28,Tabú,default,0,42,31,10.7143,25669.832,False,True,0
+2026-11-29T20:19:26,dsjc250.5.col,250,28,Tabú,default,1,43,31,10.7143,25998.158,False,True,0
+2026-11-29T20:19:45,dsjc250.5.col,250,28,Tabú,default,2,44,32,14.2857,24012.658,False,True,0
+2026-11-29T20:19:52,dsjc250.5.col,250,28,Tabú,default,3,45,31,10.7143,26341.454,False,True,0
+2026-11-29T20:20:10,dsjc250.5.col,250,28,Tabú,default,4,46,31,10.7143,24385.12,False,True,0
+2026-11-29T20:20:19,dsjc250.5.col,250,28,Tabú,default,5,47,31,10.7143,26366.273,False,True,0
+2026-11-29T20:20:33,dsjc250.5.col,250,28,Tabú,default,6,48,32,14.2857,23498.306,False,True,0
+2026-11-29T20:20:54,dsjc250.5.col,250,28,Tabú,default,7,49,30,7.1429,35114.409,False,True,0
+2026-11-29T20:21:02,dsjc250.5.col,250,28,Tabú,default,8,50,31,10.7143,28479.057,False,True,0
+2026-11-29T20:21:04,dsjc250.5.col,250,28,Tabú IA,default,0,42,31,10.7143,1936.299,False,True,0
+2026-11-29T20:21:07,dsjc250.5.col,250,28,Tabú IA,default,1,43,30,7.1429,2952.481,False,True,0
+2026-11-29T20:21:10,dsjc250.5.col,250,28,Tabú IA,default,2,44,30,7.1429,2573.304,False,True,0
+2026-11-29T20:21:12,dsjc250.5.col,250,28,Tabú IA,default,3,45,31,10.7143,1930.875,False,True,0
+2026-11-29T20:21:13,dsjc250.5.col,250,28,Tabú IA,default,4,46,31,10.7143,1776.505,False,True,0
+2026-11-29T20:21:16,dsjc250.5.col,250,28,Tabú IA,default,5,47,31,10.7143,2190.888,False,True,0
+2026-11-29T20:21:18,dsjc250.5.col,250,28,Tabú IA,default,6,48,30,7.1429,2613.5,False,True,0
+2026-11-29T20:21:21,dsjc250.5.col,250,28,Tabú IA,default,7,49,30,7.1429,2989.181,False,True,0
+2026-11-29T20:21:23,dsjc250.5.col,250,28,Tabú IA,default,8,50,31,10.7143,1897.049,False,True,0
+2026-11-29T20:21:25,dsjc250.5.col,250,28,Tabú IA,default,9,51,31,10.7143,2138.83,False,True,0
+2026-11-29T20:21:26,dsjc250.5.col,250,28,Recocido Simulado,default,0,42,37,32.1429,759.318,False,True,0
+2026-11-29T20:21:26,dsjc250.5.col,250,28,Tabú,default,9,51,31,10.7143,32294.064,False,True,0
+2026-11-29T20:21:27,dsjc250.5.col,250,28,Recocido Simulado,default,1,43,37,32.1429,786.966,False,True,0
+2026-11-29T20:21:27,dsjc250.5.col,250,28,Recocido Simulado,default,2,44,37,32.1429,775.616,False,True,0
+2026-11-29T20:21:28,dsjc250.5.col,250,28,Recocido Simulado,default,3,45,37,32.1429,775.122,False,True,0
+2026-11-29T20:21:28,dsjc250.5.col,250,28,Recocido Simulado,default,4,46,37,32.1429,774.765,False,True,0
+2026-11-29T20:21:29,dsjc250.5.col,250,28,Recocido Simulado,default,5,47,37,32.1429,794.905,False,True,0
+2026-11-29T20:21:29,dsjc250.5.col,250,28,Recocido Simulado,default,6,48,37,32.1429,784.11,False,True,0
+2026-11-29T20:21:30,dsjc250.5.col,250,28,Recocido Simulado,default,7,49,37,32.1429,801.14,False,True,0
+2026-11-29T20:21:30,dsjc250.5.col,250,28,Recocido Simulado,default,8,50,37,32.1429,787.616,False,True,0
+2026-11-29T20:21:30,dsjc250.5.col,250,28,Recocido Simulado,default,9,51,37,32.1429,843.638,False,True,0
+2026-11-29T20:21:32,dsjc250.5.col,250,28,Recocido Simulado IA,default,0,42,35,25.0,1936.266,False,True,0
+2026-11-29T20:21:32,dsjc250.5.col,250,28,Recocido Simulado IA,default,1,43,36,28.5714,1557.901,False,True,0
+2026-11-29T20:21:33,dsjc250.5.col,250,28,Recocido Simulado IA,default,2,44,36,28.5714,1541.316,False,True,0
+2026-11-29T20:21:34,dsjc250.5.col,250,28,Recocido Simulado IA,default,3,45,36,28.5714,1555.353,False,True,0
+2026-11-29T20:21:35,dsjc250.5.col,250,28,Recocido Simulado IA,default,4,46,35,25.0,2209.032,False,True,0
+2026-11-29T20:21:36,dsjc250.5.col,250,28,Recocido Simulado IA,default,5,47,35,25.0,1828.065,False,True,0
+2026-11-29T20:21:37,dsjc250.5.col,250,28,Recocido Simulado IA,default,6,48,35,25.0,1886.995,False,True,0
+2026-11-29T20:21:37,dsjc250.5.col,250,28,Recocido Simulado IA,default,7,49,35,25.0,1870.967,False,True,0
+2026-11-29T20:21:39,dsjc250.5.col,250,28,Recocido Simulado IA,default,9,51,35,25.0,1975.03,False,True,0
+2026-11-29T20:21:40,dsjc250.5.col,250,28,Recocido Simulado IA,default,8,50,34,21.4286,2896.388,False,True,0
+2026-11-29T20:21:56,dsjc250.5.col,250,28,GRASP,default,0,42,37,32.1429,16424.725,False,True,0
+2026-11-29T20:21:57,dsjc250.5.col,250,28,GRASP,default,1,43,36,28.5714,16265.497,False,True,0
+2026-11-29T20:22:13,dsjc250.5.col,250,28,GRASP,default,2,44,36,28.5714,16618.049,False,True,0
+2026-11-29T20:22:13,dsjc250.5.col,250,28,GRASP,default,3,45,37,32.1429,16575.399,False,True,0
+2026-11-29T20:22:29,dsjc250.5.col,250,28,GRASP,default,4,46,36,28.5714,16366.269,False,True,0
+2026-11-29T20:22:30,dsjc250.5.col,250,28,GRASP,default,5,47,36,28.5714,16378.778,False,True,0
+2026-11-29T20:22:45,dsjc250.5.col,250,28,GRASP,default,6,48,36,28.5714,16401.515,False,True,0
+2026-11-29T20:22:46,dsjc250.5.col,250,28,GRASP,default,7,49,37,32.1429,16312.344,False,True,0
+2026-11-29T20:23:03,dsjc250.5.col,250,28,GRASP,default,9,51,36,28.5714,17264.855,False,True,0
+2026-11-29T20:23:04,dsjc250.5.col,250,28,GRASP,default,8,50,36,28.5714,18203.362,False,True,0
+2026-11-29T20:23:11,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",0,42,40,42.8571,7369.89,False,True,0
+2026-11-29T20:23:11,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",1,43,40,42.8571,7553.946,False,True,0
+2026-11-29T20:23:18,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",2,44,40,42.8571,7381.03,False,True,0
+2026-11-29T20:23:20,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",3,45,40,42.8571,8287.648,False,True,0
+2026-11-29T20:23:26,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",4,46,40,42.8571,7987.537,False,True,0
+2026-11-29T20:23:27,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",5,47,40,42.8571,7320.282,False,True,0
+2026-11-29T20:23:34,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",6,48,40,42.8571,7554.792,False,True,0
+2026-11-29T20:23:35,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",7,49,40,42.8571,7796.305,False,True,0
+2026-11-29T20:23:41,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",8,50,40,42.8571,6653.525,False,True,0
+2026-11-29T20:23:42,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",9,51,40,42.8571,6740.872,False,True,0
+2026-11-29T20:23:53,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",0,42,40,42.8571,12353.581,False,True,0
+2026-11-29T20:23:54,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",1,43,40,42.8571,12300.22,False,True,0
+2026-11-29T20:24:05,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",2,44,40,42.8571,12302.666,False,True,0
+2026-11-29T20:24:07,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",3,45,40,42.8571,12326.976,False,True,0
+2026-11-29T20:24:18,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",4,46,40,42.8571,12134.236,False,True,0
+2026-11-29T20:24:19,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",5,47,40,42.8571,12100.832,False,True,0
+2026-11-29T20:24:30,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",6,48,40,42.8571,12128.114,False,True,0
+2026-11-29T20:24:31,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",7,49,40,42.8571,12231.304,False,True,0
+2026-11-29T20:24:43,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",9,51,40,42.8571,12218.997,False,True,0
+2026-11-29T20:24:49,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",8,50,40,42.8571,19700.535,False,True,0
+2026-11-29T20:25:13,dsjc250.5.col,250,28,ACO,default,0,42,35,25.0,30017.981,False,True,0
+2026-11-29T20:25:20,dsjc250.5.col,250,28,ACO,default,1,43,35,25.0,30025.832,False,True,0
+2026-11-29T20:25:43,dsjc250.5.col,250,28,ACO,default,2,44,35,25.0,30036.516,False,True,0
+2026-11-29T20:25:50,dsjc250.5.col,250,28,ACO,default,3,45,35,25.0,30006.03,False,True,0
+2026-11-29T20:26:13,dsjc250.5.col,250,28,ACO,default,4,46,36,28.5714,30009.072,False,True,0
+2026-11-29T20:26:20,dsjc250.5.col,250,28,ACO,default,5,47,35,25.0,30006.025,False,True,0
+2026-11-29T20:26:44,dsjc250.5.col,250,28,ACO,default,6,48,36,28.5714,30009.053,False,True,0
+2026-11-29T20:26:50,dsjc250.5.col,250,28,ACO,default,7,49,35,25.0,30009.755,False,True,0
+2026-11-29T20:27:14,dsjc250.5.col,250,28,ACO,default,8,50,35,25.0,30003.226,False,True,0
+2026-11-29T20:27:20,dsjc250.5.col,250,28,ACO,default,9,51,36,28.5714,30007.457,False,True,0
+2026-11-29T20:27:21,dsjc500.1.col,500,12,DSatur,default,0,,16,33.3333,1193.623,False,True,0
+2026-11-29T20:27:21,dsjc500.1.col,500,12,Búsqueda Local,default,0,42,16,33.3333,1235.187,False,True,0
+2026-11-29T20:27:23,dsjc500.1.col,500,12,Búsqueda Local,default,1,43,16,33.3333,1362.255,False,True,0
+2026-11-29T20:27:23,dsjc500.1.col,500,12,Búsqueda Local,default,2,44,16,33.3333,1325.786,False,True,0
+2026-11-29T20:27:24,dsjc500.1.col,500,12,Búsqueda Local,default,3,45,16,33.3333,1495.072,False,True,0
+2026-11-29T20:27:24,dsjc500.1.col,500,12,Búsqueda Local,default,4,46,16,33.3333,1519.052,False,True,0
+2026-11-29T20:27:25,dsjc500.1.col,500,12,Búsqueda Local,default,5,47,16,33.3333,1261.985,False,True,0
+2026-11-29T20:27:26,dsjc500.1.col,500,12,Búsqueda Local,default,6,48,16,33.3333,1237.864,False,True,0
+2026-11-29T20:27:27,dsjc500.1.col,500,12,Búsqueda Local,default,7,49,16,33.3333,1680.88,False,True,0
+2026-11-29T20:27:27,dsjc500.1.col,500,12,Búsqueda Local,default,8,50,16,33.3333,1690.831,False,True,0
+2026-11-29T20:27:29,dsjc500.1.col,500,12,Búsqueda Local,default,9,51,16,33.3333,1329.32,False,True,0
+2026-11-29T20:27:29,dsjc500.1.col,500,12,ILS,default,0,42,16,33.3333,1454.681,False,True,0
+2026-11-29T20:27:30,dsjc500.1.col,500,12,ILS,default,1,43,16,33.3333,1496.532,False,True,0
+2026-11-29T20:27:30,dsjc500.1.col,500,12,ILS,default,2,44,16,33.3333,1446.484,False,True,0
+2026-11-29T20:27:31,dsjc500.1.col,500,12,ILS,default,3,45,16,33.3333,1146.955,False,True,0
+2026-11-29T20:27:32,dsjc500.1.col,500,12,ILS,default,4,46,16,33.3333,1291.28,False,True,0
+2026-11-29T20:27:33,dsjc500.1.col,500,12,ILS,default,5,47,16,33.3333,1280.232,False,True,0
+2026-11-29T20:27:33,dsjc500.1.col,500,12,ILS,default,6,48,16,33.3333,1212.702,False,True,0
+2026-11-29T20:27:35,dsjc500.1.col,500,12,ILS,default,7,49,16,33.3333,1699.594,False,True,0
+2026-11-29T20:27:35,dsjc500.1.col,500,12,ILS,default,8,50,16,33.3333,1673.697,False,True,0
+2026-11-29T20:28:20,dsjc250.5.col,250,28,Búsqueda Local,default,0,42,37,32.1429,1157.27,False,True,0
+2026-11-29T20:28:20,dsjc250.5.col,250,28,DSatur,default,0,,37,32.1429,1311.577,False,True,0
+2026-11-29T20:28:22,dsjc250.5.col,250,28,Búsqueda Local,default,1,43,37,32.1429,1190.896,False,True,0
+2026-11-29T20:28:22,dsjc250.5.col,250,28,Búsqueda Local,default,2,44,37,32.1429,1153.111,False,True,0
+2026-11-29T20:28:38,dsjc250.5.col,250,28,Búsqueda Local,default,0,42,37,32.1429,907.534,False,True,0
+2026-11-29T20:28:38,dsjc250.5.col,250,28,DSatur,default,0,,37,32.1429,1350.904,False,True,0
+2026-11-29T20:28:39,dsjc250.5.col,250,28,Búsqueda Local,default,1,43,37,32.1429,1148.042,False,True,0
+2026-11-29T20:28:39,dsjc250.5.col,250,28,Búsqueda Local,default,2,44,37,32.1429,852.641,False,True,0
+2026-11-29T20:28:40,dsjc250.5.col,250,28,Búsqueda Local,default,3,45,37,32.1429,782.241,False,True,0
+2026-11-29T20:28:40,dsjc250.5.col,250,28,Búsqueda Local,default,4,46,37,32.1429,820.599,False,True,0
+2026-11-29T20:28:41,dsjc250.5.col,250,28,Búsqueda Local,default,5,47,37,32.1429,1157.763,False,True,0
+2026-11-29T20:28:41,dsjc250.5.col,250,28,Búsqueda Local,default,6,48,37,32.1429,1029.387,False,True,0
+2026-11-29T20:28:42,dsjc250.5.col,250,28,Búsqueda Local,default,7,49,37,32.1429,652.699,False,True,0
+2026-11-29T20:28:42,dsjc250.5.col,250,28,Búsqueda Local,default,8,50,37,32.1429,641.482,False,True,0
+2026-11-29T20:28:43,dsjc250.5.col,250,28,Búsqueda Local,default,9,51,37,32.1429,639.907,False,True,0
+2026-11-29T20:28:43,dsjc250.5.col,250,28,ILS,default,0,42,37,32.1429,612.987,False,True,0
+2026-11-29T20:28:43,dsjc250.5.col,250,28,ILS,default,1,43,37,32.1429,610.682,False,True,0
+2026-11-29T20:28:43,dsjc250.5.col,250,28,ILS,default,2,44,37,32.1429,667.36,False,True,0
+2026-11-29T20:28:44,dsjc250.5.col,250,28,ILS,default,4,46,37,32.1429,751.965,False,True,0
+2026-11-29T20:28:44,dsjc250.5.col,250,28,ILS,default,3,45,37,32.1429,942.696,False,True,0
+2026-11-29T20:28:45,dsjc250.5.col,250,28,ILS,default,5,47,37,32.1429,661.416,False,True,0
+2026-11-29T20:28:45,dsjc250.5.col,250,28,ILS,default,6,48,37,32.1429,632.964,False,True,0
+2026-11-29T20:28:46,dsjc250.5.col,250,28,ILS,default,7,49,37,32.1429,616.314,False,True,0
+2026-11-29T20:28:46,dsjc250.5.col,250,28,ILS,default,8,50,37,32.1429,644.07,False,True,0
+2026-11-29T20:28:46,dsjc250.5.col,250,28,ILS,default,9,51,37,32.1429,620.276,False,True,0
+2026-11-29T20:28:51,dsjc250.5.col,250,28,ILS IA,default,0,42,33,17.8571,5427.825,False,True,0
+2026-11-29T20:28:55,dsjc250.5.col,250,28,ILS IA,default,2,44,34,21.4286,3284.723,False,True,0
+2026-11-29T20:28:56,dsjc250.5.col,250,28,ILS IA,default,1,43,32,14.2857,9239.5,False,True,0
+2026-11-29T20:28:59,dsjc250.5.col,250,28,ILS IA,default,3,45,34,21.4286,4782.283,False,True,0
+2026-11-29T20:29:00,dsjc250.5.col,250,28,ILS IA,default,4,46,33,17.8571,4700.526,False,True,0
+2026-11-29T20:29:02,dsjc250.5.col,250,28,ILS IA,default,5,47,34,21.4286,2658.863,False,True,0
+2026-11-29T20:29:06,dsjc250.5.col,250,28,ILS IA,default,7,49,33,17.8571,3897.968,False,True,0
+2026-11-29T20:29:08,dsjc250.5.col,250,28,ILS IA,default,6,48,32,14.2857,7245.824,False,True,0
+2026-11-29T20:29:10,dsjc250.5.col,250,28,ILS IA,default,9,51,33,17.8571,2587.019,False,True,0
+2026-11-29T20:29:15,dsjc250.5.col,250,28,ILS IA,default,8,50,33,17.8571,8645.313,False,True,0
+2026-11-29T20:29:38,dsjc250.5.col,250,28,Tabú,default,0,42,31,10.7143,27585.903,False,True,0
+2026-11-29T20:29:43,dsjc250.5.col,250,28,Tabú,default,1,43,31,10.7143,28581.226,False,True,0
+2026-11-29T20:30:04,dsjc250.5.col,250,28,Tabú,default,2,44,32,14.2857,26128.635,False,True,0
+2026-11-29T20:30:12,dsjc250.5.col,250,28,Tabú,default,3,45,31,10.7143,28891.099,False,True,0
+2026-11-29T20:30:30,dsjc250.5.col,250,28,Tabú,default,4,46,31,10.7143,25818.328,False,True,0
+2026-11-29T20:30:41,dsjc250.5.col,250,28,Tabú,default,5,47,31,10.7143,28170.367,False,True,0
+2026-11-29T20:30:55,dsjc250.5.col,250,28,Tabú,default,6,48,32,14.2857,25394.34,False,True,0
+2026-11-29T20:31:18,dsjc250.5.col,250,28,Tabú,default,7,49,30,7.1429,37064.827,False,True,0
+2026-11-29T20:31:25,dsjc250.5.col,250,28,Tabú,default,8,50,31,10.7143,29959.183,False,True,0
+2026-11-29T20:31:53,dsjc250.5.col,250,28,Tabú,default,9,51,31,10.7143,34944.977,False,True,0
+2026-11-29T20:33:47,dsjc250.5.col,250,28,Tabú IA,default,0,42,29,3.5714,141778.601,False,True,0
+2026-11-29T20:34:33,dsjc250.5.col,250,28,Tabú IA,default,1,43,29,3.5714,160046.646,False,True,0
+2026-11-29T20:36:13,dsjc250.5.col,250,28,Tabú IA,default,2,44,29,3.5714,145908.673,False,True,0
+2026-11-29T20:37:00,dsjc250.5.col,250,28,Tabú IA,default,3,45,29,3.5714,147381.736,False,True,0
+2026-11-29T20:38:52,dsjc250.5.col,250,28,Tabú IA,default,4,46,29,3.5714,159235.535,False,True,0
+2026-11-29T20:39:25,dsjc250.5.col,250,28,Tabú IA,default,5,47,29,3.5714,144808.708,False,True,0
+2026-11-29T20:40:26,dsjc250.5.col,250,28,Búsqueda Local,default,0,42,37,32.1429,1414.807,False,True,0
+2026-11-29T20:40:27,dsjc250.5.col,250,28,DSatur,default,0,,37,32.1429,1715.324,False,True,0
+2026-11-29T20:40:27,dsjc250.5.col,250,28,Búsqueda Local,default,1,43,37,32.1429,962.414,False,True,0
+2026-11-29T20:40:28,dsjc250.5.col,250,28,Búsqueda Local,default,2,44,37,32.1429,980.135,False,True,0
+2026-11-29T20:40:28,dsjc250.5.col,250,28,Búsqueda Local,default,3,45,37,32.1429,826.076,False,True,0
+2026-11-29T20:40:29,dsjc250.5.col,250,28,Búsqueda Local,default,4,46,37,32.1429,852.469,False,True,0
+2026-11-29T20:40:29,dsjc250.5.col,250,28,Búsqueda Local,default,5,47,37,32.1429,749.336,False,True,0
+2026-11-29T20:40:29,dsjc250.5.col,250,28,Búsqueda Local,default,6,48,37,32.1429,607.844,False,True,0
+2026-11-29T20:40:30,dsjc250.5.col,250,28,Búsqueda Local,default,7,49,37,32.1429,669.305,False,True,0
+2026-11-29T20:40:30,dsjc250.5.col,250,28,Búsqueda Local,default,8,50,37,32.1429,802.091,False,True,0
+2026-11-29T20:40:30,dsjc250.5.col,250,28,Búsqueda Local,default,9,51,37,32.1429,655.263,False,True,0
+2026-11-29T20:40:31,dsjc250.5.col,250,28,ILS,default,0,42,37,32.1429,653.475,False,True,0
+2026-11-29T20:40:31,dsjc250.5.col,250,28,ILS,default,1,43,37,32.1429,638.573,False,True,0
+2026-11-29T20:40:32,dsjc250.5.col,250,28,ILS,default,2,44,37,32.1429,642.449,False,True,0
+2026-11-29T20:40:32,dsjc250.5.col,250,28,ILS,default,3,45,37,32.1429,597.06,False,True,0
+2026-11-29T20:40:32,dsjc250.5.col,250,28,ILS,default,4,46,37,32.1429,633.816,False,True,0
+2026-11-29T20:40:33,dsjc250.5.col,250,28,ILS,default,5,47,37,32.1429,651.433,False,True,0
+2026-11-29T20:40:33,dsjc250.5.col,250,28,ILS,default,6,48,37,32.1429,614.057,False,True,0
+2026-11-29T20:40:33,dsjc250.5.col,250,28,ILS,default,7,49,37,32.1429,623.164,False,True,0
+2026-11-29T20:40:34,dsjc250.5.col,250,28,ILS,default,8,50,37,32.1429,607.079,False,True,0
+2026-11-29T20:40:34,dsjc250.5.col,250,28,ILS,default,9,51,37,32.1429,623.221,False,True,0
+2026-11-29T20:40:39,dsjc250.5.col,250,28,ILS IA,default,0,42,33,17.8571,5114.721,False,True,0
+2026-11-29T20:40:41,dsjc250.5.col,250,28,ILS IA,default,1,43,32,14.2857,7370.613,False,True,0
+2026-11-29T20:40:41,dsjc250.5.col,250,28,ILS IA,default,2,44,34,21.4286,2723.383,False,True,0
+2026-11-29T20:40:45,dsjc250.5.col,250,28,ILS IA,default,3,45,34,21.4286,3228.864,False,True,0
+2026-11-29T20:40:45,dsjc250.5.col,250,28,ILS IA,default,4,46,33,17.8571,3335.668,False,True,0
+2026-11-29T20:40:47,dsjc250.5.col,250,28,ILS IA,default,5,47,34,21.4286,2622.581,False,True,0
+2026-11-29T20:40:50,dsjc250.5.col,250,28,ILS IA,default,7,49,33,17.8571,2877.859,False,True,0
+2026-11-29T20:40:52,dsjc250.5.col,250,28,ILS IA,default,6,48,32,14.2857,6595.071,False,True,0
+2026-11-29T20:40:54,dsjc250.5.col,250,28,ILS IA,default,9,51,33,17.8571,2697.796,False,True,0
+2026-11-29T20:40:59,dsjc250.5.col,250,28,ILS IA,default,8,50,33,17.8571,8693.11,False,True,0
+2026-11-29T20:41:27,dsjc250.5.col,250,28,Tabú,default,0,42,31,10.7143,32147.315,False,True,0
+2026-11-29T20:41:32,dsjc250.5.col,250,28,Tabú,default,1,43,31,10.7143,32640.456,False,True,0
+2026-11-29T20:41:53,dsjc250.5.col,250,28,Tabú,default,2,44,32,14.2857,26605.476,False,True,0
+2026-11-29T20:42:00,dsjc250.5.col,250,28,Tabú,default,3,45,31,10.7143,28787.635,False,True,0
+2026-11-29T20:42:20,dsjc250.5.col,250,28,Tabú,default,4,46,31,10.7143,26669.165,False,True,0
+2026-11-29T20:42:30,dsjc250.5.col,250,28,Tabú,default,5,47,31,10.7143,29640.381,False,True,0
+2026-11-29T20:42:45,dsjc250.5.col,250,28,Tabú,default,6,48,32,14.2857,25493.762,False,True,0
+2026-11-29T20:43:09,dsjc250.5.col,250,28,Tabú,default,7,49,30,7.1429,38490.925,False,True,0
+2026-11-29T20:43:16,dsjc250.5.col,250,28,Tabú,default,8,50,31,10.7143,30532.991,False,True,0
+2026-11-29T20:43:44,dsjc250.5.col,250,28,Tabú,default,9,51,31,10.7143,35114.355,False,True,0
+2026-11-29T20:46:36,dsjc250.5.col,250,28,Tabú IA,default,0,42,,,200000.0,True,False,-1
+2026-11-29T20:47:04,dsjc250.5.col,250,28,Tabú IA,default,1,43,,,200000.0,True,False,-1
+2026-11-29T20:49:56,dsjc250.5.col,250,28,Tabú IA,default,2,44,,,200000.0,True,False,-1
+2026-11-29T20:50:24,dsjc250.5.col,250,28,Tabú IA,default,3,45,,,200000.0,True,False,-1
+2026-11-29T20:52:30,dsjc250.5.col,250,28,Búsqueda Local,default,0,42,37,32.1429,1088.046,False,True,0
+2026-11-29T20:52:31,dsjc250.5.col,250,28,DSatur,default,0,,37,32.1429,1177.6,False,True,0
+2026-11-29T20:52:32,dsjc250.5.col,250,28,Búsqueda Local,default,1,43,37,32.1429,1013.599,False,True,0
+2026-11-29T20:52:32,dsjc250.5.col,250,28,Búsqueda Local,default,2,44,37,32.1429,1239.171,False,True,0
+2026-11-29T20:52:32,dsjc250.5.col,250,28,Búsqueda Local,default,3,45,37,32.1429,873.231,False,True,0
+2026-11-29T20:52:33,dsjc250.5.col,250,28,Búsqueda Local,default,4,46,37,32.1429,1031.439,False,True,0
+2026-11-29T20:52:33,dsjc250.5.col,250,28,Búsqueda Local,default,5,47,37,32.1429,835.795,False,True,0
+2026-11-29T20:52:34,dsjc250.5.col,250,28,Búsqueda Local,default,6,48,37,32.1429,785.611,False,True,0
+2026-11-29T20:52:34,dsjc250.5.col,250,28,Búsqueda Local,default,7,49,37,32.1429,754.128,False,True,0
+2026-11-29T20:52:35,dsjc250.5.col,250,28,Búsqueda Local,default,8,50,37,32.1429,760.523,False,True,0
+2026-11-29T20:52:35,dsjc250.5.col,250,28,Búsqueda Local,default,9,51,37,32.1429,950.141,False,True,0
+2026-11-29T20:52:36,dsjc250.5.col,250,28,ILS,default,0,42,37,32.1429,928.116,False,True,0
+2026-11-29T20:52:36,dsjc250.5.col,250,28,ILS,default,1,43,37,32.1429,666.508,False,True,0
+2026-11-29T20:52:46,dsjc250.5.col,250,28,Búsqueda Local,default,0,42,37,32.1429,1048.426,False,True,0
+2026-11-29T20:52:46,dsjc250.5.col,250,28,DSatur,default,0,,37,32.1429,1445.353,False,True,0
+2026-11-29T20:52:46,dsjc250.5.col,250,28,Búsqueda Local,default,1,43,37,32.1429,705.055,False,True,0
+2026-11-29T20:52:47,dsjc250.5.col,250,28,Búsqueda Local,default,2,44,37,32.1429,693.082,False,True,0
+2026-11-29T20:52:47,dsjc250.5.col,250,28,Búsqueda Local,default,3,45,37,32.1429,710.971,False,True,0
+2026-11-29T20:52:48,dsjc250.5.col,250,28,Búsqueda Local,default,4,46,37,32.1429,654.648,False,True,0
+2026-11-29T20:52:48,dsjc250.5.col,250,28,Búsqueda Local,default,5,47,37,32.1429,839.044,False,True,0
+2026-11-29T20:52:48,dsjc250.5.col,250,28,Búsqueda Local,default,6,48,37,32.1429,795.791,False,True,0
+2026-11-29T20:52:49,dsjc250.5.col,250,28,Búsqueda Local,default,7,49,37,32.1429,613.306,False,True,0
+2026-11-29T20:52:49,dsjc250.5.col,250,28,Búsqueda Local,default,8,50,37,32.1429,588.426,False,True,0
+2026-11-29T20:52:49,dsjc250.5.col,250,28,Búsqueda Local,default,9,51,37,32.1429,592.128,False,True,0
+2026-11-29T20:52:50,dsjc250.5.col,250,28,ILS,default,0,42,37,32.1429,620.065,False,True,0
+2026-11-29T20:52:50,dsjc250.5.col,250,28,ILS,default,1,43,37,32.1429,633.277,False,True,0
+2026-11-29T20:52:50,dsjc250.5.col,250,28,ILS,default,2,44,37,32.1429,600.274,False,True,0
+2026-11-29T20:52:51,dsjc250.5.col,250,28,ILS,default,3,45,37,32.1429,662.454,False,True,0
+2026-11-29T20:52:51,dsjc250.5.col,250,28,ILS,default,4,46,37,32.1429,635.343,False,True,0
+2026-11-29T20:52:51,dsjc250.5.col,250,28,ILS,default,5,47,37,32.1429,633.233,False,True,0
+2026-11-29T20:52:52,dsjc250.5.col,250,28,ILS,default,6,48,37,32.1429,612.836,False,True,0
+2026-11-29T20:52:52,dsjc250.5.col,250,28,ILS,default,7,49,37,32.1429,828.354,False,True,0
+2026-11-29T20:52:53,dsjc250.5.col,250,28,ILS,default,8,50,37,32.1429,816.682,False,True,0
+2026-11-29T20:52:53,dsjc250.5.col,250,28,ILS,default,9,51,37,32.1429,608.941,False,True,0
+2026-11-29T20:52:58,dsjc250.5.col,250,28,ILS IA,default,0,42,33,17.8571,5015.088,False,True,0
+2026-11-29T20:53:01,dsjc250.5.col,250,28,ILS IA,default,2,44,34,21.4286,2903.301,False,True,0
+2026-11-29T20:53:01,dsjc250.5.col,250,28,ILS IA,default,1,43,32,14.2857,7881.477,False,True,0
+2026-11-29T20:53:04,dsjc250.5.col,250,28,ILS IA,default,3,45,34,21.4286,3191.235,False,True,0
+2026-11-29T20:53:05,dsjc250.5.col,250,28,ILS IA,default,4,46,33,17.8571,3488.469,False,True,0
+2026-11-29T20:53:07,dsjc250.5.col,250,28,ILS IA,default,5,47,34,21.4286,2886.25,False,True,0
+2026-11-29T20:53:10,dsjc250.5.col,250,28,ILS IA,default,7,49,33,17.8571,3164.693,False,True,0
+2026-11-29T20:53:11,dsjc250.5.col,250,28,ILS IA,default,6,48,32,14.2857,6738.433,False,True,0
+2026-11-29T20:53:14,dsjc250.5.col,250,28,ILS IA,default,9,51,33,17.8571,2537.062,False,True,0
+2026-11-29T20:53:18,dsjc250.5.col,250,28,ILS IA,default,8,50,33,17.8571,8219.373,False,True,0
+2026-11-29T20:53:42,dsjc250.5.col,250,28,Tabú,default,0,42,31,10.7143,28028.281,False,True,0
+2026-11-29T20:53:47,dsjc250.5.col,250,28,Tabú,default,1,43,31,10.7143,28752.511,False,True,0
+2026-11-29T20:54:09,dsjc250.5.col,250,28,Tabú,default,2,44,32,14.2857,26521.982,False,True,0
+2026-11-29T20:54:16,dsjc250.5.col,250,28,Tabú,default,3,45,31,10.7143,28514.15,False,True,0
+2026-11-29T20:54:35,dsjc250.5.col,250,28,Tabú,default,4,46,31,10.7143,26451.018,False,True,0
+2026-11-29T20:54:45,dsjc250.5.col,250,28,Tabú,default,5,47,31,10.7143,28957.339,False,True,0
+2026-11-29T20:55:01,dsjc250.5.col,250,28,Tabú,default,6,48,32,14.2857,25729.401,False,True,0
+2026-11-29T20:55:23,dsjc250.5.col,250,28,Tabú,default,7,49,30,7.1429,38240.244,False,True,0
+2026-11-29T20:55:31,dsjc250.5.col,250,28,Tabú,default,8,50,31,10.7143,30372.631,False,True,0
+2026-11-29T20:55:58,dsjc250.5.col,250,28,Tabú,default,9,51,31,10.7143,34600.768,False,True,0
+2026-11-29T20:58:40,dsjc250.5.col,250,28,Tabú IA,default,0,42,29,3.5714,188581.479,False,True,0
+2026-11-29T20:59:18,dsjc250.5.col,250,28,Tabú IA,default,1,43,,,200000.0,True,False,-1
+2026-11-29T20:59:32,dsjc250.5.col,250,28,DSatur,default,0,,37,32.1429,944.796,False,True,0
+2026-11-29T20:59:32,dsjc250.5.col,250,28,Búsqueda Local,default,0,42,37,32.1429,950.939,False,True,0
+2026-11-29T20:59:33,dsjc250.5.col,250,28,Búsqueda Local,default,1,43,37,32.1429,1195.221,False,True,0
+2026-11-29T20:59:33,dsjc250.5.col,250,28,Búsqueda Local,default,2,44,37,32.1429,1171.867,False,True,0
+2026-11-29T20:59:34,dsjc250.5.col,250,28,Búsqueda Local,default,4,46,37,32.1429,927.916,False,True,0
+2026-11-29T20:59:34,dsjc250.5.col,250,28,Búsqueda Local,default,3,45,37,32.1429,933.338,False,True,0
+2026-11-29T20:59:35,dsjc250.5.col,250,28,Búsqueda Local,default,5,47,37,32.1429,740.658,False,True,0
+2026-11-29T20:59:35,dsjc250.5.col,250,28,Búsqueda Local,default,6,48,37,32.1429,748.606,False,True,0
+2026-11-29T20:59:36,dsjc250.5.col,250,28,Búsqueda Local,default,8,50,37,32.1429,666.899,False,True,0
+2026-11-29T20:59:36,dsjc250.5.col,250,28,Búsqueda Local,default,7,49,37,32.1429,699.219,False,True,0
+2026-11-29T20:59:37,dsjc250.5.col,250,28,Búsqueda Local,default,9,51,37,32.1429,562.921,False,True,0
+2026-11-29T20:59:37,dsjc250.5.col,250,28,ILS,default,0,42,37,32.1429,631.306,False,True,0
+2026-11-29T20:59:37,dsjc250.5.col,250,28,ILS,default,1,43,37,32.1429,637.575,False,True,0
+2026-11-29T20:59:37,dsjc250.5.col,250,28,ILS,default,2,44,37,32.1429,634.552,False,True,0
+2026-11-29T20:59:38,dsjc250.5.col,250,28,ILS,default,3,45,37,32.1429,594.565,False,True,0
+2026-11-29T20:59:38,dsjc250.5.col,250,28,ILS,default,4,46,37,32.1429,623.12,False,True,0
+2026-11-29T20:59:39,dsjc250.5.col,250,28,ILS,default,5,47,37,32.1429,619.245,False,True,0
+2026-11-29T20:59:39,dsjc250.5.col,250,28,ILS,default,6,48,37,32.1429,657.062,False,True,0
+2026-11-29T20:59:39,dsjc250.5.col,250,28,ILS,default,7,49,37,32.1429,640.543,False,True,0
+2026-11-29T20:59:39,dsjc250.5.col,250,28,ILS,default,8,50,37,32.1429,593.479,False,True,0
+2026-11-29T20:59:40,dsjc250.5.col,250,28,ILS,default,9,51,37,32.1429,632.788,False,True,0
+2026-11-29T20:59:45,dsjc250.5.col,250,28,ILS IA,default,0,42,33,17.8571,5281.083,False,True,0
+2026-11-29T20:59:47,dsjc250.5.col,250,28,ILS IA,default,2,44,34,21.4286,2654.503,False,True,0
+2026-11-29T20:59:48,dsjc250.5.col,250,28,ILS IA,default,1,43,32,14.2857,7684.785,False,True,0
+2026-11-29T20:59:51,dsjc250.5.col,250,28,ILS IA,default,3,45,34,21.4286,3413.752,False,True,0
+2026-11-29T20:59:52,dsjc250.5.col,250,28,ILS IA,default,4,46,33,17.8571,3725.431,False,True,0
+2026-11-29T20:59:54,dsjc250.5.col,250,28,ILS IA,default,5,47,34,21.4286,2673.929,False,True,0
+2026-11-29T20:59:57,dsjc250.5.col,250,28,ILS IA,default,7,49,33,17.8571,3089.388,False,True,0
+2026-11-29T20:59:58,dsjc250.5.col,250,28,ILS IA,default,6,48,32,14.2857,6772.241,False,True,0
+2026-11-29T21:00:02,dsjc250.5.col,250,28,ILS IA,default,9,51,33,17.8571,3290.771,False,True,0
+2026-11-29T21:00:06,dsjc250.5.col,250,28,ILS IA,default,8,50,33,17.8571,9557.758,False,True,0
+2026-11-29T21:00:30,dsjc250.5.col,250,28,Tabú,default,0,42,31,10.7143,28021.675,False,True,0
+2026-11-29T21:00:36,dsjc250.5.col,250,28,Tabú,default,1,43,31,10.7143,29018.877,False,True,0
+2026-11-29T21:00:57,dsjc250.5.col,250,28,Tabú,default,2,44,32,14.2857,26853.59,False,True,0
+2026-11-29T21:01:05,dsjc250.5.col,250,28,Tabú,default,3,45,31,10.7143,28900.279,False,True,0
+2026-11-29T21:01:23,dsjc250.5.col,250,28,Tabú,default,4,46,31,10.7143,26503.151,False,True,0
+2026-11-29T21:01:34,dsjc250.5.col,250,28,Tabú,default,5,47,31,10.7143,29155.815,False,True,0
+2026-11-29T21:01:50,dsjc250.5.col,250,28,Tabú,default,6,48,32,14.2857,26168.124,False,True,0
+2026-11-29T21:02:13,dsjc250.5.col,250,28,Tabú,default,7,49,30,7.1429,39131.691,False,True,0
+2026-11-29T21:02:21,dsjc250.5.col,250,28,Tabú,default,8,50,31,10.7143,30934.681,False,True,0
+2026-11-29T21:02:48,dsjc250.5.col,250,28,Tabú,default,9,51,31,10.7143,35377.471,False,True,0
+2026-11-29T21:05:41,dsjc250.5.col,250,28,Tabú IA,default,0,42,,,200000.0,True,False,-1
+2026-11-29T21:06:08,dsjc250.5.col,250,28,Tabú IA,default,1,43,,,200000.0,True,False,-1
+2026-11-29T21:09:01,dsjc250.5.col,250,28,Tabú IA,default,2,44,,,200000.0,True,False,-1
+2026-11-29T21:09:29,dsjc250.5.col,250,28,Tabú IA,default,3,45,,,200000.0,True,False,-1
+2026-11-29T21:12:21,dsjc250.5.col,250,28,Tabú IA,default,4,46,,,200000.0,True,False,-1
+2026-11-29T21:12:49,dsjc250.5.col,250,28,Tabú IA,default,5,47,,,200000.0,True,False,-1
+2026-11-29T21:13:50,dsjc250.5.col,250,28,DSatur,default,0,,37,32.1429,1001.65,False,True,0
+2026-11-29T21:13:50,dsjc250.5.col,250,28,Búsqueda Local,default,0,42,37,32.1429,1127.826,False,True,0
+2026-11-29T21:13:50,dsjc250.5.col,250,28,Búsqueda Local,default,1,43,37,32.1429,844.408,False,True,0
+2026-11-29T21:13:51,dsjc250.5.col,250,28,Búsqueda Local,default,2,44,37,32.1429,894.206,False,True,0
+2026-11-29T21:13:51,dsjc250.5.col,250,28,Búsqueda Local,default,3,45,37,32.1429,953.763,False,True,0
+2026-11-29T21:13:52,dsjc250.5.col,250,28,Búsqueda Local,default,4,46,37,32.1429,927.204,False,True,0
+2026-11-29T21:13:52,dsjc250.5.col,250,28,Búsqueda Local,default,5,47,37,32.1429,762.476,False,True,0
+2026-11-29T21:13:53,dsjc250.5.col,250,28,Búsqueda Local,default,6,48,37,32.1429,803.517,False,True,0
+2026-11-29T21:13:53,dsjc250.5.col,250,28,Búsqueda Local,default,7,49,37,32.1429,632.372,False,True,0
+2026-11-29T21:13:53,dsjc250.5.col,250,28,Búsqueda Local,default,8,50,37,32.1429,756.578,False,True,0
+2026-11-29T21:14:05,dsjc250.5.col,250,28,Búsqueda Local,default,0,42,37,32.1429,888.29,False,True,0
+2026-11-29T21:14:05,dsjc250.5.col,250,28,DSatur,default,0,,37,32.1429,970.419,False,True,0
+2026-11-29T21:14:06,dsjc250.5.col,250,28,Búsqueda Local,default,1,43,37,32.1429,931.86,False,True,0
+2026-11-29T21:14:06,dsjc250.5.col,250,28,Búsqueda Local,default,2,44,37,32.1429,956.452,False,True,0
+2026-11-29T21:14:07,dsjc250.5.col,250,28,Búsqueda Local,default,3,45,37,32.1429,755.46,False,True,0
+2026-11-29T21:14:07,dsjc250.5.col,250,28,Búsqueda Local,default,4,46,37,32.1429,757.835,False,True,0
+2026-11-29T21:14:07,dsjc250.5.col,250,28,Búsqueda Local,default,5,47,37,32.1429,622.11,False,True,0
+2026-11-29T21:14:08,dsjc250.5.col,250,28,Búsqueda Local,default,6,48,37,32.1429,631.487,False,True,0
+2026-11-29T21:14:08,dsjc250.5.col,250,28,Búsqueda Local,default,7,49,37,32.1429,600.506,False,True,0
+2026-11-29T21:14:08,dsjc250.5.col,250,28,Búsqueda Local,default,8,50,37,32.1429,616.955,False,True,0
+2026-11-29T21:14:09,dsjc250.5.col,250,28,Búsqueda Local,default,9,51,37,32.1429,592.354,False,True,0
+2026-11-29T21:14:09,dsjc250.5.col,250,28,ILS,default,0,42,37,32.1429,658.935,False,True,0
+2026-11-29T21:14:09,dsjc250.5.col,250,28,ILS,default,1,43,37,32.1429,617.231,False,True,0
+2026-11-29T21:14:10,dsjc250.5.col,250,28,ILS,default,2,44,37,32.1429,650.827,False,True,0
+2026-11-29T21:14:10,dsjc250.5.col,250,28,ILS,default,3,45,37,32.1429,646.133,False,True,0
+2026-11-29T21:14:10,dsjc250.5.col,250,28,ILS,default,4,46,37,32.1429,614.27,False,True,0
+2026-11-29T21:14:11,dsjc250.5.col,250,28,ILS,default,5,47,37,32.1429,657.453,False,True,0
+2026-11-29T21:14:11,dsjc250.5.col,250,28,ILS,default,6,48,37,32.1429,648.491,False,True,0
+2026-11-29T21:14:12,dsjc250.5.col,250,28,ILS,default,7,49,37,32.1429,794.952,False,True,0
+2026-11-29T21:14:12,dsjc250.5.col,250,28,ILS,default,8,50,37,32.1429,866.813,False,True,0
+2026-11-29T21:14:12,dsjc250.5.col,250,28,ILS,default,9,51,37,32.1429,630.981,False,True,0
+2026-11-29T21:14:17,dsjc250.5.col,250,28,ILS IA,default,0,42,33,17.8571,5359.811,False,True,0
+2026-11-29T21:14:21,dsjc250.5.col,250,28,ILS IA,default,2,44,34,21.4286,3786.168,False,True,0
+2026-11-29T21:14:22,dsjc250.5.col,250,28,ILS IA,default,1,43,32,14.2857,9450.916,False,True,0
+2026-11-29T21:14:26,dsjc250.5.col,250,28,ILS IA,default,3,45,34,21.4286,4369.881,False,True,0
+2026-11-29T21:14:27,dsjc250.5.col,250,28,ILS IA,default,4,46,33,17.8571,5402.043,False,True,0
+2026-11-29T21:14:29,dsjc250.5.col,250,28,ILS IA,default,5,47,34,21.4286,3394.676,False,True,0
+2026-11-29T21:14:33,dsjc250.5.col,250,28,ILS IA,default,7,49,33,17.8571,3986.597,False,True,0
+2026-11-29T21:14:38,dsjc250.5.col,250,28,ILS IA,default,6,48,32,14.2857,10836.275,False,True,0
+2026-11-29T21:14:42,dsjc250.5.col,250,28,ILS IA,default,9,51,33,17.8571,3696.055,False,True,0
+2026-11-29T21:14:44,dsjc250.5.col,250,28,ILS IA,default,8,50,33,17.8571,10961.91,False,True,0
+2026-11-29T21:15:10,dsjc250.5.col,250,28,Tabú,default,0,42,31,10.7143,28169.692,False,True,0
+2026-11-29T21:15:13,dsjc250.5.col,250,28,Tabú,default,1,43,31,10.7143,28616.263,False,True,0
+2026-11-29T21:15:36,dsjc250.5.col,250,28,Tabú,default,2,44,32,14.2857,25484.466,False,True,0
+2026-11-29T21:15:41,dsjc250.5.col,250,28,Tabú,default,3,45,31,10.7143,28207.93,False,True,0
+2026-11-29T21:16:02,dsjc250.5.col,250,28,Tabú,default,4,46,31,10.7143,25937.922,False,True,0
+2026-11-29T21:16:10,dsjc250.5.col,250,28,Tabú,default,5,47,31,10.7143,28542.669,False,True,0
+2026-11-29T21:16:27,dsjc250.5.col,250,28,Tabú,default,6,48,32,14.2857,24844.078,False,True,0
+2026-11-29T21:16:47,dsjc250.5.col,250,28,Tabú,default,7,49,30,7.1429,37685.737,False,True,0
+2026-11-29T21:16:57,dsjc250.5.col,250,28,Tabú,default,8,50,31,10.7143,30780.001,False,True,0
+2026-11-29T21:17:22,dsjc250.5.col,250,28,Tabú,default,9,51,31,10.7143,34743.944,False,True,0
+2026-11-29T21:18:00,dsjc250.5.col,250,28,Tabú IA,default,0,42,29,3.5714,62517.618,False,True,0
+2026-11-29T21:18:36,dsjc250.5.col,250,28,Tabú IA,default,1,43,29,3.5714,73894.651,False,True,0
+2026-11-29T21:18:58,dsjc250.5.col,250,28,Tabú IA,default,2,44,29,3.5714,58213.603,False,True,0
+2026-11-29T21:19:37,dsjc250.5.col,250,28,Tabú IA,default,3,45,29,3.5714,60534.941,False,True,0
+2026-11-29T21:20:11,dsjc250.5.col,250,28,Tabú IA,default,4,46,29,3.5714,72204.276,False,True,0
+2026-11-29T21:20:32,dsjc250.5.col,250,28,Tabú IA,default,5,47,29,3.5714,55516.512,False,True,0
+2026-11-29T21:21:13,dsjc250.5.col,250,28,Tabú IA,default,6,48,29,3.5714,62183.659,False,True,0
+2026-11-29T21:21:32,dsjc250.5.col,250,28,Tabú IA,default,7,49,29,3.5714,60147.383,False,True,0
+2026-11-29T21:22:08,dsjc250.5.col,250,28,Tabú IA,default,8,50,29,3.5714,55324.5,False,True,0
+2026-11-29T21:22:09,dsjc250.5.col,250,28,Recocido Simulado,default,0,42,37,32.1429,820.368,False,True,0
+2026-11-29T21:22:10,dsjc250.5.col,250,28,Recocido Simulado,default,1,43,37,32.1429,790.768,False,True,0
+2026-11-29T21:22:11,dsjc250.5.col,250,28,Recocido Simulado,default,2,44,37,32.1429,779.956,False,True,0
+2026-11-29T21:22:12,dsjc250.5.col,250,28,Recocido Simulado,default,3,45,37,32.1429,775.347,False,True,0
+2026-11-29T21:22:12,dsjc250.5.col,250,28,Recocido Simulado,default,4,46,37,32.1429,800.907,False,True,0
+2026-11-29T21:22:13,dsjc250.5.col,250,28,Recocido Simulado,default,5,47,37,32.1429,772.48,False,True,0
+2026-11-29T21:22:14,dsjc250.5.col,250,28,Recocido Simulado,default,6,48,37,32.1429,792.384,False,True,0
+2026-11-29T21:22:15,dsjc250.5.col,250,28,Recocido Simulado,default,7,49,37,32.1429,824.103,False,True,0
+2026-11-29T21:22:16,dsjc250.5.col,250,28,Recocido Simulado,default,8,50,37,32.1429,771.581,False,True,0
+2026-11-29T21:22:17,dsjc250.5.col,250,28,Recocido Simulado,default,9,51,37,32.1429,798.987,False,True,0
+2026-11-29T21:22:18,dsjc250.5.col,250,28,Recocido Simulado IA,default,0,42,35,25.0,1890.224,False,True,0
+2026-11-29T21:22:20,dsjc250.5.col,250,28,Recocido Simulado IA,default,1,43,36,28.5714,1615.152,False,True,0
+2026-11-29T21:22:22,dsjc250.5.col,250,28,Recocido Simulado IA,default,2,44,36,28.5714,1618.099,False,True,0
+2026-11-29T21:22:24,dsjc250.5.col,250,28,Recocido Simulado IA,default,3,45,36,28.5714,1647.339,False,True,0
+2026-11-29T21:22:26,dsjc250.5.col,250,28,Recocido Simulado IA,default,4,46,35,25.0,2485.249,False,True,0
+2026-11-29T21:22:28,dsjc250.5.col,250,28,Recocido Simulado IA,default,5,47,35,25.0,1885.392,False,True,0
+2026-11-29T21:22:30,dsjc250.5.col,250,28,Recocido Simulado IA,default,6,48,35,25.0,2113.345,False,True,0
+2026-11-29T21:22:32,dsjc250.5.col,250,28,Recocido Simulado IA,default,7,49,35,25.0,1969.352,False,True,0
+2026-11-29T21:22:35,dsjc250.5.col,250,28,Recocido Simulado IA,default,8,50,34,21.4286,3056.119,False,True,0
+2026-11-29T21:22:37,dsjc250.5.col,250,28,Recocido Simulado IA,default,9,51,35,25.0,1930.813,False,True,0
+2026-11-29T21:22:45,dsjc250.5.col,250,28,Tabú IA,default,9,51,29,3.5714,72098.823,False,True,0
+2026-11-29T21:22:54,dsjc250.5.col,250,28,GRASP,default,0,42,36,28.5714,17036.527,False,True,0
+2026-11-29T21:23:02,dsjc250.5.col,250,28,GRASP,default,1,43,36,28.5714,17173.945,False,True,0
+2026-11-29T21:23:12,dsjc250.5.col,250,28,GRASP,default,2,44,36,28.5714,17465.738,False,True,0
+2026-11-29T21:23:20,dsjc250.5.col,250,28,GRASP,default,3,45,37,32.1429,17670.387,False,True,0
+2026-11-29T21:23:29,dsjc250.5.col,250,28,GRASP,default,4,46,36,28.5714,17123.367,False,True,0
+2026-11-29T21:23:37,dsjc250.5.col,250,28,GRASP,default,5,47,36,28.5714,16987.303,False,True,0
+2026-11-29T21:23:46,dsjc250.5.col,250,28,GRASP,default,6,48,36,28.5714,17354.052,False,True,0
+2026-11-29T21:23:54,dsjc250.5.col,250,28,GRASP,default,7,49,36,28.5714,17265.571,False,True,0
+2026-11-29T21:24:04,dsjc250.5.col,250,28,GRASP,default,8,50,36,28.5714,17534.349,False,True,0
+2026-11-29T21:24:10,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",0,42,40,42.8571,6349.972,False,True,0
+2026-11-29T21:24:11,dsjc250.5.col,250,28,GRASP,default,9,51,36,28.5714,17399.985,False,True,0
+2026-11-29T21:24:17,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",1,43,40,42.8571,6703.617,False,True,0
+2026-11-29T21:24:18,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",2,44,40,42.8571,7002.47,False,True,0
+2026-11-29T21:24:24,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",3,45,40,42.8571,6481.409,False,True,0
+2026-11-29T21:24:25,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",4,46,40,42.8571,6239.434,False,True,0
+2026-11-29T21:24:30,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",5,47,40,42.8571,6356.656,False,True,0
+2026-11-29T21:24:31,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",6,48,40,42.8571,6492.05,False,True,0
+2026-11-29T21:24:37,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",7,49,40,42.8571,6514.964,False,True,0
+2026-11-29T21:24:38,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",8,50,40,42.8571,6556.709,False,True,0
+2026-11-29T21:24:43,dsjc250.5.col,250,28,Algoritmo Genético,"pop=50, mut=0.01, descend",9,51,40,42.8571,6488.941,False,True,0
+2026-11-29T21:24:51,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",0,42,40,42.8571,12878.704,False,True,0
+2026-11-29T21:24:56,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",1,43,40,42.8571,12925.153,False,True,0
+2026-11-29T21:25:04,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",2,44,40,42.8571,13327.198,False,True,0
+2026-11-29T21:25:09,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",3,45,40,42.8571,12756.479,False,True,0
+2026-11-29T21:25:17,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",4,46,40,42.8571,12728.965,False,True,0
+2026-11-29T21:25:22,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",5,47,40,42.8571,12927.195,False,True,0
+2026-11-29T21:25:30,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",6,48,40,42.8571,12638.948,False,True,0
+2026-11-29T21:25:35,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",7,49,40,42.8571,13334.277,False,True,0
+2026-11-29T21:25:48,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",9,51,40,42.8571,13016.941,False,True,0
+2026-11-29T21:25:50,dsjc250.5.col,250,28,Algoritmo Genético,"pop=100, mut=0.005, descend",8,50,40,42.8571,20530.456,False,True,0
+2026-11-29T21:26:18,dsjc250.5.col,250,28,ACO,default,0,42,35,25.0,30003.968,False,True,0
+2026-11-29T21:26:20,dsjc250.5.col,250,28,ACO,default,1,43,35,25.0,30041.649,False,True,0
+2026-11-29T21:26:49,dsjc250.5.col,250,28,ACO,default,2,44,35,25.0,30022.744,False,True,0
+2026-11-29T21:26:50,dsjc250.5.col,250,28,ACO,default,3,45,35,25.0,30005.884,False,True,0
+2026-11-29T21:27:19,dsjc250.5.col,250,28,ACO,default,4,46,35,25.0,30002.661,False,True,0
+2026-11-29T21:27:20,dsjc250.5.col,250,28,ACO,default,5,47,35,25.0,30009.876,False,True,0
+2026-11-29T21:27:49,dsjc250.5.col,250,28,ACO,default,6,48,35,25.0,30023.76,False,True,0
+2026-11-29T21:27:50,dsjc250.5.col,250,28,ACO,default,7,49,35,25.0,30006.239,False,True,0
+2026-11-29T21:28:19,dsjc250.5.col,250,28,ACO,default,8,50,35,25.0,30005.277,False,True,0
+2026-11-29T21:28:20,dsjc250.5.col,250,28,ACO,default,9,51,35,25.0,30007.972,False,True,0
+2026-11-29T21:28:22,dsjc500.1.col,500,12,Búsqueda Local,default,0,42,16,33.3333,1049.828,False,True,0
+2026-11-29T21:28:22,dsjc500.1.col,500,12,DSatur,default,0,,16,33.3333,1090.377,False,True,0
+2026-11-29T21:28:23,dsjc500.1.col,500,12,Búsqueda Local,default,1,43,16,33.3333,1116.626,False,True,0
+2026-11-29T21:28:23,dsjc500.1.col,500,12,Búsqueda Local,default,2,44,16,33.3333,1097.533,False,True,0
+2026-11-29T21:28:24,dsjc500.1.col,500,12,Búsqueda Local,default,3,45,16,33.3333,1277.889,False,True,0
+2026-11-29T21:28:24,dsjc500.1.col,500,12,Búsqueda Local,default,4,46,16,33.3333,1365.996,False,True,0
+2026-11-29T21:28:25,dsjc500.1.col,500,12,Búsqueda Local,default,5,47,16,33.3333,1069.243,False,True,0
+2026-11-29T21:28:25,dsjc500.1.col,500,12,Búsqueda Local,default,6,48,16,33.3333,1098.748,False,True,0
+2026-11-29T21:28:26,dsjc500.1.col,500,12,Búsqueda Local,default,7,49,16,33.3333,1076.492,False,True,0
+2026-11-29T21:28:27,dsjc500.1.col,500,12,Búsqueda Local,default,8,50,16,33.3333,1108.773,False,True,0
+2026-11-29T21:28:28,dsjc500.1.col,500,12,Búsqueda Local,default,9,51,16,33.3333,1120.423,False,True,0
+2026-11-29T21:28:28,dsjc500.1.col,500,12,ILS,default,0,42,16,33.3333,1161.782,False,True,0
+2026-11-29T21:28:29,dsjc500.1.col,500,12,ILS,default,2,44,16,33.3333,1123.105,False,True,0
+2026-11-29T21:28:29,dsjc500.1.col,500,12,ILS,default,1,43,16,33.3333,1397.607,False,True,0
+2026-11-29T21:28:30,dsjc500.1.col,500,12,ILS,default,3,45,16,33.3333,1163.129,False,True,0
+2026-11-29T21:28:30,dsjc500.1.col,500,12,ILS,default,4,46,16,33.3333,1231.579,False,True,0
+2026-11-29T21:28:31,dsjc500.1.col,500,12,ILS,default,5,47,16,33.3333,1123.599,False,True,0
+2026-11-29T21:28:32,dsjc500.1.col,500,12,ILS,default,6,48,16,33.3333,1170.962,False,True,0
+2026-11-29T21:28:33,dsjc500.1.col,500,12,ILS,default,7,49,16,33.3333,1142.914,False,True,0
+2026-11-29T21:28:33,dsjc500.1.col,500,12,ILS,default,8,50,16,33.3333,1113.718,False,True,0
+2026-11-29T21:28:34,dsjc500.1.col,500,12,ILS,default,9,51,16,33.3333,1142.526,False,True,0
+2026-11-29T21:28:35,dsjc500.1.col,500,12,ILS IA,default,0,42,15,25.0,2512.276,False,True,0
+2026-11-29T21:28:38,dsjc500.1.col,500,12,ILS IA,default,2,44,15,25.0,2461.86,False,True,0
+2026-11-29T21:28:40,dsjc500.1.col,500,12,ILS IA,default,1,43,15,25.0,5997.979,False,True,0
+2026-11-29T21:28:40,dsjc500.1.col,500,12,ILS IA,default,3,45,15,25.0,2157.736,False,True,0
+2026-11-29T21:28:43,dsjc500.1.col,500,12,ILS IA,default,4,46,15,25.0,3299.74,False,True,0
+2026-11-29T21:28:43,dsjc500.1.col,500,12,ILS IA,default,5,47,15,25.0,3488.029,False,True,0
+2026-11-29T21:28:45,dsjc500.1.col,500,12,ILS IA,default,6,48,15,25.0,2309.324,False,True,0
+2026-11-29T21:28:46,dsjc500.1.col,500,12,ILS IA,default,7,49,15,25.0,2415.738,False,True,0
+2026-11-29T21:28:48,dsjc500.1.col,500,12,ILS IA,default,8,50,15,25.0,2422.715,False,True,0
+2026-11-29T21:28:49,dsjc500.1.col,500,12,ILS IA,default,9,51,15,25.0,3216.451,False,True,0
+2026-11-29T21:29:11,dsjc500.1.col,500,12,Tabú,default,1,43,14,16.6667,21607.616,False,True,0
+2026-11-29T21:29:13,dsjc500.1.col,500,12,Tabú,default,0,42,14,16.6667,24893.363,False,True,0
+2026-11-29T21:29:37,dsjc500.1.col,500,12,Tabú,default,3,45,14,16.6667,23897.752,False,True,0
+2026-11-29T21:29:39,dsjc500.1.col,500,12,Tabú,default,2,44,13,8.3333,27731.35,False,True,0
+2026-11-29T21:31:23,dsjc250.5.col,250,28,DSatur,default,0,,37,32.1429,944.183,False,True,0
+2026-11-29T21:31:23,dsjc250.5.col,250,28,Búsqueda Local,default,0,42,37,32.1429,969.704,False,True,0
+2026-11-29T21:31:24,dsjc250.5.col,250,28,Búsqueda Local,default,1,43,37,32.1429,912.013,False,True,0
+2026-11-29T21:31:24,dsjc250.5.col,250,28,Búsqueda Local,default,2,44,37,32.1429,984.146,False,True,0
+2026-11-29T21:31:25,dsjc250.5.col,250,28,Búsqueda Local,default,4,46,37,32.1429,768.083,False,True,0
+2026-11-29T21:31:25,dsjc250.5.col,250,28,Búsqueda Local,default,3,45,37,32.1429,866.661,False,True,0
+2026-11-29T21:31:25,dsjc250.5.col,250,28,Búsqueda Local,default,5,47,37,32.1429,777.531,False,True,0
+2026-11-29T21:31:25,dsjc250.5.col,250,28,Búsqueda Local,default,6,48,37,32.1429,789.487,False,True,0
+2026-11-29T21:31:26,dsjc250.5.col,250,28,Búsqueda Local,default,7,49,37,32.1429,801.858,False,True,0
+2026-11-29T21:31:26,dsjc250.5.col,250,28,Búsqueda Local,default,8,50,37,32.1429,803.514,False,True,0
+2026-11-29T21:31:27,dsjc250.5.col,250,28,Búsqueda Local,default,9,51,37,32.1429,784.161,False,True,0
+2026-11-29T21:31:27,dsjc250.5.col,250,28,ILS,default,0,42,37,32.1429,865.363,False,True,0

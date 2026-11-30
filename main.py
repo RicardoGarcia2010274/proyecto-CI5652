@@ -13,10 +13,12 @@ from assignment_1.local_search import ils, local_search
 from assignment_1.local_search_ia import ils_mejorada
 from assignment_1.local_search import local_search
 from assignment_2.local_search_specialized_ia import tabu_search_ia, simulated_annealing_ia
+from assignment_2.genetic_algorithm import gen_gcp_binary_search
 from assignment_2.local_search_specialized import tabu_search, simulated_annealing
 from assignment_2.grasp import grasp
 from assignment_2.local_search_specialized import simulated_annealing, tabu_search
 from assignment_2.local_search_specialized_ia import simulated_annealing_ia, tabu_search_ia
+from assignment_3.aco_algorithm import aco_algorithm
 from common.loader import load_dimacs_col
 from common.results import (
     append_run_record,
@@ -157,7 +159,7 @@ def build_solver_configs():
         ),
         # Entrega 3 (habilitar cuando estén implementados)
         # ("Algoritmo Memético", "default", meme_gcp_binary_search, False),
-        # ("ACO", "default", aco_gcp, False),
+         ("ACO", "default", aco_algorithm, False),
     ]
 
 

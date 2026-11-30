@@ -89,10 +89,10 @@ def _tabu_fijo(
 
 def tabu_search_ia(
     grafo: Graph,
-    max_iter: int = 3_000,
+    max_iter: int = 40_000,
     tenure: int | None = None,
     semilla: int | None = None,
-    reinicios_por_k: int = 3,
+    reinicios_por_k: int = 10,
 ) -> dict[int, int]:
     if max_iter <= 0 or reinicios_por_k <= 0:
         raise ValueError("max_iter y reinicios_por_k deben ser mayores que cero")

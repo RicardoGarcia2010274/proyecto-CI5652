@@ -1,5 +1,6 @@
 import random
 import time
+from typing import Callable
 from assignment_2.grasp import Graph, _mejora_local
 
 
@@ -10,12 +11,14 @@ def funcion_evaluacion(solucion: dict[int, int]) -> int:
 def aco_algorithm(
     grafo: Graph,
     tiempo_limite: float = 30.0,
-    num_hormigas: int = 20,
+    num_hormigas: int = 10,
     alpha: float = 1.0,
-    beta: float = 3.0,
-    rho: float = 0.2,
+    beta: float = 5.0,
+    rho: float = 0.4,
     q: float = 10.0,
     usar_mejora_local: bool = True,
+    deadline: float | None = None,
+    on_best: Callable[[dict[int, int], int], None] | None = None,
     semilla: int | None = None,
 ) -> dict[int, int]:
     """
