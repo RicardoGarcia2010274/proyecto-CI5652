@@ -18,6 +18,7 @@ from assignment_2.grasp import grasp
 from assignment_2.local_search_specialized import simulated_annealing, tabu_search
 from assignment_2.local_search_specialized_ia import simulated_annealing_ia, tabu_search_ia
 from assignment_2.genetic_algorithm import gen_gcp_binary_search, genetic_algorithm_gcp
+from assignment_3.memetic_algorithm import meme_gcp_search
 from common.loader import load_dimacs_col
 from common.results import (
     append_run_record,
@@ -156,8 +157,8 @@ def build_solver_configs():
             ),
             False,
         ),
-        # Entrega 3 (habilitar cuando estén implementados)
-        # ("Algoritmo Memético", "default", meme_gcp_binary_search, False),
+        # Entrega 3
+        # meme
         # ("ACO", "default", aco_gcp, False),
     ]
 
