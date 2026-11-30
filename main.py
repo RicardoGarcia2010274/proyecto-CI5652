@@ -17,6 +17,7 @@ from assignment_2.local_search_specialized import tabu_search, simulated_anneali
 from assignment_2.grasp import grasp
 from assignment_2.local_search_specialized import simulated_annealing, tabu_search
 from assignment_2.local_search_specialized_ia import simulated_annealing_ia, tabu_search_ia
+from assignment_2.genetic_algorithm import gen_gcp_binary_search, genetic_algorithm_gcp
 from common.loader import load_dimacs_col
 from common.results import (
     append_run_record,
