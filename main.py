@@ -18,6 +18,8 @@ from assignment_2.local_search_specialized import tabu_search, simulated_anneali
 from assignment_2.grasp import grasp
 from assignment_2.local_search_specialized import simulated_annealing, tabu_search
 from assignment_2.local_search_specialized_ia import simulated_annealing_ia, tabu_search_ia
+from assignment_2.genetic_algorithm import gen_gcp_binary_search, genetic_algorithm_gcp
+from assignment_3.memetic_algorithm import meme_gcp_search
 from assignment_3.aco_algorithm import aco_algorithm
 from common.loader import load_dimacs_col
 from common.results import (
@@ -157,9 +159,41 @@ def build_solver_configs():
             ),
             False,
         ),
-        # Entrega 3 (habilitar cuando estén implementados)
-        # ("Algoritmo Memético", "default", meme_gcp_binary_search, False),
-         ("ACO", "default", aco_algorithm, False),
+        # Entrega 3
+        (
+            "Algoritmo Memético",
+            "pop=30, p=3, q=1, ls=0.8x150",
+            functools.partial(
+                meme_gcp_search,
+                pop_size=30,
+                max_gen=300,
+                mutation_rate=0.005,
+                num_parents=3,
+                q=1,
+                ls_rate=0.8,
+                ls_iters=150,
+                search_strategy="descend",
+            ),
+            False,
+        ),
+        (
+            "Algoritmo Memético",
+            "pop=30, p=5, q=2, ls=0.8x150",
+            functools.partial(
+                meme_gcp_search,
+                pop_size=30,
+                max_gen=300,
+                mutation_rate=0.005,
+                num_parents=5,
+                q=2,
+                ls_rate=0.8,
+                ls_iters=150,
+                search_strategy="descend",
+            ),
+            False,
+        ),
+        
+        # ("ACO", "default", aco_gcp, False),
     ]
 
 
@@ -292,6 +326,11 @@ if __name__ == "__main__":
 
     all_summaries = []
     for path, bks in instances:
-        all_summaries.extend(run_dimacs_benchmark(path, known_optimal_k=bks))
+        # Cambia n_executions acorde a lo necesario
+        # all_summaries.extend(run_dimacs_benchmark(path, known_optimal_k=bks, n_executions=3))
 
+        # Entonación piloto: timeout corto y 3 corridas; para el benchmark final usar TIMEOUT_SECONDS y n_executions=10
+        all_summaries.extend(
+            run_dimacs_benchmark(path, known_optimal_k=bks, timeout_seconds=60.0, n_executions=3)
+        )
     print_global_summary(all_summaries)

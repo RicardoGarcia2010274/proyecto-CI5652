@@ -206,10 +206,14 @@ def gen_gcp_binary_search(
     search_strategy: str = "descend",
     early_stop_gens: int | None = 50,
     verbose: bool = False,
+    fixed_k_solver: Callable[..., tuple[Individual | None, int]] | None = None,
+    solver_kwargs: dict | None = None,
 ) -> dict[int, int] | None:
     """
     Encuentra el número cromático usando búsqueda descendente o binaria potenciada con DSatur.
     """
+    solver = fixed_k_solver or genetic_algorithm_gcp
+    extra_kwargs = solver_kwargs or {}
     max_degree = max(len(neighbors) for neighbors in graph.adj_list.values()) if graph.adj_list else 0
     
     # Ejecutamos DSatur una vez para obtener la cota superior y la semilla inicial
@@ -224,24 +228,28 @@ def gen_gcp_binary_search(
     if on_best is not None and best_coloring is not None:
         on_best(best_coloring, best_k)
 
+    def _solve_k(target_k: int) -> tuple[Individual | None, int]:
+        return solver(
+            graph,
+            target_k,
+            pop_size=pop_size,
+            max_generations=max_gen,
+            mutation_rate=mutation_rate,
+            seed_coloring=best_coloring,
+            deadline=deadline,
+            early_stop_gens=early_stop_gens,
+            **extra_kwargs,
+        )
+
     if search_strategy == "descend":
         current_k = best_k - 1
         while current_k >= 1:
             if deadline is not None and time.perf_counter() >= deadline:
                 break
             if verbose:
-                print(f"[AG descend] Probando k = {current_k} (mejor actual = {best_k})")
+                print(f"[descend] Probando k = {current_k} (mejor actual = {best_k})")
 
-            solution, conflicts = genetic_algorithm_gcp(
-                graph,
-                current_k,
-                pop_size=pop_size,
-                max_generations=max_gen,
-                mutation_rate=mutation_rate,
-                seed_coloring=best_coloring,
-                deadline=deadline,
-                early_stop_gens=early_stop_gens,
-            )
+            solution, conflicts = _solve_k(current_k)
 
             if conflicts == 0 and solution is not None:
                 best_k = current_k
@@ -258,18 +266,9 @@ def gen_gcp_binary_search(
             break
         mid = (low + high) // 2
         if verbose:
-            print(f"[AG binary] Probando k = {mid} (Rango: [{low}, {high}])")
+            print(f"[binary] Probando k = {mid} (Rango: [{low}, {high}])")
         
-        solution, conflicts = genetic_algorithm_gcp(
-            graph,
-            mid,
-            pop_size=pop_size,
-            max_generations=max_gen,
-            mutation_rate=mutation_rate,
-            seed_coloring=best_coloring,
-            deadline=deadline,
-            early_stop_gens=early_stop_gens,
-        )
+        solution, conflicts = _solve_k(mid)
         
         if conflicts == 0 and solution is not None:
             best_k = mid
