@@ -1476,3 +1476,303 @@ timestamp,instance,num_vertices,bks,algorithm,config,run_id,seed,k,gap_pct,time_
 2026-11-30T04:02:53,flat1000_76_0.col,1000,76,ACO,default,0,42,112,47.3684,30111.917,False,True,0
 2026-11-30T04:02:53,flat1000_76_0.col,1000,76,ACO,default,1,43,112,47.3684,30418.839,False,True,0
 2026-11-30T04:02:53,flat1000_76_0.col,1000,76,ACO,default,2,44,110,44.7368,30634.806,False,True,0
+2026-12-07T22:42:01,dsjc250.5.col,250,28,DSatur,default,0,,37,32.1429,720.269,False,True,0
+2026-12-07T22:42:01,dsjc250.5.col,250,28,Búsqueda Local,default,0,42,37,32.1429,730.06,False,True,0
+2026-12-07T22:42:02,dsjc250.5.col,250,28,Búsqueda Local,default,1,43,37,32.1429,562.476,False,True,0
+2026-12-07T22:42:02,dsjc250.5.col,250,28,Búsqueda Local,default,2,44,37,32.1429,561.275,False,True,0
+2026-12-07T22:42:02,dsjc250.5.col,250,28,ILS,default,0,42,37,32.1429,578.144,False,True,0
+2026-12-07T22:42:02,dsjc250.5.col,250,28,ILS,default,1,43,37,32.1429,638.267,False,True,0
+2026-12-07T22:42:03,dsjc250.5.col,250,28,ILS,default,2,44,37,32.1429,862.634,False,True,0
+2026-12-07T22:42:08,dsjc250.5.col,250,28,ILS IA,default,0,42,33,17.8571,5913.463,False,True,0
+2026-12-07T22:42:11,dsjc250.5.col,250,28,ILS IA,default,2,44,34,21.4286,2441.031,False,True,0
+2026-12-07T22:42:12,dsjc250.5.col,250,28,ILS IA,default,1,43,32,14.2857,8879.56,False,True,0
+2026-12-07T22:42:37,dsjc250.5.col,250,28,Tabú,default,0,42,31,10.7143,26667.469,False,True,0
+2026-12-07T22:42:38,dsjc250.5.col,250,28,Tabú,default,1,43,31,10.7143,26404.815,False,True,0
+2026-12-07T22:42:40,dsjc250.5.col,250,28,Tabú IA,default,0,42,31,10.7143,1913.86,False,True,0
+2026-12-07T22:42:43,dsjc250.5.col,250,28,Tabú IA,default,1,43,30,7.1429,2858.748,False,True,0
+2026-12-07T22:42:46,dsjc250.5.col,250,28,Tabú IA,default,2,44,30,7.1429,2992.73,False,True,0
+2026-12-07T22:42:47,dsjc250.5.col,250,28,Recocido Simulado,default,0,42,37,32.1429,766.189,False,True,0
+2026-12-07T22:42:48,dsjc250.5.col,250,28,Recocido Simulado,default,1,43,37,32.1429,736.545,False,True,0
+2026-12-07T22:42:49,dsjc250.5.col,250,28,Recocido Simulado,default,2,44,37,32.1429,734.945,False,True,0
+2026-12-07T22:42:51,dsjc250.5.col,250,28,Recocido Simulado IA,default,0,42,35,25.0,1842.595,False,True,0
+2026-12-07T22:42:53,dsjc250.5.col,250,28,Recocido Simulado IA,default,1,43,36,28.5714,2131.891,False,True,0
+2026-12-07T22:42:55,dsjc250.5.col,250,28,Recocido Simulado IA,default,2,44,36,28.5714,2337.368,False,True,0
+2026-12-07T22:43:08,dsjc250.5.col,250,28,Tabú,default,2,44,32,14.2857,30569.782,False,True,0
+2026-12-07T22:43:18,dsjc250.5.col,250,28,GRASP,default,0,42,37,32.1429,22824.304,False,True,0
+2026-12-07T22:43:30,dsjc250.5.col,250,28,GRASP,default,1,43,36,28.5714,22005.953,False,True,0
+2026-12-07T22:43:39,dsjc250.5.col,250,28,Mente colmena,"shells=3, presupuesto=10, iteraciones=500",0,42,,,9148.477,False,False,-1
+2026-12-07T22:43:40,dsjc250.5.col,250,28,GRASP,default,2,44,36,28.5714,21340.513,False,True,0
+2026-12-07T22:43:49,dsjc250.5.col,250,28,Mente colmena,"shells=3, presupuesto=10, iteraciones=500",1,43,,,9790.246,False,False,-1
+2026-12-07T22:43:49,dsjc250.5.col,250,28,Mente colmena,"shells=3, presupuesto=10, iteraciones=500",2,44,,,9593.658,False,False,-1
+2026-12-07T22:43:51,dsjc500.1.col,500,12,Búsqueda Local,default,0,42,16,33.3333,1255.69,False,True,0
+2026-12-07T22:43:51,dsjc500.1.col,500,12,DSatur,default,0,,16,33.3333,1409.411,False,True,0
+2026-12-07T22:43:52,dsjc500.1.col,500,12,Búsqueda Local,default,2,44,16,33.3333,1237.275,False,True,0
+2026-12-07T22:43:52,dsjc500.1.col,500,12,Búsqueda Local,default,1,43,16,33.3333,1513.494,False,True,0
+2026-12-07T22:43:54,dsjc500.1.col,500,12,ILS,default,0,42,16,33.3333,1356.865,False,True,0
+2026-12-07T22:43:54,dsjc500.1.col,500,12,ILS,default,1,43,16,33.3333,1448.088,False,True,0
+2026-12-07T22:43:55,dsjc500.1.col,500,12,ILS,default,2,44,16,33.3333,1274.196,False,True,0
+2026-12-07T22:43:56,dsjc500.1.col,500,12,ILS IA,default,0,42,15,25.0,2590.365,False,True,0
+2026-12-07T22:43:59,dsjc500.1.col,500,12,ILS IA,default,2,44,15,25.0,2281.573,False,True,0
+2026-12-07T22:44:01,dsjc500.1.col,500,12,ILS IA,default,1,43,15,25.0,6323.157,False,True,0
+2026-12-07T22:47:30,dsjc250.5.col,250,28,Búsqueda Local,default,0,42,37,32.1429,863.559,False,True,0
+2026-12-07T22:47:30,dsjc250.5.col,250,28,DSatur,default,0,,37,32.1429,899.902,False,True,0
+2026-12-07T22:47:30,dsjc250.5.col,250,28,Búsqueda Local,default,1,43,37,32.1429,619.395,False,True,0
+2026-12-07T22:47:30,dsjc250.5.col,250,28,Búsqueda Local,default,2,44,37,32.1429,684.134,False,True,0
+2026-12-07T22:47:31,dsjc250.5.col,250,28,ILS,default,0,42,37,32.1429,629.823,False,True,0
+2026-12-07T22:47:31,dsjc250.5.col,250,28,ILS,default,1,43,37,32.1429,679.397,False,True,0
+2026-12-07T22:47:32,dsjc250.5.col,250,28,ILS,default,2,44,37,32.1429,913.138,False,True,0
+2026-12-07T22:47:36,dsjc250.5.col,250,28,ILS IA,default,0,42,33,17.8571,5172.56,False,True,0
+2026-12-07T22:47:39,dsjc250.5.col,250,28,ILS IA,default,2,44,34,21.4286,2775.704,False,True,0
+2026-12-07T22:47:39,dsjc250.5.col,250,28,ILS IA,default,1,43,32,14.2857,7245.675,False,True,0
+2026-12-07T22:48:08,dsjc250.5.col,250,28,Tabú,default,0,42,31,10.7143,28484.594,False,True,0
+2026-12-07T22:48:09,dsjc250.5.col,250,28,Tabú,default,1,43,31,10.7143,30250.813,False,True,0
+2026-12-07T22:48:12,dsjc250.5.col,250,28,Tabú IA,default,0,42,31,10.7143,2370.037,False,True,0
+2026-12-07T22:48:15,dsjc250.5.col,250,28,Tabú IA,default,1,43,30,7.1429,3263.899,False,True,0
+2026-12-07T22:48:18,dsjc250.5.col,250,28,Tabú IA,default,2,44,30,7.1429,2554.282,False,True,0
+2026-12-07T22:48:19,dsjc250.5.col,250,28,Recocido Simulado,default,0,42,37,32.1429,753.175,False,True,0
+2026-12-07T22:48:20,dsjc250.5.col,250,28,Recocido Simulado,default,1,43,37,32.1429,993.74,False,True,0
+2026-12-07T22:48:21,dsjc250.5.col,250,28,Recocido Simulado,default,2,44,37,32.1429,880.433,False,True,0
+2026-12-07T22:48:23,dsjc250.5.col,250,28,Recocido Simulado IA,default,0,42,35,25.0,2047.403,False,True,0
+2026-12-07T22:48:25,dsjc250.5.col,250,28,Recocido Simulado IA,default,1,43,36,28.5714,1932.277,False,True,0
+2026-12-07T22:48:27,dsjc250.5.col,250,28,Recocido Simulado IA,default,2,44,36,28.5714,1792.209,False,True,0
+2026-12-07T22:48:36,dsjc250.5.col,250,28,Tabú,default,2,44,32,14.2857,28070.066,False,True,0
+2026-12-07T22:48:44,dsjc250.5.col,250,28,GRASP,default,0,42,36,28.5714,17574.035,False,True,0
+2026-12-07T22:48:54,dsjc250.5.col,250,28,GRASP,default,1,43,36,28.5714,18461.044,False,True,0
+2026-12-07T22:49:02,dsjc250.5.col,250,28,GRASP,default,2,44,36,28.5714,17724.959,False,True,0
+2026-12-07T22:49:04,dsjc250.5.col,250,28,Mente colmena,"shells=3, presupuesto=10, iteraciones=500",0,42,36,28.5714,9818.7,False,True,0
+2026-12-07T22:49:13,dsjc250.5.col,250,28,Mente colmena,"shells=3, presupuesto=10, iteraciones=500",1,43,34,21.4286,11314.875,False,True,0
+2026-12-07T22:49:14,dsjc250.5.col,250,28,Mente colmena,"shells=3, presupuesto=10, iteraciones=500",2,44,36,28.5714,9290.757,False,True,0
+2026-12-07T22:49:15,dsjc500.1.col,500,12,DSatur,default,0,,16,33.3333,1203.506,False,True,0
+2026-12-07T22:49:15,dsjc500.1.col,500,12,Búsqueda Local,default,0,42,16,33.3333,1248.308,False,True,0
+2026-12-07T22:49:16,dsjc500.1.col,500,12,Búsqueda Local,default,2,44,16,33.3333,1096.312,False,True,0
+2026-12-07T22:49:16,dsjc500.1.col,500,12,Búsqueda Local,default,1,43,16,33.3333,1210.686,False,True,0
+2026-12-07T22:49:17,dsjc500.1.col,500,12,ILS,default,0,42,16,33.3333,1200.523,False,True,0
+2026-12-07T22:49:17,dsjc500.1.col,500,12,ILS,default,1,43,16,33.3333,1221.947,False,True,0
+2026-12-07T22:49:19,dsjc500.1.col,500,12,ILS,default,2,44,16,33.3333,1296.098,False,True,0
+2026-12-07T22:49:20,dsjc500.1.col,500,12,ILS IA,default,0,42,15,25.0,2746.285,False,True,0
+2026-12-07T22:49:22,dsjc500.1.col,500,12,ILS IA,default,2,44,15,25.0,2027.135,False,True,0
+2026-12-07T22:49:25,dsjc500.1.col,500,12,ILS IA,default,1,43,15,25.0,6711.04,False,True,0
+2026-12-07T22:49:47,dsjc500.1.col,500,12,Tabú,default,0,42,14,16.6667,24854.27,False,True,0
+2026-12-07T22:49:49,dsjc500.1.col,500,12,Tabú,default,1,43,14,16.6667,23305.897,False,True,0
+2026-12-07T22:49:51,dsjc500.1.col,500,12,Tabú IA,default,0,42,14,16.6667,2064.177,False,True,0
+2026-12-07T22:49:53,dsjc500.1.col,500,12,Tabú IA,default,1,43,14,16.6667,2123.495,False,True,0
+2026-12-07T22:49:55,dsjc500.1.col,500,12,Tabú IA,default,2,44,14,16.6667,2013.623,False,True,0
+2026-12-07T22:49:56,dsjc500.1.col,500,12,Recocido Simulado,default,0,42,16,33.3333,1255.294,False,True,0
+2026-12-07T22:49:58,dsjc500.1.col,500,12,Recocido Simulado,default,1,43,16,33.3333,1478.665,False,True,0
+2026-12-07T22:50:00,dsjc500.1.col,500,12,Recocido Simulado,default,2,44,16,33.3333,1514.241,False,True,0
+2026-12-07T22:50:03,dsjc500.1.col,500,12,Recocido Simulado IA,default,0,42,15,25.0,3017.676,False,True,0
+2026-12-07T22:50:07,dsjc500.1.col,500,12,Recocido Simulado IA,default,1,43,15,25.0,4084.776,False,True,0
+2026-12-07T22:50:10,dsjc500.1.col,500,12,Recocido Simulado IA,default,2,44,15,25.0,3171.962,False,True,0
+2026-12-07T22:50:16,dsjc500.1.col,500,12,Tabú,default,2,44,13,8.3333,29034.447,False,True,0
+2026-12-07T22:50:46,dsjc500.1.col,500,12,GRASP,default,0,42,16,33.3333,35693.492,False,True,0
+2026-12-07T22:50:51,dsjc500.1.col,500,12,GRASP,default,1,43,16,33.3333,34650.295,False,True,0
+2026-12-07T22:50:58,dsjc500.1.col,500,12,Mente colmena,"shells=3, presupuesto=10, iteraciones=500",0,42,15,25.0,7179.488,False,True,0
+2026-12-07T22:51:06,dsjc500.1.col,500,12,Mente colmena,"shells=3, presupuesto=10, iteraciones=500",1,43,15,25.0,7331.154,False,True,0
+2026-12-07T22:51:13,dsjc500.1.col,500,12,Mente colmena,"shells=3, presupuesto=10, iteraciones=500",2,44,15,25.0,7716.496,False,True,0
+2026-12-07T22:51:21,dsjc500.1.col,500,12,GRASP,default,2,44,16,33.3333,35520.133,False,True,0
+2026-12-07T22:51:30,dsjc1000.1.col,1000,20,Búsqueda Local,default,0,42,28,40.0,8717.302,False,True,0
+2026-12-07T22:51:30,dsjc1000.1.col,1000,20,DSatur,default,0,,28,40.0,8759.983,False,True,0
+2026-12-07T22:51:39,dsjc1000.1.col,1000,20,Búsqueda Local,default,2,44,28,40.0,8646.869,False,True,0
+2026-12-07T22:51:39,dsjc1000.1.col,1000,20,Búsqueda Local,default,1,43,28,40.0,8884.034,False,True,0
+2026-12-07T22:51:49,dsjc1000.1.col,1000,20,ILS,default,0,42,27,35.0,9956.069,False,True,0
+2026-12-07T22:51:49,dsjc1000.1.col,1000,20,ILS,default,1,43,27,35.0,9802.202,False,True,0
+2026-12-07T22:51:59,dsjc1000.1.col,1000,20,ILS,default,2,44,27,35.0,9927.561,False,True,0
+2026-12-07T22:52:01,dsjc1000.1.col,1000,20,ILS IA,default,0,42,25,25.0,12062.431,False,True,0
+2026-12-07T22:58:58,dsjc250.5.col,250,28,DSatur,default,0,,37,32.1429,1036.818,False,True,0
+2026-12-07T22:58:58,dsjc250.5.col,250,28,Búsqueda Local,default,0,42,37,32.1429,1332.042,False,True,0
+2026-12-07T22:58:59,dsjc250.5.col,250,28,Búsqueda Local,default,1,43,37,32.1429,751.491,False,True,0
+2026-12-07T22:58:59,dsjc250.5.col,250,28,Búsqueda Local,default,2,44,37,32.1429,618.994,False,True,0
+2026-12-07T22:59:00,dsjc250.5.col,250,28,ILS,default,0,42,37,32.1429,884.761,False,True,0
+2026-12-07T22:59:00,dsjc250.5.col,250,28,ILS,default,1,43,37,32.1429,1089.645,False,True,0
+2026-12-07T22:59:00,dsjc250.5.col,250,28,ILS,default,2,44,37,32.1429,842.355,False,True,0
+2026-12-07T22:59:07,dsjc250.5.col,250,28,ILS IA,default,0,42,33,17.8571,6718.134,False,True,0
+2026-12-07T22:59:10,dsjc250.5.col,250,28,ILS IA,default,2,44,34,21.4286,2861.45,False,True,0
+2026-12-07T22:59:10,dsjc250.5.col,250,28,ILS IA,default,1,43,32,14.2857,9248.052,False,True,0
+2026-12-07T22:59:34,dsjc250.5.col,250,28,DSatur,default,0,,37,32.1429,935.27,False,True,0
+2026-12-07T22:59:35,dsjc250.5.col,250,28,Búsqueda Local,default,0,42,37,32.1429,1350.013,False,True,0
+2026-12-07T22:59:35,dsjc250.5.col,250,28,Búsqueda Local,default,1,43,37,32.1429,890.16,False,True,0
+2026-12-07T22:59:36,dsjc250.5.col,250,28,Búsqueda Local,default,2,44,37,32.1429,712.159,False,True,0
+2026-12-07T22:59:36,dsjc250.5.col,250,28,ILS,default,0,42,37,32.1429,795.71,False,True,0
+2026-12-07T22:59:36,dsjc250.5.col,250,28,ILS,default,1,43,37,32.1429,800.054,False,True,0
+2026-12-07T22:59:37,dsjc250.5.col,250,28,ILS,default,2,44,37,32.1429,701.141,False,True,0
+2026-12-07T22:59:42,dsjc250.5.col,250,28,ILS IA,default,0,42,33,17.8571,5763.39,False,True,0
+2026-12-07T22:59:46,dsjc250.5.col,250,28,ILS IA,default,2,44,34,21.4286,3481.64,False,True,0
+2026-12-07T22:59:46,dsjc250.5.col,250,28,ILS IA,default,1,43,32,14.2857,8854.69,False,True,0
+2026-12-07T23:00:17,dsjc250.5.col,250,28,Tabú,default,0,42,31,10.7143,30853.344,False,True,0
+2026-12-07T23:00:18,dsjc250.5.col,250,28,Tabú,default,1,43,31,10.7143,31950.33,False,True,0
+2026-12-07T23:00:21,dsjc250.5.col,250,28,Tabú IA,default,0,42,31,10.7143,2997.331,False,True,0
+2026-12-07T23:00:24,dsjc250.5.col,250,28,Tabú IA,default,1,43,30,7.1429,3370.859,False,True,0
+2026-12-07T23:00:28,dsjc250.5.col,250,28,Tabú IA,default,2,44,30,7.1429,3184.056,False,True,0
+2026-12-07T23:00:28,dsjc250.5.col,250,28,Recocido Simulado,default,0,42,37,32.1429,778.997,False,True,0
+2026-12-07T23:00:29,dsjc250.5.col,250,28,Recocido Simulado,default,1,43,37,32.1429,897.085,False,True,0
+2026-12-07T23:00:30,dsjc250.5.col,250,28,Recocido Simulado,default,2,44,37,32.1429,966.913,False,True,0
+2026-12-07T23:00:33,dsjc250.5.col,250,28,Recocido Simulado IA,default,0,42,35,25.0,2200.313,False,True,0
+2026-12-07T23:00:34,dsjc250.5.col,250,28,Recocido Simulado IA,default,1,43,36,28.5714,1720.954,False,True,0
+2026-12-07T23:00:36,dsjc250.5.col,250,28,Recocido Simulado IA,default,2,44,36,28.5714,1810.208,False,True,0
+2026-12-07T23:00:44,dsjc250.5.col,250,28,Tabú,default,2,44,32,14.2857,27640.327,False,True,0
+2026-12-07T23:00:55,dsjc250.5.col,250,28,GRASP,default,0,42,36,28.5714,18758.209,False,True,0
+2026-12-07T23:01:03,dsjc250.5.col,250,28,GRASP,default,1,43,36,28.5714,18631.437,False,True,0
+2026-12-07T23:01:15,dsjc250.5.col,250,28,GRASP,default,2,44,36,28.5714,19474.153,False,True,0
+2026-12-07T23:01:24,dsjc250.5.col,250,28,Mente colmena,"shells=3, presupuesto=10, iteraciones=500",0,42,32,14.2857,21205.217,False,True,0
+2026-12-07T23:01:36,dsjc250.5.col,250,28,Mente colmena,"shells=3, presupuesto=10, iteraciones=500",1,43,33,17.8571,21186.786,False,True,0
+2026-12-07T23:01:41,dsjc250.5.col,250,28,Mente colmena,"shells=3, presupuesto=10, iteraciones=500",2,44,35,25.0,16533.054,False,True,0
+2026-12-07T23:01:42,dsjc500.1.col,500,12,Búsqueda Local,default,0,42,16,33.3333,1104.394,False,True,0
+2026-12-07T23:01:42,dsjc500.1.col,500,12,DSatur,default,0,,16,33.3333,1294.301,False,True,0
+2026-12-07T23:01:43,dsjc500.1.col,500,12,Búsqueda Local,default,1,43,16,33.3333,1123.014,False,True,0
+2026-12-07T23:01:44,dsjc500.1.col,500,12,Búsqueda Local,default,2,44,16,33.3333,1130.593,False,True,0
+2026-12-07T23:01:45,dsjc500.1.col,500,12,ILS,default,1,43,16,33.3333,1083.064,False,True,0
+2026-12-07T23:01:45,dsjc500.1.col,500,12,ILS,default,0,42,16,33.3333,1311.143,False,True,0
+2026-12-07T23:01:46,dsjc500.1.col,500,12,ILS,default,2,44,16,33.3333,1203.034,False,True,0
+2026-12-07T23:01:48,dsjc500.1.col,500,12,ILS IA,default,0,42,15,25.0,2835.636,False,True,0
+2026-12-07T23:01:50,dsjc500.1.col,500,12,ILS IA,default,2,44,15,25.0,2344.61,False,True,0
+2026-12-07T23:01:52,dsjc500.1.col,500,12,ILS IA,default,1,43,15,25.0,6301.206,False,True,0
+2026-12-07T23:02:19,dsjc500.1.col,500,12,Tabú,default,1,43,14,16.6667,26275.189,False,True,0
+2026-12-07T23:02:19,dsjc500.1.col,500,12,Tabú,default,0,42,14,16.6667,29383.905,False,True,0
+2026-12-07T23:02:22,dsjc500.1.col,500,12,Tabú IA,default,0,42,14,16.6667,2736.653,False,True,0
+2026-12-07T23:02:24,dsjc500.1.col,500,12,Tabú IA,default,1,43,14,16.6667,2000.247,False,True,0
+2026-12-07T23:02:27,dsjc500.1.col,500,12,Tabú IA,default,2,44,14,16.6667,2336.051,False,True,0
+2026-12-07T23:02:28,dsjc500.1.col,500,12,Recocido Simulado,default,0,42,16,33.3333,1480.511,False,True,0
+2026-12-07T23:02:30,dsjc500.1.col,500,12,Recocido Simulado,default,1,43,16,33.3333,1552.207,False,True,0
+2026-12-07T23:02:32,dsjc500.1.col,500,12,Recocido Simulado,default,2,44,16,33.3333,1577.578,False,True,0
+2026-12-07T23:02:36,dsjc500.1.col,500,12,Recocido Simulado IA,default,0,42,15,25.0,4342.998,False,True,0
+2026-12-07T23:02:41,dsjc500.1.col,500,12,Recocido Simulado IA,default,1,43,15,25.0,4490.5,False,True,0
+2026-12-07T23:02:45,dsjc500.1.col,500,12,Recocido Simulado IA,default,2,44,15,25.0,4411.894,False,True,0
+2026-12-07T23:02:55,dsjc500.1.col,500,12,Tabú,default,2,44,13,8.3333,35913.051,False,True,0
+2026-12-07T23:03:22,dsjc500.1.col,500,12,GRASP,default,0,42,16,33.3333,37052.866,False,True,0
+2026-12-07T23:03:34,dsjc500.1.col,500,12,GRASP,default,1,43,16,33.3333,38886.737,False,True,0
+2026-12-07T23:03:50,dsjc500.1.col,500,12,Mente colmena,"shells=3, presupuesto=10, iteraciones=500",0,42,15,25.0,16640.181,False,True,0
+2026-12-07T23:04:00,dsjc500.1.col,500,12,GRASP,default,2,44,16,33.3333,38150.693,False,True,0
+2026-12-07T23:04:09,dsjc500.1.col,500,12,Mente colmena,"shells=3, presupuesto=10, iteraciones=500",1,43,15,25.0,18800.789,False,True,0
+2026-12-07T23:04:20,dsjc500.1.col,500,12,Mente colmena,"shells=3, presupuesto=10, iteraciones=500",2,44,15,25.0,19506.478,False,True,0
+2026-12-07T23:04:31,dsjc1000.1.col,1000,20,DSatur,default,0,,28,40.0,10342.68,False,True,0
+2026-12-07T23:04:31,dsjc1000.1.col,1000,20,Búsqueda Local,default,0,42,28,40.0,10414.923,False,True,0
+2026-12-07T23:04:41,dsjc1000.1.col,1000,20,Búsqueda Local,default,2,44,28,40.0,10464.577,False,True,0
+2026-12-07T23:04:42,dsjc1000.1.col,1000,20,Búsqueda Local,default,1,43,28,40.0,11141.881,False,True,0
+2026-12-07T23:04:52,dsjc1000.1.col,1000,20,ILS,default,0,42,27,35.0,11013.823,False,True,0
+2026-12-07T23:04:53,dsjc1000.1.col,1000,20,ILS,default,1,43,27,35.0,11472.482,False,True,0
+2026-12-07T23:05:02,dsjc1000.1.col,1000,20,ILS,default,2,44,27,35.0,9710.152,False,True,0
+2026-12-07T23:05:05,dsjc1000.1.col,1000,20,ILS IA,default,0,42,25,25.0,11177.532,False,True,0
+2026-12-07T23:05:18,dsjc1000.1.col,1000,20,ILS IA,default,2,44,25,25.0,13465.628,False,True,0
+2026-12-07T23:05:30,dsjc1000.1.col,1000,20,ILS IA,default,1,43,24,20.0,27208.537,False,True,0
+2026-12-07T23:06:18,dsjc1000.1.col,1000,20,Tabú,default,0,42,,,60000.0,True,False,-1
+2026-12-07T23:06:30,dsjc1000.1.col,1000,20,Tabú,default,1,43,,,60000.0,True,False,-1
+2026-12-07T23:06:46,dsjc1000.1.col,1000,20,Tabú IA,default,0,42,23,15.0,15919.327,False,True,0
+2026-12-07T23:07:04,dsjc1000.1.col,1000,20,Tabú IA,default,1,43,23,15.0,18192.355,False,True,0
+2026-12-07T23:07:18,dsjc1000.1.col,1000,20,Tabú,default,2,44,,,60000.0,True,False,-1
+2026-12-07T23:07:24,dsjc1000.1.col,1000,20,Tabú IA,default,2,44,23,15.0,19912.471,False,True,0
+2026-12-07T23:07:43,dsjc1000.1.col,1000,20,Recocido Simulado,default,0,42,28,40.0,24373.663,False,True,0
+2026-12-07T23:07:47,dsjc1000.1.col,1000,20,Recocido Simulado,default,1,43,28,40.0,22409.311,False,True,0
+2026-12-07T23:08:04,dsjc1000.1.col,1000,20,Recocido Simulado,default,2,44,28,40.0,20317.26,False,True,0
+2026-12-07T23:08:32,dsjc1000.1.col,1000,20,Recocido Simulado IA,default,0,42,26,30.0,45297.035,False,True,0
+2026-12-07T23:08:40,dsjc1000.1.col,1000,20,Recocido Simulado IA,default,1,43,27,35.0,35677.764,False,True,0
+2026-12-07T23:09:20,dsjc1000.1.col,1000,20,Recocido Simulado IA,default,2,44,26,30.0,47090.15,False,True,0
+2026-12-07T23:09:40,dsjc1000.1.col,1000,20,GRASP,default,0,42,,,60000.0,True,False,-1
+2026-12-07T23:10:20,dsjc1000.1.col,1000,20,GRASP,default,1,43,,,60000.0,True,False,-1
+2026-12-07T23:10:40,dsjc1000.1.col,1000,20,GRASP,default,2,44,,,60000.0,True,False,-1
+2026-12-07T23:11:20,dsjc1000.1.col,1000,20,Mente colmena,"shells=3, presupuesto=10, iteraciones=500",0,42,25,25.0,59617.491,False,True,0
+2026-12-07T23:11:40,dsjc1000.1.col,1000,20,Mente colmena,"shells=3, presupuesto=10, iteraciones=500",1,43,25,25.0,59620.498,False,True,0
+2026-12-07T23:12:19,dsjc1000.1.col,1000,20,Mente colmena,"shells=3, presupuesto=10, iteraciones=500",2,44,25,25.0,59538.156,False,True,0
+2026-12-07T23:13:20,dsjc250.5.col,250,28,Búsqueda Local,default,0,42,37,32.1429,935.985,False,True,0
+2026-12-07T23:13:20,dsjc250.5.col,250,28,DSatur,default,0,,37,32.1429,988.548,False,True,0
+2026-12-07T23:13:21,dsjc250.5.col,250,28,Búsqueda Local,default,2,44,37,32.1429,917.033,False,True,0
+2026-12-07T23:13:21,dsjc250.5.col,250,28,Búsqueda Local,default,1,43,37,32.1429,978.187,False,True,0
+2026-12-07T23:13:22,dsjc250.5.col,250,28,ILS,default,1,43,37,32.1429,790.755,False,True,0
+2026-12-07T23:13:22,dsjc250.5.col,250,28,ILS,default,0,42,37,32.1429,875.938,False,True,0
+2026-12-07T23:13:23,dsjc250.5.col,250,28,ILS,default,2,44,37,32.1429,808.176,False,True,0
+2026-12-07T23:13:28,dsjc250.5.col,250,28,ILS IA,default,0,42,33,17.8571,5935.037,False,True,0
+2026-12-07T23:13:31,dsjc250.5.col,250,28,ILS IA,default,2,44,34,21.4286,2893.473,False,True,0
+2026-12-07T23:13:31,dsjc250.5.col,250,28,ILS IA,default,1,43,32,14.2857,8409.924,False,True,0
+2026-12-07T23:14:10,dsjc250.5.col,250,28,Tabú,default,1,43,31,10.7143,38768.183,False,True,0
+2026-12-07T23:14:10,dsjc250.5.col,250,28,Tabú,default,0,42,31,10.7143,39238.885,False,True,0
+2026-12-07T23:14:12,dsjc250.5.col,250,28,Tabú IA,default,0,42,31,10.7143,2116.558,False,True,0
+2026-12-07T23:14:16,dsjc250.5.col,250,28,Tabú IA,default,1,43,30,7.1429,3175.8,False,True,0
+2026-12-07T23:14:18,dsjc250.5.col,250,28,Tabú IA,default,2,44,30,7.1429,2853.151,False,True,0
+2026-12-07T23:14:19,dsjc250.5.col,250,28,Recocido Simulado,default,0,42,37,32.1429,792.51,False,True,0
+2026-12-07T23:14:20,dsjc250.5.col,250,28,Recocido Simulado,default,1,43,37,32.1429,758.45,False,True,0
+2026-12-07T23:14:21,dsjc250.5.col,250,28,Recocido Simulado,default,2,44,37,32.1429,782.34,False,True,0
+2026-12-07T23:14:23,dsjc250.5.col,250,28,Recocido Simulado IA,default,0,42,35,25.0,2321.099,False,True,0
+2026-12-07T23:14:25,dsjc250.5.col,250,28,Recocido Simulado IA,default,1,43,36,28.5714,1637.654,False,True,0
+2026-12-07T23:14:27,dsjc250.5.col,250,28,Recocido Simulado IA,default,2,44,36,28.5714,1576.217,False,True,0
+2026-12-07T23:14:39,dsjc250.5.col,250,28,Tabú,default,2,44,32,14.2857,28454.697,False,True,0
+2026-12-07T23:14:47,dsjc250.5.col,250,28,GRASP,default,0,42,36,28.5714,20720.326,False,True,0
+2026-12-07T23:14:59,dsjc250.5.col,250,28,GRASP,default,1,43,36,28.5714,20682.937,False,True,0
+2026-12-07T23:15:07,dsjc250.5.col,250,28,GRASP,default,2,44,36,28.5714,19524.655,False,True,0
+2026-12-07T23:15:31,dsjc250.5.col,250,28,Mente colmena,"shells=3, presupuesto=10, iteraciones=500",0,42,35,25.0,31240.154,False,True,0
+2026-12-07T23:15:42,dsjc250.5.col,250,28,Mente colmena,"shells=3, presupuesto=10, iteraciones=500",1,43,33,17.8571,35136.948,False,True,0
+2026-12-07T23:16:02,dsjc250.5.col,250,28,Mente colmena,"shells=3, presupuesto=10, iteraciones=500",2,44,33,17.8571,31086.94,False,True,0
+2026-12-07T23:16:03,dsjc500.1.col,500,12,DSatur,default,0,,16,33.3333,1058.393,False,True,0
+2026-12-07T23:16:03,dsjc500.1.col,500,12,Búsqueda Local,default,0,42,16,33.3333,1281.446,False,True,0
+2026-12-07T23:16:04,dsjc500.1.col,500,12,Búsqueda Local,default,1,43,16,33.3333,1223.732,False,True,0
+2026-12-07T23:16:04,dsjc500.1.col,500,12,Búsqueda Local,default,2,44,16,33.3333,1236.013,False,True,0
+2026-12-07T23:16:05,dsjc500.1.col,500,12,ILS,default,0,42,16,33.3333,1251.075,False,True,0
+2026-12-07T23:16:06,dsjc500.1.col,500,12,ILS,default,1,43,16,33.3333,1391.805,False,True,0
+2026-12-07T23:16:07,dsjc500.1.col,500,12,ILS,default,2,44,16,33.3333,1148.152,False,True,0
+2026-12-07T23:16:09,dsjc500.1.col,500,12,ILS IA,default,0,42,15,25.0,3022.972,False,True,0
+2026-12-07T23:16:11,dsjc500.1.col,500,12,ILS IA,default,2,44,15,25.0,2472.912,False,True,0
+2026-12-07T23:16:13,dsjc500.1.col,500,12,ILS IA,default,1,43,15,25.0,6365.758,False,True,0
+2026-12-07T23:16:40,dsjc500.1.col,500,12,Tabú,default,1,43,14,16.6667,26445.153,False,True,0
+2026-12-07T23:16:46,dsjc500.1.col,500,12,Tabú,default,0,42,14,16.6667,34713.987,False,True,0
+2026-12-07T23:16:49,dsjc500.1.col,500,12,Tabú IA,default,0,42,14,16.6667,2847.613,False,True,0
+2026-12-07T23:16:52,dsjc500.1.col,500,12,Tabú IA,default,1,43,14,16.6667,3096.413,False,True,0
+2026-12-07T23:16:55,dsjc500.1.col,500,12,Tabú IA,default,2,44,14,16.6667,2232.386,False,True,0
+2026-12-07T23:16:56,dsjc500.1.col,500,12,Recocido Simulado,default,0,42,16,33.3333,1561.394,False,True,0
+2026-12-07T23:16:58,dsjc500.1.col,500,12,Recocido Simulado,default,1,43,16,33.3333,1795.412,False,True,0
+2026-12-07T23:17:00,dsjc500.1.col,500,12,Recocido Simulado,default,2,44,16,33.3333,2169.599,False,True,0
+2026-12-07T23:17:04,dsjc500.1.col,500,12,Recocido Simulado IA,default,0,42,15,25.0,3924.99,False,True,0
+2026-12-07T23:17:12,dsjc500.1.col,500,12,Recocido Simulado IA,default,1,43,15,25.0,7919.795,False,True,0
+2026-12-07T23:17:17,dsjc500.1.col,500,12,Recocido Simulado IA,default,2,44,15,25.0,4331.097,False,True,0
+2026-12-07T23:17:23,dsjc500.1.col,500,12,Tabú,default,2,44,13,8.3333,42964.173,False,True,0
+2026-12-07T23:18:04,dsjc500.1.col,500,12,GRASP,default,0,42,15,25.0,47297.95,False,True,0
+2026-12-07T23:18:11,dsjc500.1.col,500,12,GRASP,default,1,43,15,25.0,48701.822,False,True,0
+2026-12-07T23:18:47,dsjc500.1.col,500,12,Mente colmena,"shells=3, presupuesto=10, iteraciones=500",0,42,15,25.0,35214.202,False,True,0
+2026-12-07T23:18:48,dsjc500.1.col,500,12,GRASP,default,2,44,16,33.3333,44103.528,False,True,0
+2026-12-07T23:18:56,dsjc250.5.col,250,28,Búsqueda Local,default,0,42,37,32.1429,1133.369,False,True,0
+2026-12-07T23:18:56,dsjc250.5.col,250,28,DSatur,default,0,,37,32.1429,1379.358,False,True,0
+2026-12-07T23:18:56,dsjc250.5.col,250,28,Búsqueda Local,default,1,43,37,32.1429,781.951,False,True,0
+2026-12-07T23:18:57,dsjc250.5.col,250,28,Búsqueda Local,default,2,44,37,32.1429,794.318,False,True,0
+2026-12-07T23:18:57,dsjc250.5.col,250,28,ILS,default,0,42,37,32.1429,725.276,False,True,0
+2026-12-07T23:18:57,dsjc250.5.col,250,28,ILS,default,1,43,37,32.1429,714.554,False,True,0
+2026-12-07T23:18:58,dsjc250.5.col,250,28,ILS,default,2,44,37,32.1429,906.228,False,True,0
+2026-12-07T23:19:03,dsjc250.5.col,250,28,ILS IA,default,0,42,33,17.8571,5060.703,False,True,0
+2026-12-07T23:19:05,dsjc250.5.col,250,28,ILS IA,default,2,44,34,21.4286,2531.679,False,True,0
+2026-12-07T23:19:06,dsjc250.5.col,250,28,ILS IA,default,1,43,32,14.2857,7428.802,False,True,0
+2026-12-07T23:19:35,dsjc250.5.col,250,28,Tabú,default,0,42,31,10.7143,29324.706,False,True,0
+2026-12-07T23:19:36,dsjc250.5.col,250,28,Tabú,default,1,43,31,10.7143,30399.097,False,True,0
+2026-12-07T23:19:38,dsjc250.5.col,250,28,Tabú IA,default,0,42,31,10.7143,2280.669,False,True,0
+2026-12-07T23:19:42,dsjc250.5.col,250,28,Tabú IA,default,1,43,30,7.1429,3530.051,False,True,0
+2026-12-07T23:19:45,dsjc250.5.col,250,28,Tabú IA,default,2,44,30,7.1429,2963.0,False,True,0
+2026-12-07T23:19:46,dsjc250.5.col,250,28,Recocido Simulado,default,0,42,37,32.1429,862.846,False,True,0
+2026-12-07T23:19:47,dsjc250.5.col,250,28,Recocido Simulado,default,1,43,37,32.1429,916.453,False,True,0
+2026-12-07T23:19:48,dsjc250.5.col,250,28,Recocido Simulado,default,2,44,37,32.1429,824.926,False,True,0
+2026-12-07T23:19:50,dsjc250.5.col,250,28,Recocido Simulado IA,default,0,42,35,25.0,1897.283,False,True,0
+2026-12-07T23:19:52,dsjc250.5.col,250,28,Recocido Simulado IA,default,1,43,36,28.5714,1879.25,False,True,0
+2026-12-07T23:19:54,dsjc250.5.col,250,28,Recocido Simulado IA,default,2,44,36,28.5714,1818.214,False,True,0
+2026-12-07T23:20:01,dsjc250.5.col,250,28,Tabú,default,2,44,32,14.2857,26827.761,False,True,0
+2026-12-07T23:20:12,dsjc250.5.col,250,28,GRASP,default,0,42,37,32.1429,18493.085,False,True,0
+2026-12-07T23:20:19,dsjc250.5.col,250,28,GRASP,default,1,43,37,32.1429,17868.581,False,True,0
+2026-12-07T23:20:31,dsjc250.5.col,250,28,GRASP,default,2,44,36,28.5714,18546.886,False,True,0
+2026-12-07T23:21:19,dsjc250.5.col,250,28,Mente colmena,"shells=3, presupuesto=10, iteraciones=500",0,42,34,21.4286,59598.845,False,True,0
+2026-12-07T23:21:29,dsjc250.5.col,250,28,Mente colmena,"shells=3, presupuesto=10, iteraciones=500",1,43,33,17.8571,57830.879,False,True,0
+2026-12-07T23:22:12,dsjc250.5.col,250,28,Mente colmena,"shells=3, presupuesto=10, iteraciones=500",2,44,33,17.8571,52492.389,False,True,0
+2026-12-07T23:22:13,dsjc500.1.col,500,12,Búsqueda Local,default,0,42,16,33.3333,1214.747,False,True,0
+2026-12-07T23:22:13,dsjc500.1.col,500,12,DSatur,default,0,,16,33.3333,1327.781,False,True,0
+2026-12-07T23:22:14,dsjc500.1.col,500,12,Búsqueda Local,default,1,43,16,33.3333,1051.055,False,True,0
+2026-12-07T23:22:14,dsjc500.1.col,500,12,Búsqueda Local,default,2,44,16,33.3333,1225.062,False,True,0
+2026-12-07T23:22:15,dsjc500.1.col,500,12,ILS,default,0,42,16,33.3333,1275.042,False,True,0
+2026-12-07T23:22:16,dsjc500.1.col,500,12,ILS,default,1,43,16,33.3333,1296.686,False,True,0
+2026-12-07T23:22:16,dsjc500.1.col,500,12,ILS,default,2,44,16,33.3333,1139.942,False,True,0
+2026-12-07T23:22:18,dsjc500.1.col,500,12,ILS IA,default,0,42,15,25.0,2814.03,False,True,0
+2026-12-07T23:22:21,dsjc500.1.col,500,12,ILS IA,default,2,44,15,25.0,2374.07,False,True,0
+2026-12-07T23:22:22,dsjc500.1.col,500,12,ILS IA,default,1,43,15,25.0,5813.184,False,True,0
+2026-12-07T23:22:44,dsjc500.1.col,500,12,Tabú,default,1,43,14,16.6667,21726.672,False,True,0
+2026-12-07T23:22:47,dsjc500.1.col,500,12,Tabú,default,0,42,14,16.6667,26489.924,False,True,0
+2026-12-07T23:22:50,dsjc500.1.col,500,12,Tabú IA,default,0,42,14,16.6667,2349.237,False,True,0
+2026-12-07T23:22:52,dsjc500.1.col,500,12,Tabú IA,default,1,43,14,16.6667,2075.835,False,True,0
+2026-12-07T23:22:54,dsjc500.1.col,500,12,Tabú IA,default,2,44,14,16.6667,1925.21,False,True,0
+2026-12-07T23:22:55,dsjc500.1.col,500,12,Recocido Simulado,default,0,42,16,33.3333,1391.403,False,True,0
+2026-12-07T23:22:57,dsjc500.1.col,500,12,Recocido Simulado,default,1,43,16,33.3333,1540.32,False,True,0
+2026-12-07T23:22:58,dsjc500.1.col,500,12,Recocido Simulado,default,2,44,16,33.3333,1325.452,False,True,0
+2026-12-07T23:23:01,dsjc500.1.col,500,12,Recocido Simulado IA,default,0,42,15,25.0,3008.936,False,True,0
+2026-12-07T23:23:05,dsjc500.1.col,500,12,Recocido Simulado IA,default,1,43,15,25.0,3505.46,False,True,0
+2026-12-07T23:23:08,dsjc500.1.col,500,12,Recocido Simulado IA,default,2,44,15,25.0,3086.367,False,True,0
+2026-12-07T23:23:14,dsjc500.1.col,500,12,Tabú,default,2,44,13,8.3333,30001.477,False,True,0
