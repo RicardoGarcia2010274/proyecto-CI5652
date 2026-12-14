@@ -24,6 +24,7 @@ from assignment_3.memetic_algorithm import meme_gcp_search
 from assignment_3.aco_algorithm import aco_algorithm
 from assignment_4.colmena import NeuralShellColoring
 from assignment_4.exact_coloring import exact_k_coloring
+from assignment_4.caimanera import caimanera_gcp
 from common.loader import load_dimacs_col
 from common.representation import Graph
 from common.results import (
@@ -318,63 +319,63 @@ def build_solver_configs():
         ("Recocido Simulado IA", "default", simulated_annealing_ia, False),
         ("GRASP", "default", grasp, False),
         # Entonación de Algoritmo Genético
-        # (
-        #     "Algoritmo Genético",
-        #     "pop=50, mut=0.01, descend",
-        #     functools.partial(
-        #         gen_gcp_binary_search,
-        #         pop_size=50,
-        #         max_gen=300,
-        #         mutation_rate=0.01,
-        #         search_strategy="descend",
-        #     ),
-        #     False,
-        # ),
-        # (
-        #     "Algoritmo Genético",
-        #     "pop=100, mut=0.005, descend",
-        #     functools.partial(
-        #         gen_gcp_binary_search,
-        #         pop_size=100,
-        #         max_gen=500,
-        #         mutation_rate=0.005,
-        #         search_strategy="descend",
-        #     ),
-        #     False,
-        # ),
-        # # Entrega 3
-        # (
-        #     "Algoritmo Memético",
-        #     "pop=30, p=3, q=1, ls=0.8x150",
-        #     functools.partial(
-        #         meme_gcp_search,
-        #         pop_size=30,
-        #         max_gen=300,
-        #         mutation_rate=0.005,
-        #         num_parents=3,
-        #         q=1,
-        #         ls_rate=0.8,
-        #         ls_iters=150,
-        #         search_strategy="descend",
-        #     ),
-        #     False,
-        # ),
-        # (
-        #     "Algoritmo Memético",
-        #     "pop=30, p=5, q=2, ls=0.8x150",
-        #     functools.partial(
-        #         meme_gcp_search,
-        #         pop_size=30,
-        #         max_gen=300,
-        #         mutation_rate=0.005,
-        #         num_parents=5,
-        #         q=2,
-        #         ls_rate=0.8,
-        #         ls_iters=150,
-        #         search_strategy="descend",
-        #     ),
-        #     False,
-        # ),
+        (
+            "Algoritmo Genético",
+            "pop=50, mut=0.01, descend",
+            functools.partial(
+                gen_gcp_binary_search,
+                pop_size=50,
+                max_gen=300,
+                mutation_rate=0.01,
+                search_strategy="descend",
+            ),
+            False,
+        ),
+        (
+            "Algoritmo Genético",
+            "pop=100, mut=0.005, descend",
+            functools.partial(
+                gen_gcp_binary_search,
+                pop_size=100,
+                max_gen=500,
+                mutation_rate=0.005,
+                search_strategy="descend",
+            ),
+            False,
+        ),
+        # Entrega 3
+        (
+            "Algoritmo Memético",
+            "pop=30, p=3, q=1, ls=0.8x150",
+            functools.partial(
+                meme_gcp_search,
+                pop_size=30,
+                max_gen=300,
+                mutation_rate=0.005,
+                num_parents=3,
+                q=1,
+                ls_rate=0.8,
+                ls_iters=150,
+                search_strategy="descend",
+            ),
+            False,
+        ),
+        (
+            "Algoritmo Memético",
+            "pop=30, p=5, q=2, ls=0.8x150",
+            functools.partial(
+                meme_gcp_search,
+                pop_size=30,
+                max_gen=300,
+                mutation_rate=0.005,
+                num_parents=5,
+                q=2,
+                ls_rate=0.8,
+                ls_iters=150,
+                search_strategy="descend",
+            ),
+            False,
+        ),
         (
             "Mente colmena híbrida",
             "NSP+Tabú; reinicios/k=3; exacto hasta 20s",
@@ -386,7 +387,9 @@ def build_solver_configs():
             ),
             False,
         ),
-        # ("ACO", "default", aco_gcp, False),
+        ("ACO", "default", aco_algorithm, False),
+        ("Caimanera", "default", caimanera_gcp, False),
+        
     ]
 
 
@@ -514,7 +517,13 @@ if __name__ == "__main__":
         ("data/le450_25d.col", 25),
         ("data/flat300_28_0.col", 28),
         ("data/flat1000_50_0.col", 50),
-        ("data/flat1000_76_0.col", 76),
+        ("data/qg.order30.col.txt", 30),
+        ("data/qg.order40.col.txt", 40),
+        ("data/qg.order60.col.txt", 60),
+        ("data/qg.order100.col.txt", 100),
+        ("data/wap01a.col.txt", 41),
+        ("data/wap05a.col.txt", 50),
+        ("data/wap08a.col.txt", 42),
     ]
 
     all_summaries = []
