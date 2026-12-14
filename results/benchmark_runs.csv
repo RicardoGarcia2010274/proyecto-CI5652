@@ -1776,3 +1776,221 @@ timestamp,instance,num_vertices,bks,algorithm,config,run_id,seed,k,gap_pct,time_
 2026-12-07T23:23:05,dsjc500.1.col,500,12,Recocido Simulado IA,default,1,43,15,25.0,3505.46,False,True,0
 2026-12-07T23:23:08,dsjc500.1.col,500,12,Recocido Simulado IA,default,2,44,15,25.0,3086.367,False,True,0
 2026-12-07T23:23:14,dsjc500.1.col,500,12,Tabú,default,2,44,13,8.3333,30001.477,False,True,0
+2026-12-13T19:57:03,dsjc250.5.col,250,28,ILS,default,2,44,37,32.1429,466.626,False,True,0
+2026-12-13T19:57:04,dsjc250.5.col,250,28,ILS,default,1,43,37,32.1429,465.436,False,True,0
+2026-12-13T19:57:04,dsjc250.5.col,250,28,DSatur,default,0,,37,32.1429,526.403,False,True,0
+2026-12-13T19:57:04,dsjc250.5.col,250,28,Búsqueda Local,default,0,42,37,32.1429,528.606,False,True,0
+2026-12-13T19:57:04,dsjc250.5.col,250,28,Búsqueda Local,default,1,43,37,32.1429,533.913,False,True,0
+2026-12-13T19:57:04,dsjc250.5.col,250,28,Búsqueda Local,default,2,44,37,32.1429,550.591,False,True,0
+2026-12-13T19:57:04,dsjc250.5.col,250,28,ILS,default,0,42,37,32.1429,557.002,False,True,0
+2026-12-13T19:57:04,dsjc250.5.col,250,28,Recocido Simulado,default,0,42,37,32.1429,787.573,False,True,0
+2026-12-13T19:57:05,dsjc250.5.col,250,28,ILS IA,default,2,44,34,21.4286,2259.102,False,True,0
+2026-12-13T19:57:05,dsjc250.5.col,250,28,Recocido Simulado,default,1,43,37,32.1429,867.172,False,True,0
+2026-12-13T19:57:06,dsjc250.5.col,250,28,Tabú IA,default,0,42,31,10.7143,2031.397,False,True,0
+2026-12-13T19:57:06,dsjc250.5.col,250,28,Recocido Simulado,default,2,44,37,32.1429,866.617,False,True,0
+2026-12-13T19:57:06,dsjc250.5.col,250,28,ILS IA,default,0,42,33,17.8571,3497.585,False,True,0
+2026-12-13T19:57:06,dsjc250.5.col,250,28,Tabú IA,default,2,44,30,7.1429,2808.004,False,True,0
+2026-12-13T19:57:07,dsjc250.5.col,250,28,Tabú IA,default,1,43,30,7.1429,3114.806,False,True,0
+2026-12-13T19:57:07,dsjc250.5.col,250,28,Recocido Simulado IA,default,0,42,35,25.0,1671.491,False,True,0
+2026-12-13T19:57:07,dsjc250.5.col,250,28,Recocido Simulado IA,default,1,43,36,28.5714,1607.186,False,True,0
+2026-12-13T19:57:08,dsjc250.5.col,250,28,Recocido Simulado IA,default,2,44,36,28.5714,1758.767,False,True,0
+2026-12-13T19:57:09,dsjc250.5.col,250,28,ILS IA,default,1,43,32,14.2857,6808.629,False,True,0
+2026-12-13T19:59:23,qg.order30.col.txt,900,30,ILS,default,1,43,34,13.3333,2602.093,False,True,0
+2026-12-13T19:59:24,qg.order30.col.txt,900,30,Búsqueda Local,default,2,44,36,20.0,2834.334,False,True,0
+2026-12-13T19:59:24,qg.order30.col.txt,900,30,DSatur,default,0,,36,20.0,3336.065,False,True,0
+2026-12-13T19:59:24,qg.order30.col.txt,900,30,ILS,default,2,44,34,13.3333,3476.207,False,True,0
+2026-12-13T19:59:24,qg.order30.col.txt,900,30,ILS,default,0,42,34,13.3333,3478.072,False,True,0
+2026-12-13T19:59:24,qg.order30.col.txt,900,30,Búsqueda Local,default,0,42,36,20.0,3680.639,False,True,0
+2026-12-13T19:59:25,qg.order30.col.txt,900,30,Búsqueda Local,default,1,43,36,20.0,3838.267,False,True,0
+2026-12-13T19:59:28,qg.order30.col.txt,900,30,Recocido Simulado,default,0,42,36,20.0,3326.228,False,True,0
+2026-12-13T19:59:32,qg.order30.col.txt,900,30,Recocido Simulado,default,1,43,36,20.0,4127.026,False,True,0
+2026-12-13T19:59:36,qg.order30.col.txt,900,30,Tabú IA,default,0,42,30,0.0,11421.291,False,True,0
+2026-12-13T19:59:36,qg.order30.col.txt,900,30,Tabú IA,default,2,44,30,0.0,11256.749,False,True,0
+2026-12-13T19:59:36,qg.order30.col.txt,900,30,Tabú IA,default,1,43,30,0.0,11757.978,False,True,0
+2026-12-13T19:59:36,qg.order30.col.txt,900,30,Recocido Simulado,default,2,44,36,20.0,4062.157,False,True,0
+2026-12-13T19:59:51,qg.order30.col.txt,900,30,Recocido Simulado IA,default,0,42,31,3.3333,14968.21,False,True,0
+2026-12-13T19:59:51,qg.order30.col.txt,900,30,ILS IA,default,1,43,30,0.0,30001.652,False,True,0
+2026-12-13T19:59:51,qg.order30.col.txt,900,30,ILS IA,default,0,42,30,0.0,30000.211,False,True,0
+2026-12-13T19:59:51,qg.order30.col.txt,900,30,ILS IA,default,2,44,30,0.0,30001.278,False,True,0
+2026-12-13T19:59:51,qg.order30.col.txt,900,30,Recocido Simulado IA,default,2,44,31,3.3333,15142.268,False,True,0
+2026-12-13T19:59:52,qg.order30.col.txt,900,30,Recocido Simulado IA,default,1,43,31,3.3333,15991.727,False,True,0
+2026-12-13T20:00:05,qg.order30.col.txt,900,30,Algoritmo Genético,"pop=50, mut=0.01, descend",0,42,32,6.6667,14238.925,False,True,0
+2026-12-13T20:00:05,qg.order30.col.txt,900,30,Algoritmo Genético,"pop=50, mut=0.01, descend",2,44,32,6.6667,13833.079,False,True,0
+2026-12-13T20:00:06,qg.order30.col.txt,900,30,Algoritmo Genético,"pop=50, mut=0.01, descend",1,43,32,6.6667,14922.197,False,True,0
+2026-12-13T20:00:20,qg.order30.col.txt,900,30,Algoritmo Genético,"pop=100, mut=0.005, descend",0,42,32,6.6667,28442.423,False,True,0
+2026-12-13T20:00:23,qg.order30.col.txt,900,30,Tabú,default,0,42,,,60000.0,True,False,-1
+2026-12-13T20:00:24,qg.order30.col.txt,900,30,Tabú,default,1,43,,,60000.0,True,False,-1
+2026-12-13T20:00:24,qg.order30.col.txt,900,30,Tabú,default,2,44,,,60000.0,True,False,-1
+2026-12-13T20:00:29,qg.order30.col.txt,900,30,Algoritmo Genético,"pop=100, mut=0.005, descend",2,44,32,6.6667,23315.249,False,True,0
+2026-12-13T20:00:30,qg.order30.col.txt,900,30,Algoritmo Genético,"pop=100, mut=0.005, descend",1,43,32,6.6667,24464.539,False,True,0
+2026-12-13T20:00:36,qg.order30.col.txt,900,30,GRASP,default,0,42,,,60000.0,True,False,-1
+2026-12-13T20:00:46,qg.order30.col.txt,900,30,Algoritmo Memético,"pop=30, p=3, q=1, ls=0.8x150",0,42,31,3.3333,40026.188,False,True,0
+2026-12-13T20:00:51,qg.order30.col.txt,900,30,GRASP,default,1,43,,,60000.0,True,False,-1
+2026-12-13T20:00:51,qg.order30.col.txt,900,30,GRASP,default,2,44,,,60000.0,True,False,-1
+2026-12-13T20:00:53,qg.order30.col.txt,900,30,Algoritmo Memético,"pop=30, p=5, q=2, ls=0.8x150",1,43,32,6.6667,28639.613,False,True,0
+2026-12-13T20:00:54,qg.order30.col.txt,900,30,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,0,42,30,0.0,24195.378,False,True,0
+2026-12-13T20:01:00,qg.order30.col.txt,900,30,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,1,43,30,0.0,24079.706,False,True,0
+2026-12-13T20:01:01,qg.order30.col.txt,900,30,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,2,44,30,0.0,15474.256,False,True,0
+2026-12-13T20:01:09,qg.order30.col.txt,900,30,Algoritmo Memético,"pop=30, p=3, q=1, ls=0.8x150",2,44,31,3.3333,45761.476,False,True,0
+2026-12-13T20:01:13,qg.order30.col.txt,900,30,Algoritmo Memético,"pop=30, p=3, q=1, ls=0.8x150",1,43,31,3.3333,52591.052,False,True,0
+2026-12-13T20:01:14,qg.order30.col.txt,900,30,Algoritmo Memético,"pop=30, p=5, q=2, ls=0.8x150",2,44,31,3.3333,45367.785,False,True,0
+2026-12-13T20:01:21,qg.order30.col.txt,900,30,ACO,default,0,42,30,0.0,30034.309,False,True,0
+2026-12-13T20:01:21,qg.order30.col.txt,900,30,ACO,default,1,43,30,0.0,30087.644,False,True,0
+2026-12-13T20:01:23,qg.order30.col.txt,900,30,Algoritmo Memético,"pop=30, p=5, q=2, ls=0.8x150",0,42,31,3.3333,59167.628,False,True,0
+2026-12-13T20:01:23,qg.order30.col.txt,900,30,ACO,default,2,44,30,0.0,30019.581,False,True,0
+2026-12-13T20:01:36,qg.order40.col.txt,1600,40,ILS,default,1,43,45,12.5,12934.704,False,True,0
+2026-12-13T20:01:37,qg.order40.col.txt,1600,40,DSatur,default,0,,45,12.5,13707.942,False,True,0
+2026-12-13T20:01:38,qg.order40.col.txt,1600,40,ILS,default,0,42,45,12.5,14761.346,False,True,0
+2026-12-13T20:01:38,qg.order40.col.txt,1600,40,ILS,default,2,44,45,12.5,15131.115,False,True,0
+2026-12-13T20:01:39,qg.order40.col.txt,1600,40,Búsqueda Local,default,2,44,45,12.5,15830.686,False,True,0
+2026-12-13T20:01:39,qg.order40.col.txt,1600,40,Búsqueda Local,default,0,42,45,12.5,16000.292,False,True,0
+2026-12-13T20:01:40,qg.order40.col.txt,1600,40,Búsqueda Local,default,1,43,45,12.5,16864.194,False,True,0
+2026-12-13T20:01:53,qg.order40.col.txt,1600,40,ILS IA,default,0,42,40,0.0,30002.548,False,True,0
+2026-12-13T20:01:53,qg.order40.col.txt,1600,40,ILS IA,default,2,44,40,0.0,30000.731,False,True,0
+2026-12-13T20:01:53,qg.order40.col.txt,1600,40,ILS IA,default,1,43,40,0.0,30001.488,False,True,0
+2026-12-13T20:01:56,qg.order40.col.txt,1600,40,Recocido Simulado,default,0,42,45,12.5,15341.985,False,True,0
+2026-12-13T20:02:07,qg.order40.col.txt,1600,40,Tabú IA,default,2,44,40,0.0,28122.454,False,True,0
+2026-12-13T20:02:08,qg.order40.col.txt,1600,40,Recocido Simulado,default,1,43,45,12.5,14743.429,False,True,0
+2026-12-13T20:02:11,qg.order40.col.txt,1600,40,Tabú IA,default,0,42,40,0.0,32581.094,False,True,0
+2026-12-13T20:02:12,qg.order40.col.txt,1600,40,Recocido Simulado,default,2,44,45,12.5,18167.674,False,True,0
+2026-12-13T20:02:12,qg.order40.col.txt,1600,40,Tabú IA,default,1,43,40,0.0,32779.784,False,True,0
+2026-12-13T20:02:36,qg.order40.col.txt,1600,40,Tabú,default,0,42,,,60000.0,True,False,-1
+2026-12-13T20:02:37,qg.order40.col.txt,1600,40,Tabú,default,1,43,,,60000.0,True,False,-1
+2026-12-13T20:02:38,qg.order40.col.txt,1600,40,Tabú,default,2,44,,,60000.0,True,False,-1
+2026-12-13T20:02:39,qg.order40.col.txt,1600,40,Recocido Simulado IA,default,0,42,41,2.5,45216.872,False,True,0
+2026-12-13T20:02:40,qg.order40.col.txt,1600,40,Recocido Simulado IA,default,1,43,41,2.5,44437.549,False,True,0
+2026-12-13T20:02:48,qg.order40.col.txt,1600,40,Algoritmo Genético,"pop=50, mut=0.01, descend",0,42,64,60.0,36080.917,False,True,0
+2026-12-13T20:02:54,qg.order40.col.txt,1600,40,Recocido Simulado IA,default,2,44,41,2.5,46408.472,False,True,0
+2026-12-13T20:03:08,qg.order40.col.txt,1600,40,GRASP,default,0,42,,,60000.0,True,False,-1
+2026-12-13T20:03:09,qg.order40.col.txt,1600,40,Algoritmo Genético,"pop=50, mut=0.01, descend",1,43,64,60.0,32221.214,False,True,0
+2026-12-13T20:03:11,qg.order40.col.txt,1600,40,GRASP,default,1,43,,,60000.0,True,False,-1
+2026-12-13T20:03:12,qg.order40.col.txt,1600,40,Algoritmo Genético,"pop=50, mut=0.01, descend",2,44,64,60.0,34465.052,False,True,0
+2026-12-13T20:03:12,qg.order40.col.txt,1600,40,GRASP,default,2,44,,,60000.0,True,False,-1
+2026-12-13T20:03:38,qg.order40.col.txt,1600,40,Algoritmo Genético,"pop=100, mut=0.005, descend",0,42,64,60.0,60000.0,True,True,0
+2026-12-13T20:03:38,qg.order40.col.txt,1600,40,Algoritmo Genético,"pop=100, mut=0.005, descend",1,43,64,60.0,59510.995,False,True,0
+2026-12-13T20:03:40,qg.order40.col.txt,1600,40,Algoritmo Genético,"pop=100, mut=0.005, descend",2,44,64,60.0,59519.252,False,True,0
+2026-12-13T20:03:48,qg.order40.col.txt,1600,40,Algoritmo Memético,"pop=30, p=3, q=1, ls=0.8x150",0,42,44,10.0,59687.268,False,True,0
+2026-12-13T20:03:52,qg.order40.col.txt,1600,40,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,0,42,40,0.0,39755.364,False,True,0
+2026-12-13T20:03:54,qg.order40.col.txt,1600,40,Algoritmo Memético,"pop=30, p=3, q=1, ls=0.8x150",1,43,44,10.0,59517.766,False,True,0
+2026-12-13T20:04:08,qg.order40.col.txt,1600,40,Algoritmo Memético,"pop=30, p=3, q=1, ls=0.8x150",2,44,44,10.0,59500.569,False,True,0
+2026-12-13T20:04:08,qg.order40.col.txt,1600,40,Algoritmo Memético,"pop=30, p=5, q=2, ls=0.8x150",0,42,44,10.0,59577.936,False,True,0
+2026-12-13T20:04:10,qg.order40.col.txt,1600,40,ACO,default,0,42,40,0.0,30073.597,False,True,0
+2026-12-13T20:04:11,qg.order40.col.txt,1600,40,Algoritmo Memético,"pop=30, p=5, q=2, ls=0.8x150",1,43,45,12.5,59508.848,False,True,0
+2026-12-13T20:04:11,qg.order40.col.txt,1600,40,Algoritmo Memético,"pop=30, p=5, q=2, ls=0.8x150",2,44,44,10.0,59514.082,False,True,0
+2026-12-13T20:04:18,qg.order40.col.txt,1600,40,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,1,43,40,0.0,39630.007,False,True,0
+2026-12-13T20:04:18,qg.order40.col.txt,1600,40,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,2,44,40,0.0,39625.158,False,True,0
+2026-12-13T20:04:18,qg.order40.col.txt,1600,40,ACO,default,1,43,40,0.0,30091.366,False,True,0
+2026-12-13T20:04:22,qg.order40.col.txt,1600,40,ACO,default,2,44,40,0.0,30191.873,False,True,0
+2026-12-13T20:05:22,qg.order60.col.txt,3600,60,Búsqueda Local,default,0,42,,,60000.0,True,False,-1
+2026-12-13T20:05:22,qg.order60.col.txt,3600,60,DSatur,default,0,,,,60000.0,True,False,-1
+2026-12-13T20:05:23,qg.order60.col.txt,3600,60,ILS,default,0,42,,,60000.0,True,False,-1
+2026-12-13T20:05:23,qg.order60.col.txt,3600,60,Búsqueda Local,default,1,43,,,60000.0,True,False,-1
+2026-12-13T20:05:23,qg.order60.col.txt,3600,60,ILS IA,default,1,43,,,60000.0,True,False,-1
+2026-12-13T20:05:23,qg.order60.col.txt,3600,60,ILS,default,1,43,,,60000.0,True,False,-1
+2026-12-13T20:05:23,qg.order60.col.txt,3600,60,ILS,default,2,44,,,60000.0,True,False,-1
+2026-12-13T20:05:23,qg.order60.col.txt,3600,60,Búsqueda Local,default,2,44,,,60000.0,True,False,-1
+2026-12-13T20:05:23,qg.order60.col.txt,3600,60,ILS IA,default,2,44,,,60000.0,True,False,-1
+2026-12-13T20:05:23,qg.order60.col.txt,3600,60,ILS IA,default,0,42,,,60000.0,True,False,-1
+2026-12-13T20:06:23,qg.order60.col.txt,3600,60,Tabú,default,0,42,,,60000.0,True,False,-1
+2026-12-13T20:06:23,qg.order60.col.txt,3600,60,Tabú,default,1,43,,,60000.0,True,False,-1
+2026-12-13T20:06:23,qg.order60.col.txt,3600,60,Tabú IA,default,0,42,,,60000.0,True,False,-1
+2026-12-13T20:06:23,qg.order60.col.txt,3600,60,Tabú,default,2,44,,,60000.0,True,False,-1
+2026-12-13T20:06:23,qg.order60.col.txt,3600,60,Tabú IA,default,1,43,,,60000.0,True,False,-1
+2026-12-13T20:06:23,qg.order60.col.txt,3600,60,Tabú IA,default,2,44,,,60000.0,True,False,-1
+2026-12-13T20:06:23,qg.order60.col.txt,3600,60,Recocido Simulado,default,0,42,,,60000.0,True,False,-1
+2026-12-13T20:06:23,qg.order60.col.txt,3600,60,Recocido Simulado,default,2,44,,,60000.0,True,False,-1
+2026-12-13T20:06:23,qg.order60.col.txt,3600,60,Recocido Simulado,default,1,43,,,60000.0,True,False,-1
+2026-12-13T20:06:23,qg.order60.col.txt,3600,60,Recocido Simulado IA,default,0,42,,,60000.0,True,False,-1
+2026-12-13T20:07:23,qg.order60.col.txt,3600,60,Recocido Simulado IA,default,1,43,,,60000.0,True,False,-1
+2026-12-13T20:07:23,qg.order60.col.txt,3600,60,Algoritmo Genético,"pop=50, mut=0.01, descend",2,44,64,6.6667,59726.388,False,True,0
+2026-12-13T20:07:23,qg.order60.col.txt,3600,60,Recocido Simulado IA,default,2,44,,,60000.0,True,False,-1
+2026-12-13T20:07:23,qg.order60.col.txt,3600,60,GRASP,default,0,42,,,60000.0,True,False,-1
+2026-12-13T20:07:23,qg.order60.col.txt,3600,60,GRASP,default,1,43,,,60000.0,True,False,-1
+2026-12-13T20:07:23,qg.order60.col.txt,3600,60,Algoritmo Genético,"pop=50, mut=0.01, descend",0,42,64,6.6667,60000.0,True,True,0
+2026-12-13T20:07:23,qg.order60.col.txt,3600,60,GRASP,default,2,44,,,60000.0,True,False,-1
+2026-12-13T20:07:24,qg.order60.col.txt,3600,60,Algoritmo Genético,"pop=50, mut=0.01, descend",1,43,64,6.6667,60000.0,True,True,0
+2026-12-13T20:07:24,qg.order60.col.txt,3600,60,Algoritmo Genético,"pop=100, mut=0.005, descend",1,43,64,6.6667,60000.0,True,True,0
+2026-12-13T20:07:24,qg.order60.col.txt,3600,60,Algoritmo Genético,"pop=100, mut=0.005, descend",0,42,64,6.6667,60000.0,True,True,0
+2026-12-13T20:08:23,qg.order60.col.txt,3600,60,Algoritmo Memético,"pop=30, p=3, q=1, ls=0.8x150",0,42,64,6.6667,59505.233,False,True,0
+2026-12-13T20:08:23,qg.order60.col.txt,3600,60,Algoritmo Memético,"pop=30, p=3, q=1, ls=0.8x150",1,43,64,6.6667,59570.622,False,True,0
+2026-12-13T20:08:23,qg.order60.col.txt,3600,60,Algoritmo Memético,"pop=30, p=3, q=1, ls=0.8x150",2,44,64,6.6667,59511.574,False,True,0
+2026-12-13T20:08:23,qg.order60.col.txt,3600,60,Algoritmo Memético,"pop=30, p=5, q=2, ls=0.8x150",0,42,64,6.6667,59520.009,False,True,0
+2026-12-13T20:08:24,qg.order60.col.txt,3600,60,Algoritmo Genético,"pop=100, mut=0.005, descend",2,44,64,6.6667,60000.0,True,True,0
+2026-12-13T20:08:24,qg.order60.col.txt,3600,60,Algoritmo Memético,"pop=30, p=5, q=2, ls=0.8x150",2,44,64,6.6667,59720.27,False,True,0
+2026-12-13T20:08:24,qg.order60.col.txt,3600,60,Algoritmo Memético,"pop=30, p=5, q=2, ls=0.8x150",1,43,64,6.6667,59887.203,False,True,0
+2026-12-13T20:08:24,qg.order60.col.txt,3600,60,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,0,42,,,60000.0,True,False,-1
+2026-12-13T20:08:24,qg.order60.col.txt,3600,60,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,1,43,,,60000.0,True,False,-1
+2026-12-13T20:08:24,qg.order60.col.txt,3600,60,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,2,44,,,60000.0,True,False,-1
+2026-12-13T20:08:53,qg.order60.col.txt,3600,60,ACO,default,0,42,61,1.6667,30227.357,False,True,0
+2026-12-13T20:08:54,qg.order60.col.txt,3600,60,ACO,default,2,44,60,0.0,31067.629,False,True,0
+2026-12-13T20:08:54,qg.order60.col.txt,3600,60,ACO,default,1,43,60,0.0,31090.472,False,True,0
+2026-12-13T20:09:56,qg.order100.col.txt,10000,100,DSatur,default,0,,,,60000.0,True,False,-1
+2026-12-13T20:09:56,qg.order100.col.txt,10000,100,Búsqueda Local,default,0,42,,,60000.0,True,False,-1
+2026-12-13T20:09:57,qg.order100.col.txt,10000,100,Búsqueda Local,default,1,43,,,60000.0,True,False,-1
+2026-12-13T20:09:57,qg.order100.col.txt,10000,100,ILS,default,1,43,,,60000.0,True,False,-1
+2026-12-13T20:09:57,qg.order100.col.txt,10000,100,ILS IA,default,0,42,,,60000.0,True,False,-1
+2026-12-13T20:09:57,qg.order100.col.txt,10000,100,ILS,default,0,42,,,60000.0,True,False,-1
+2026-12-13T20:09:57,qg.order100.col.txt,10000,100,ILS,default,2,44,,,60000.0,True,False,-1
+2026-12-13T20:09:57,qg.order100.col.txt,10000,100,Búsqueda Local,default,2,44,,,60000.0,True,False,-1
+2026-12-13T20:09:57,qg.order100.col.txt,10000,100,ILS IA,default,1,43,,,60000.0,True,False,-1
+2026-12-13T20:09:57,qg.order100.col.txt,10000,100,ILS IA,default,2,44,,,60000.0,True,False,-1
+2026-12-13T20:10:57,qg.order100.col.txt,10000,100,Tabú,default,0,42,,,60000.0,True,False,-1
+2026-12-13T20:10:57,qg.order100.col.txt,10000,100,Tabú,default,1,43,,,60000.0,True,False,-1
+2026-12-13T20:10:57,qg.order100.col.txt,10000,100,Tabú,default,2,44,,,60000.0,True,False,-1
+2026-12-13T20:10:57,qg.order100.col.txt,10000,100,Tabú IA,default,0,42,,,60000.0,True,False,-1
+2026-12-13T20:10:58,qg.order100.col.txt,10000,100,Tabú IA,default,1,43,,,60000.0,True,False,-1
+2026-12-13T20:10:58,qg.order100.col.txt,10000,100,Tabú IA,default,2,44,,,60000.0,True,False,-1
+2026-12-13T20:10:58,qg.order100.col.txt,10000,100,Recocido Simulado,default,2,44,,,60000.0,True,False,-1
+2026-12-13T20:10:58,qg.order100.col.txt,10000,100,Recocido Simulado,default,0,42,,,60000.0,True,False,-1
+2026-12-13T20:10:58,qg.order100.col.txt,10000,100,Recocido Simulado IA,default,0,42,,,60000.0,True,False,-1
+2026-12-13T20:10:58,qg.order100.col.txt,10000,100,Recocido Simulado,default,1,43,,,60000.0,True,False,-1
+2026-12-13T20:11:57,qg.order100.col.txt,10000,100,Recocido Simulado IA,default,1,43,,,60000.0,True,False,-1
+2026-12-13T20:11:58,qg.order100.col.txt,10000,100,Recocido Simulado IA,default,2,44,,,60000.0,True,False,-1
+2026-12-13T20:11:58,qg.order100.col.txt,10000,100,GRASP,default,0,42,,,60000.0,True,False,-1
+2026-12-13T20:11:58,qg.order100.col.txt,10000,100,GRASP,default,1,43,,,60000.0,True,False,-1
+2026-12-13T20:11:58,qg.order100.col.txt,10000,100,GRASP,default,2,44,,,60000.0,True,False,-1
+2026-12-13T20:12:01,qg.order100.col.txt,10000,100,Algoritmo Genético,"pop=50, mut=0.01, descend",0,42,128,28.0,60000.0,True,True,0
+2026-12-13T20:12:01,qg.order100.col.txt,10000,100,Algoritmo Genético,"pop=50, mut=0.01, descend",1,43,128,28.0,60000.0,True,True,0
+2026-12-13T20:12:02,qg.order100.col.txt,10000,100,Algoritmo Genético,"pop=50, mut=0.01, descend",2,44,128,28.0,60000.0,True,True,0
+2026-12-13T20:12:03,qg.order100.col.txt,10000,100,Algoritmo Genético,"pop=100, mut=0.005, descend",0,42,128,28.0,60000.0,True,True,0
+2026-12-13T20:12:04,qg.order100.col.txt,10000,100,Algoritmo Genético,"pop=100, mut=0.005, descend",1,43,128,28.0,60000.0,True,True,0
+2026-12-13T20:12:59,qg.order100.col.txt,10000,100,Algoritmo Genético,"pop=100, mut=0.005, descend",2,44,128,28.0,60000.0,True,True,0
+2026-12-13T20:13:00,qg.order100.col.txt,10000,100,Algoritmo Memético,"pop=30, p=3, q=1, ls=0.8x150",0,42,128,28.0,60000.0,True,True,0
+2026-12-13T20:13:01,qg.order100.col.txt,10000,100,Algoritmo Memético,"pop=30, p=3, q=1, ls=0.8x150",1,43,128,28.0,60000.0,True,True,0
+2026-12-13T20:13:01,qg.order100.col.txt,10000,100,Algoritmo Memético,"pop=30, p=3, q=1, ls=0.8x150",2,44,128,28.0,60000.0,True,True,0
+2026-12-13T20:13:02,qg.order100.col.txt,10000,100,Algoritmo Memético,"pop=30, p=5, q=2, ls=0.8x150",0,42,128,28.0,60000.0,True,True,0
+2026-12-13T20:13:02,qg.order100.col.txt,10000,100,Algoritmo Memético,"pop=30, p=5, q=2, ls=0.8x150",1,43,128,28.0,60000.0,True,True,0
+2026-12-13T20:13:03,qg.order100.col.txt,10000,100,Algoritmo Memético,"pop=30, p=5, q=2, ls=0.8x150",2,44,128,28.0,60000.0,True,True,0
+2026-12-13T20:13:03,qg.order100.col.txt,10000,100,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,0,42,,,60000.0,True,False,-1
+2026-12-13T20:13:03,qg.order100.col.txt,10000,100,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,1,43,,,60000.0,True,False,-1
+2026-12-13T20:13:03,qg.order100.col.txt,10000,100,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,2,44,,,60000.0,True,False,-1
+2026-12-13T20:13:35,qg.order100.col.txt,10000,100,ACO,default,0,42,103,3.0,35448.099,False,True,0
+2026-12-13T20:13:36,qg.order100.col.txt,10000,100,ACO,default,2,44,107,7.0,35343.711,False,True,0
+2026-12-13T20:13:36,qg.order100.col.txt,10000,100,ACO,default,1,43,104,4.0,35758.983,False,True,0
+2026-12-13T22:08:42,dsjc250.5.col,250,28,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,1,43,30,7.1429,32312.517,False,True,0
+2026-12-13T22:08:43,dsjc250.5.col,250,28,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,0,42,30,7.1429,32800.543,False,True,0
+2026-12-13T22:08:44,dsjc250.5.col,250,28,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,2,44,30,7.1429,33790.812,False,True,0
+2026-12-13T22:09:09,dsjc500.1.col,500,12,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,1,43,14,16.6667,25443.443,False,True,0
+2026-12-13T22:09:09,dsjc500.1.col,500,12,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,0,42,14,16.6667,25604.84,False,True,0
+2026-12-13T22:09:09,dsjc500.1.col,500,12,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,2,44,14,16.6667,25637.485,False,True,0
+2026-12-13T22:09:48,dsjc1000.1.col,1000,20,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,0,42,24,20.0,38887.599,False,True,0
+2026-12-13T22:09:48,dsjc1000.1.col,1000,20,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,1,43,23,15.0,38907.683,False,True,0
+2026-12-13T22:09:48,dsjc1000.1.col,1000,20,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,2,44,24,20.0,38938.112,False,True,0
+2026-12-13T22:10:49,dsjc1000.5.col,1000,85,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,2,44,98,15.2941,59540.61,False,True,0
+2026-12-13T22:10:49,dsjc1000.5.col,1000,85,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,1,43,101,18.8235,59544.355,False,True,0
+2026-12-13T22:10:49,dsjc1000.5.col,1000,85,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,0,42,103,21.1765,59543.577,False,True,0
+2026-12-13T22:25:20,dsjc1000.9.col,1000,223,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,2,44,307,37.6682,60000.0,True,True,0
+2026-12-13T22:25:20,dsjc1000.9.col,1000,223,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,1,43,307,37.6682,60000.0,True,True,0
+2026-12-13T22:25:20,dsjc1000.9.col,1000,223,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,0,42,307,37.6682,60000.0,True,True,0
+2026-12-13T22:25:48,le450_25c.col,450,25,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,0,42,27,8.0,27629.233,False,True,0
+2026-12-13T22:25:48,le450_25c.col,450,25,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,2,44,27,8.0,27895.043,False,True,0
+2026-12-13T22:25:48,le450_25c.col,450,25,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,1,43,27,8.0,27957.349,False,True,0
+2026-12-13T22:26:16,le450_25d.col,450,25,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,2,44,28,12.0,28001.987,False,True,0
+2026-12-13T22:26:16,le450_25d.col,450,25,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,0,42,27,8.0,28031.538,False,True,0
+2026-12-13T22:26:17,le450_25d.col,450,25,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,1,43,28,12.0,28168.112,False,True,0
+2026-12-13T22:26:50,flat300_28_0.col,300,28,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,0,42,34,21.4286,33610.879,False,True,0
+2026-12-13T22:26:52,flat300_28_0.col,300,28,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,2,44,33,17.8571,34991.074,False,True,0
+2026-12-13T22:26:52,flat300_28_0.col,300,28,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,1,43,33,17.8571,35444.028,False,True,0
+2026-12-13T22:27:52,flat1000_50_0.col,1000,50,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,1,43,101,102.0,59510.724,False,True,0
+2026-12-13T22:27:52,flat1000_50_0.col,1000,50,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,2,44,98,96.0,59510.84,False,True,0
+2026-12-13T22:27:52,flat1000_50_0.col,1000,50,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,0,42,101,102.0,59511.169,False,True,0
