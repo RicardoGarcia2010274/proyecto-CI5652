@@ -1994,3 +1994,90 @@ timestamp,instance,num_vertices,bks,algorithm,config,run_id,seed,k,gap_pct,time_
 2026-12-13T22:27:52,flat1000_50_0.col,1000,50,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,1,43,101,102.0,59510.724,False,True,0
 2026-12-13T22:27:52,flat1000_50_0.col,1000,50,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,2,44,98,96.0,59510.84,False,True,0
 2026-12-13T22:27:52,flat1000_50_0.col,1000,50,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,0,42,101,102.0,59511.169,False,True,0
+2026-12-14T00:46:49,wap01a.col.txt,2368,41,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,2,44,46,12.1951,59507.738,False,True,0
+2026-12-14T00:46:49,wap01a.col.txt,2368,41,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,0,42,46,12.1951,59507.812,False,True,0
+2026-12-14T00:46:49,wap01a.col.txt,2368,41,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,1,43,46,12.1951,59507.511,False,True,0
+2026-12-14T00:47:28,wap05a.col.txt,905,50,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,2,44,50,0.0,38748.887,False,True,0
+2026-12-14T00:47:28,wap05a.col.txt,905,50,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,0,42,50,0.0,38785.488,False,True,0
+2026-12-14T00:47:29,wap05a.col.txt,905,50,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,1,43,50,0.0,39114.384,False,True,0
+2026-12-14T00:48:28,wap08a.col.txt,1870,42,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,0,42,43,2.381,59516.707,False,True,0
+2026-12-14T00:48:28,wap08a.col.txt,1870,42,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,2,44,45,7.1429,59517.525,False,True,0
+2026-12-14T00:48:29,wap08a.col.txt,1870,42,Mente colmena híbrida,NSP+Tabú; reinicios/k=3; exacto hasta 20s,1,43,45,7.1429,59515.984,False,True,0
+2026-12-14T00:56:29,dsjc250.5.col,250,28,Caimanera,default,0,42,35,25.0,1820.385,False,True,0
+2026-12-14T00:56:29,dsjc250.5.col,250,28,Caimanera,default,1,43,35,25.0,2057.199,False,True,0
+2026-12-14T00:56:30,dsjc250.5.col,250,28,Caimanera,default,2,44,35,25.0,2440.468,False,True,0
+2026-12-14T00:56:32,dsjc500.1.col,500,12,Caimanera,default,0,42,15,25.0,2063.626,False,True,0
+2026-12-14T00:56:32,dsjc500.1.col,500,12,Caimanera,default,1,43,15,25.0,2204.357,False,True,0
+2026-12-14T00:56:33,dsjc500.1.col,500,12,Caimanera,default,2,44,15,25.0,2779.697,False,True,0
+2026-12-14T00:56:44,dsjc1000.1.col,1000,20,Caimanera,default,0,42,27,35.0,11171.135,False,True,0
+2026-12-14T00:56:46,dsjc1000.1.col,1000,20,Caimanera,default,2,44,27,35.0,12843.593,False,True,0
+2026-12-14T00:56:46,dsjc1000.1.col,1000,20,Caimanera,default,1,43,26,30.0,13347.326,False,True,0
+2026-12-14T00:57:20,dsjc1000.5.col,1000,85,Caimanera,default,0,42,108,27.0588,33281.271,False,True,0
+2026-12-14T00:57:21,dsjc1000.5.col,1000,85,Caimanera,default,1,43,109,28.2353,34107.342,False,True,0
+2026-12-14T00:57:26,dsjc1000.5.col,1000,85,Caimanera,default,2,44,109,28.2353,38849.799,False,True,0
+2026-12-14T00:58:19,dsjc1000.9.col,1000,223,Caimanera,default,1,43,283,26.9058,52387.731,False,True,0
+2026-12-14T00:58:24,dsjc1000.9.col,1000,223,Caimanera,default,2,44,279,25.1121,57520.082,False,True,0
+2026-12-14T00:58:26,dsjc1000.9.col,1000,223,Caimanera,default,0,42,276,23.7668,59504.395,False,True,0
+2026-12-14T00:58:31,le450_25c.col,450,25,Caimanera,default,1,43,29,16.0,4796.753,False,True,0
+2026-12-14T00:58:31,le450_25c.col,450,25,Caimanera,default,0,42,29,16.0,4815.742,False,True,0
+2026-12-14T00:58:33,le450_25c.col,450,25,Caimanera,default,2,44,29,16.0,6438.306,False,True,0
+2026-12-14T00:58:37,le450_25d.col,450,25,Caimanera,default,0,42,28,12.0,4138.589,False,True,0
+2026-12-14T00:58:40,le450_25d.col,450,25,Caimanera,default,1,43,29,16.0,7440.789,False,True,0
+2026-12-14T00:58:41,le450_25d.col,450,25,Caimanera,default,2,44,29,16.0,7934.635,False,True,0
+2026-12-14T00:58:44,flat300_28_0.col,300,28,Caimanera,default,0,42,38,35.7143,3210.74,False,True,0
+2026-12-14T00:58:44,flat300_28_0.col,300,28,Caimanera,default,1,43,39,39.2857,3279.213,False,True,0
+2026-12-14T00:58:45,flat300_28_0.col,300,28,Caimanera,default,2,44,38,35.7143,3680.547,False,True,0
+2026-12-14T00:59:23,flat1000_50_0.col,1000,50,Caimanera,default,1,43,106,112.0,37674.705,False,True,0
+2026-12-14T00:59:26,flat1000_50_0.col,1000,50,Caimanera,default,2,44,107,114.0,40638.867,False,True,0
+2026-12-14T00:59:29,flat1000_50_0.col,1000,50,Caimanera,default,0,42,107,114.0,43799.327,False,True,0
+2026-12-14T00:59:34,qg.order30.col.txt,900,30,Caimanera,default,1,43,31,3.3333,4138.037,False,True,0
+2026-12-14T00:59:35,qg.order30.col.txt,900,30,Caimanera,default,2,44,31,3.3333,5347.163,False,True,0
+2026-12-14T00:59:35,qg.order30.col.txt,900,30,Caimanera,default,0,42,31,3.3333,5669.333,False,True,0
+2026-12-14T00:59:52,qg.order40.col.txt,1600,40,Caimanera,default,1,43,41,2.5,16704.071,False,True,0
+2026-12-14T00:59:53,qg.order40.col.txt,1600,40,Caimanera,default,0,42,41,2.5,18095.931,False,True,0
+2026-12-14T00:59:59,qg.order40.col.txt,1600,40,Caimanera,default,2,44,41,2.5,23348.789,False,True,0
+2026-12-14T01:00:59,qg.order60.col.txt,3600,60,Caimanera,default,0,42,,,60000.0,True,False,-1
+2026-12-14T01:00:59,qg.order60.col.txt,3600,60,Caimanera,default,2,44,,,60000.0,True,False,-1
+2026-12-14T01:00:59,qg.order60.col.txt,3600,60,Caimanera,default,1,43,,,60000.0,True,False,-1
+2026-12-14T01:02:01,qg.order100.col.txt,10000,100,Caimanera,default,1,43,,,60000.0,True,False,-1
+2026-12-14T01:02:01,qg.order100.col.txt,10000,100,Caimanera,default,2,44,,,60000.0,True,False,-1
+2026-12-14T01:02:01,qg.order100.col.txt,10000,100,Caimanera,default,0,42,,,60000.0,True,False,-1
+2026-12-14T01:02:41,wap01a.col.txt,2368,41,Caimanera,default,2,44,50,21.9512,39807.08,False,True,0
+2026-12-14T01:02:43,wap01a.col.txt,2368,41,Caimanera,default,0,42,50,21.9512,41727.793,False,True,0
+2026-12-14T01:02:46,wap01a.col.txt,2368,41,Caimanera,default,1,43,50,21.9512,45070.829,False,True,0
+2026-12-14T01:03:10,wap05a.col.txt,905,50,Caimanera,default,0,42,50,0.0,23459.805,False,True,0
+2026-12-14T01:03:22,wap05a.col.txt,905,50,Caimanera,default,1,43,50,0.0,35404.552,False,True,0
+2026-12-14T01:03:22,wap05a.col.txt,905,50,Caimanera,default,2,44,50,0.0,35792.136,False,True,0
+2026-12-14T01:03:58,wap08a.col.txt,1870,42,Caimanera,default,2,44,47,11.9048,35003.565,False,True,0
+2026-12-14T01:03:58,wap08a.col.txt,1870,42,Caimanera,default,1,43,47,11.9048,35221.971,False,True,0
+2026-12-14T01:04:02,wap08a.col.txt,1870,42,Caimanera,default,0,42,46,9.5238,39033.213,False,True,0
+2026-12-14T06:45:15,qg.order30.col.txt,900,30,Caimanera,default,1,43,31,3.3333,5219.149,False,True,0
+2026-12-14T06:45:16,qg.order30.col.txt,900,30,Caimanera,default,2,44,31,3.3333,5804.358,False,True,0
+2026-12-14T06:45:20,qg.order30.col.txt,900,30,Caimanera,default,0,42,31,3.3333,9775.456,False,True,0
+2026-12-14T06:45:40,qg.order30.col.txt,900,30,ACO,default,1,43,30,0.0,30035.708,False,True,0
+2026-12-14T06:45:40,qg.order30.col.txt,900,30,ACO,default,2,44,30,0.0,30043.187,False,True,0
+2026-12-14T06:45:40,qg.order30.col.txt,900,30,ACO,default,0,42,30,0.0,30078.294,False,True,0
+2026-12-14T06:45:54,qg.order40.col.txt,1600,40,Caimanera,default,1,43,41,2.5,13389.495,False,True,0
+2026-12-14T06:46:04,qg.order40.col.txt,1600,40,Caimanera,default,2,44,42,5.0,23736.363,False,True,0
+2026-12-14T06:46:05,qg.order40.col.txt,1600,40,Caimanera,default,0,42,42,5.0,24365.785,False,True,0
+2026-12-14T06:46:10,qg.order40.col.txt,1600,40,ACO,default,0,42,40,0.0,30135.565,False,True,0
+2026-12-14T06:46:10,qg.order40.col.txt,1600,40,ACO,default,1,43,40,0.0,30173.62,False,True,0
+2026-12-14T06:46:11,qg.order40.col.txt,1600,40,ACO,default,2,44,40,0.0,30252.681,False,True,0
+2026-12-14T06:46:42,qg.order60.col.txt,3600,60,ACO,default,1,43,61,1.6667,30350.825,False,True,0
+2026-12-14T06:46:42,qg.order60.col.txt,3600,60,ACO,default,0,42,61,1.6667,30623.945,False,True,0
+2026-12-14T06:46:42,qg.order60.col.txt,3600,60,ACO,default,2,44,61,1.6667,30973.008,False,True,0
+2026-12-14T06:47:11,qg.order60.col.txt,3600,60,Caimanera,default,2,44,,,60000.0,True,False,-1
+2026-12-14T06:47:11,qg.order60.col.txt,3600,60,Caimanera,default,0,42,,,60000.0,True,False,-1
+2026-12-14T06:47:11,qg.order60.col.txt,3600,60,Caimanera,default,1,43,,,60000.0,True,False,-1
+2026-12-14T06:54:31,qg.order30.col.txt,900,30,Caimanera,default,1,43,31,3.3333,5673.938,False,True,0
+2026-12-14T06:54:32,qg.order30.col.txt,900,30,Caimanera,default,2,44,31,3.3333,6164.563,False,True,0
+2026-12-14T06:54:33,qg.order30.col.txt,900,30,Caimanera,default,0,42,31,3.3333,7503.074,False,True,0
+2026-12-14T06:54:56,qg.order30.col.txt,900,30,ACO,default,2,44,30,0.0,30062.245,False,True,0
+2026-12-14T06:54:56,qg.order30.col.txt,900,30,ACO,default,0,42,30,0.0,30065.694,False,True,0
+2026-12-14T06:54:56,qg.order30.col.txt,900,30,ACO,default,1,43,30,0.0,30102.023,False,True,0
+2026-12-14T06:55:10,qg.order40.col.txt,1600,40,Caimanera,default,0,42,41,2.5,13322.784,False,True,0
+2026-12-14T06:55:10,qg.order40.col.txt,1600,40,Caimanera,default,2,44,41,2.5,13564.756,False,True,0
+2026-12-14T06:55:15,qg.order40.col.txt,1600,40,Caimanera,default,1,43,41,2.5,18298.173,False,True,0
+2026-12-14T06:55:27,qg.order40.col.txt,1600,40,ACO,default,0,42,40,0.0,30100.129,False,True,0
+2026-12-14T06:55:27,qg.order40.col.txt,1600,40,ACO,default,2,44,40,0.0,30224.709,False,True,0
+2026-12-14T06:55:27,qg.order40.col.txt,1600,40,ACO,default,1,43,40,0.0,30232.516,False,True,0
