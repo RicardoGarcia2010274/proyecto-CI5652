@@ -56,14 +56,13 @@ def exact_k_coloring(
     all_colors_mask = (1 << k) - 1
     timed_out = False
 
-    def search() -> bool:
-        nonlocal timed_out
-        if deadline is not None and time.perf_counter() >= deadline:
-            timed_out = True
-            return False
-        if not uncolored:
-            return True
+    def next_unused_color() -> int:
+        return next(
+            (color for color, count in enumerate(color_usage) if count == 0),
+            k,
+        )
 
+    def prepare_node() -> tuple[int, list[int]] | None:
         vertex = max(
             uncolored,
             key=lambda item: (
@@ -71,14 +70,15 @@ def exact_k_coloring(
                 degree[item],
             ),
         )
+        first_unused = next_unused_color()
         available = [
             color
             for color in range(k)
             if not neighbor_color_masks[vertex] & (1 << color)
-            and (color_usage[color] > 0 or color == next_unused_color())
+            and (color_usage[color] > 0 or color == first_unused)
         ]
         if not available:
-            return False
+            return None
 
         def impact(color: int) -> int:
             return sum(
@@ -93,8 +93,50 @@ def exact_k_coloring(
             else -1
         )
         available.sort(key=lambda color: (color != preferred, impact(color)))
-        uncolored.remove(vertex)
-        for color in available:
+        return vertex, available
+
+    def unassign_color(vertex: int, color: int) -> None:
+        color_bit = 1 << color
+        for neighbor in neighbors[vertex]:
+            neighbor_color_counts[neighbor][color] -= 1
+            if neighbor_color_counts[neighbor][color] == 0:
+                neighbor_color_masks[neighbor] &= ~color_bit
+        color_usage[color] -= 1
+        colors[vertex] = -1
+
+    # Cada elemento de la pila es [vertex, available, next_idx, active_color].
+    stack: list[list[object]] = []
+    if uncolored:
+        root = prepare_node()
+        if root is not None:
+            root_vertex, root_available = root
+            uncolored.remove(root_vertex)
+            stack.append([root_vertex, root_available, 0, -1])
+
+    found = not uncolored and not stack
+    while stack:
+        if deadline is not None and time.perf_counter() >= deadline:
+            timed_out = True
+            break
+
+        frame = stack[-1]
+        vertex = frame[0]  # type: ignore[assignment]
+        available = frame[1]  # type: ignore[assignment]
+        active_color = frame[3]  # type: ignore[assignment]
+
+        if active_color != -1:
+            unassign_color(vertex, active_color)
+            frame[3] = -1
+
+        pushed_child = False
+        while frame[2] < len(available):  # type: ignore[operator]
+            if deadline is not None and time.perf_counter() >= deadline:
+                timed_out = True
+                break
+
+            color = available[frame[2]]  # type: ignore[index]
+            frame[2] += 1  # type: ignore[operator]
+
             colors[vertex] = color
             color_usage[color] += 1
             color_bit = 1 << color
@@ -107,29 +149,33 @@ def exact_k_coloring(
                 for neighbor in neighbors[vertex]
                 if neighbor in uncolored
             )
-            if forward_feasible and search():
-                return True
+            if not forward_feasible:
+                unassign_color(vertex, color)
+                continue
 
-            for neighbor in neighbors[vertex]:
-                neighbor_color_counts[neighbor][color] -= 1
-                if neighbor_color_counts[neighbor][color] == 0:
-                    neighbor_color_masks[neighbor] &= ~color_bit
-            color_usage[color] -= 1
-            colors[vertex] = -1
-            if timed_out:
-                uncolored.add(vertex)
-                return False
+            if not uncolored:
+                found = True
+                break
 
-        uncolored.add(vertex)
-        return False
+            child = prepare_node()
+            if child is None:
+                unassign_color(vertex, color)
+                continue
 
-    def next_unused_color() -> int:
-        return next(
-            (color for color, count in enumerate(color_usage) if count == 0),
-            k,
-        )
+            frame[3] = color
+            child_vertex, child_available = child
+            uncolored.remove(child_vertex)
+            stack.append([child_vertex, child_available, 0, -1])
+            pushed_child = True
+            break
 
-    found = search()
+        if found or timed_out:
+            break
+
+        if not pushed_child:
+            uncolored.add(vertex)
+            stack.pop()
+
     if not found:
         return None, not timed_out
     return {vertex: colors[index[vertex]] for vertex in vertices}, True
